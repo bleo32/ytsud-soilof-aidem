@@ -1,7 +1,7 @@
 # Post 001 – Cato, buying a farm
 
-- Uscita prevista: 2026-12-01 12:00 (Europe/Rome)
-- Stato: bozza in Buffer, da approvare
+- Uscita: 2026-11-30 12:00 (Europe/Rome) – anticipata dall'utente; il nome della cartella resta 2026-12-01-1200 perché Buffer usa questi link
+- Stato: approvato e programmato in Buffer (ID 6b0c9b87ccd88670283146b1)
 - Design Canva: DAHcVdkHAtw ("Dusty Folios – Post 001 – Cato, buying a farm")
 
 ## Fonti

@@ -1,0 +1,28 @@
+# Post 005 – Columella, dog colours
+
+- Uscita prevista: 2026-12-02 12:00 (Europe/Rome)
+- Stato: bozza in Buffer, da approvare
+- Design Canva: DAHcVXf63hE
+- Tema: allevamento · Cultura: Roma antica
+
+## Fonti
+- Testo: Columella, *De re rustica* 7.12.3-4. Testo critico: "Sit autem coloris unius, isque magis eligitur albus in pastorali, niger in villatico…" (Loeb via 3-ring-binder; dialnet RELat 2020). Nella slide 2 è usata la lezione della stampa del 1482 ("eligatur", "advenerit"), con tagli segnati da "…".
+- Immagine: *Scriptores rei rusticae*, Reggio Emilia 1482 – Boston Public Library, https://archive.org/details/scriptoresreirus00unse (immagine n360, carta 180), Public Domain Mark. Stessa edizione del post 001 (Catone).
+- Columella nato a Gades/Cadice, *De re rustica* in 12 libri, anni 60 d.C. (Britannica; Wikipedia; Greece & Rome/Cambridge; lex.dk).
+- Oggi sappiamo: standard FCI n. 201 (Cane da pastore maremmano abruzzese): colore "solid white"; Kennel Club UK "all white"; Wikipedia: Columella raccomandava cani bianchi per distinguerli dal lupo.
+- Traduzione: Dusty Folios.
+
+## Didascalia
+
+Roman farmers had a dress code for dogs: white for the flock, black for the farmyard.
+Columella explains why: a white sheepdog can’t be mistaken for a wolf at dawn, and a black guard dog disappears into the night.
+—
+I contadini romani avevano un dress code per i cani: bianco per il gregge, nero per l’aia.
+Columella spiega perché: un cane da pastore bianco non si confonde con il lupo all’alba, e un cane da guardia nero sparisce nella notte.
+
+📜 Columella, De re rustica 7.12 (c. AD 60)
+🏛 Scriptores rei rusticae, Reggio Emilia 1482 – Boston Public Library (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios
+
+#ancientrome #dogs #maremmasheepdog #oldbooks #historyfacts
