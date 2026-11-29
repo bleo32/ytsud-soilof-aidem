@@ -1,7 +1,7 @@
 # Post 005 – Columella, dog colours
 
 - Uscita prevista: 2026-12-02 12:00 (Europe/Rome)
-- Stato: bozza in Buffer, da approvare
+- Stato: bozza in Buffer (ID 6b0ca25a7409e3e862b78998), da approvare
 - Design Canva: DAHcVXf63hE
 - Tema: allevamento · Cultura: Roma antica
 

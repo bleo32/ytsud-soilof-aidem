@@ -1,7 +1,7 @@
 # Post 004 – Hávamál, what never dies
 
 - Uscita prevista: 2026-12-01 17:30 (Europe/Rome)
-- Stato: bozza in Buffer, da approvare
+- Stato: bozza in Buffer (ID 6b0ca2593e3c740122eee683), da approvare
 - Design Canva: DAHcVS0j7VM
 - Tema: credenze / religione · Cultura: Norrena (Islanda)
 

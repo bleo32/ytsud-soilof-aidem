@@ -1,7 +1,7 @@
 # Post 002 – Confucius, “I don’t know”
 
 - Uscita prevista: 2026-11-30 17:30 (Europe/Rome)
-- Stato: bozza in Buffer, da approvare
+- Stato: bozza in Buffer (ID 6b0ca25829c771e720e04d81), da approvare
 - Design Canva: DAHcVVmVD4A
 - Tema: vita quotidiana / saggezza · Cultura: Cina
 
