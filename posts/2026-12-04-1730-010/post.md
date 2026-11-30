@@ -1,7 +1,7 @@
 # Post 010 – Hesiod, the Pleiades
 
 - Uscita prevista: 2026-12-04 17:30 (Europe/Rome)
-- Stato: approvato dall\'utente e programmato in Buffer (ID 6b0d07913e3c7401221bc8c5)
+- Stato: approvato dall'utente e programmato in Buffer (ID 6b0d07913e3c7401221bc8c5)
 - Design Canva: DAHcXYf5_Qw
 - Tema: astronomia / agricoltura · Cultura: Grecia antica
 

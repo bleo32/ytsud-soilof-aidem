@@ -1,7 +1,7 @@
 # Post 003 – Salerno, sage
 
 - Uscita prevista: 2026-12-01 12:00 (Europe/Rome)
-- Stato: approvato dall\'utente e programmato in Buffer (ID 6b0ca25929c771e720e04e3a)
+- Stato: approvato dall'utente e programmato in Buffer (ID 6b0ca25929c771e720e04e3a)
 - Design Canva: DAHcVa8U8Cw
 - Tema: erboristeria · Cultura: Italia medievale (Scuola Salernitana)
 

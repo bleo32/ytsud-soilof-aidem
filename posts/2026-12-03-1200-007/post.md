@@ -1,7 +1,7 @@
 # Post 007 – Anglo-Saxon Chronicle, dragons over Lindisfarne
 
 - Uscita prevista: 2026-12-03 12:00 (Europe/Rome)
-- Stato: approvato dall\'utente e programmato in Buffer (ID 6b0d0790f861a56d875be612)
+- Stato: approvato dall'utente e programmato in Buffer (ID 6b0d0790f861a56d875be612)
 - Design Canva: DAHcXZRX7jo
 - Tema: storia / presagi · Cultura: Inghilterra anglosassone
 
