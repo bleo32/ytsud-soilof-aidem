@@ -1,0 +1,28 @@
+# Post 009 – Hitopadesha, the silent fool
+
+- Uscita prevista: 2026-12-04 12:00 (Europe/Rome)
+- Stato: bozza in Buffer, da approvare
+- Design Canva: DAHcXRJVVKw
+- Tema: saggezza / comportamento · Cultura: India
+
+## Fonti
+- Testo: *Hitopadeśa*, introduzione (prastāvikā), verso 40: मूर्खोऽपि शोभते तावत् सभायां वस्त्रवेष्टितः । तावच्च शोभते मूर्खो यावत्किंचिन्न भाषते ॥ – verificato sull'OCR dell'edizione Müller 1864 (traduzione interlineare: "A fool also shines so long in an assembly garment-dressed…"). Subito dopo il testo dice: "Pensato questo, il re convocò un'assemblea di sapienti" → il verso fa parte delle riflessioni del re sui figli ignoranti.
+- Immagine: *The First Book of the Hitopadesa*, ed. Max Müller, London 1864 – Harold B. Lee Library, BYU, https://archive.org/details/firstbookofhitop00ml (immagine n29). Licenza: campo vuoto → **eccezione accettata dall'utente il 30/11/2026** (vedi `LICENZE.md`).
+- Datazione (Narayana, c. 800–950 d.C.): Wikipedia "Hitopadesha"; Penguin Classics; longlongtimeago.com.
+- Slide 5 ("then & now"): nessuna affermazione di fatto.
+- Traduzione: Dusty Folios.
+
+## Didascalia
+
+A fool can pass for wise for quite a while. A Sanskrit book of fables says exactly how long.
+These lines come from the Hitopadesha, “Good Advice”, a collection of fables and maxims meant to teach a king’s sons how to live and how to rule.
+—
+Uno sciocco può passare per saggio a lungo. Un libro sanscrito di favole dice esattamente per quanto.
+Questi versi vengono dall’Hitopadesha, il “Buon consiglio”, una raccolta di favole e massime pensata per insegnare ai figli di un re come vivere e come governare.
+
+📜 Narayana, Hitopadesha, introduction, verse 40 (c. 800–950 AD)
+🏛 The First Book of the Hitopadesa, ed. Max Müller, London 1864 – Harold B. Lee Library, Brigham Young University (via Internet Archive)
+⚖️ Public domain (1864 printing)
+✍️ Traduzione: Dusty Folios
+
+#hitopadesha #sanskrit #indianliterature #oldbooks #historyfacts

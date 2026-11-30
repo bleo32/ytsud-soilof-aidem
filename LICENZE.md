@@ -21,6 +21,10 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 004 | 01/12/2026 17:30 | Codex Regius, facsimile 1891 – archive.org `handskriftetnr2300kben` n100 | University of Toronto (PIMS) | Nessuna licenza indicata – **eccezione accettata dall'utente il 30/11/2026** |
 | 005 | 02/12/2026 12:00 | Scriptores rei rusticae, Reggio Emilia 1482 – archive.org `scriptoresreirus00unse` n360 | Boston Public Library | Public Domain Mark 1.0 |
 | 006 | 02/12/2026 17:30 | Gulistan, manoscritto 1622 – archive.org `MS.PERS.102` n29 | BULAC, Parigi | Public Domain Mark 1.0 |
+| 007 | 03/12/2026 12:00 | Chronicon Saxonicum, Oxford 1692 – archive.org `chroniconsaxonic00adam` n83 | John Adams Library, Boston Public Library | Nessuna licenza indicata (stato IA "NOT_IN_COPYRIGHT") – eccezione del 30/11/2026 |
+| 008 | 03/12/2026 17:30 | Hokusai, Poesia dell'imperatore Tenchi, c. 1835–36 (stampa, non libro) – archive.org `clevelandart-1916.1164-poem-by-emperor-tenc` | Cleveland Museum of Art | CC0 1.0 |
+| 009 | 04/12/2026 12:00 | Hitopadesa, ed. Müller, Londra 1864 – archive.org `firstbookofhitop00ml` n29 | Harold B. Lee Library, BYU | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 010 | 04/12/2026 17:30 | Hesiodi opera, Basilea 1542 – archive.org `ARes30405` n42 | Biblioteca de la Universidad de Sevilla | Public Domain Mark 1.0 |
 
 ## Fonti scartate per licenza
 - Duke University, Regimen sanitatis 1500 (`regimensanitatis00arna`): licenza non indicata e politica del sito "uso non commerciale" → scartata.

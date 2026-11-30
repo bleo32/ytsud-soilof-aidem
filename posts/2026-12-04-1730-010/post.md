@@ -1,0 +1,28 @@
+# Post 010 – Hesiod, the Pleiades
+
+- Uscita prevista: 2026-12-04 17:30 (Europe/Rome)
+- Stato: bozza in Buffer, da approvare
+- Design Canva: DAHcXYf5_Qw
+- Tema: astronomia / agricoltura · Cultura: Grecia antica
+
+## Fonti
+- Testo: Esiodo, *Opere e giorni* 383–384: Πληιάδων Ἀτλαγενέων ἐπιτελλομενάων / ἄρχεσθ᾽ ἀμήτου, ἀρότοιο δὲ δυσομενάων (Perseus, ed. Evelyn-White 1914; confronto con la pagina della stampa).
+- Immagine: *Hesiodi Ascraei… opera*, Basilea 1542 (greco con traduzione latina a fronte) – Biblioteca de la Universidad de Sevilla, https://archive.org/details/ARes30405 (immagine n42, pagina greca; la n41 è solo latina), Public Domain Mark 1.0. Le note a mano sono di un lettore del XVI secolo (datazione stimata dalla grafia, non documentata).
+- Contesto (Esiodo c. 700 a.C.; levata eliaca delle Pleiadi a maggio = mietitura, tramonto in autunno = aratura): Wikipedia "Works and Days"; Britannica "Hesiod"; commento Evelyn-White.
+- Slide 5 ("today we know"): ammasso delle Pleiadi (M45), oltre mille stelle giovani, circa 440–445 anni luce: NASA (Hubble/Messier 45); ESA; Wikipedia.
+- Traduzione: Dusty Folios.
+
+## Didascalia
+
+Before calendars, Greek farmers looked up: when the Pleiades rose, it was time to harvest.
+Hesiod’s Works and Days, written around 700 BC, turns the sky into a farming calendar. A student who owned this 1542 copy covered the page with notes.
+—
+Prima dei calendari, i contadini greci guardavano in alto: quando sorgevano le Pleiadi, era ora di mietere.
+Le Opere e i giorni di Esiodo, scritte intorno al 700 a.C., trasformano il cielo in un calendario agricolo. Uno studente che possedeva questa copia del 1542 ha riempito la pagina di appunti.
+
+📜 Hesiod, Works and Days 383–384 (c. 700 BC)
+🏛 Hesiodi opera, Basel 1542 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios
+
+#hesiod #pleiades #ancientgreece #oldbooks #historyfacts

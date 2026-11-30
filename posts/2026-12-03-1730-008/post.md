@@ -1,0 +1,28 @@
+# Post 008 – Hyakunin isshu no. 1, Emperor Tenji
+
+- Uscita prevista: 2026-12-03 17:30 (Europe/Rome)
+- Stato: bozza in Buffer, da approvare
+- Design Canva: DAHcXUbI3Jw
+- Tema: poesia / lavoro nei campi · Cultura: Giappone
+
+## Fonti
+- Testo: *Hyakunin isshu* n. 1, imperatore Tenji (626–671): 秋の田の かりほの庵の 苫をあらみ わが衣手は 露にぬれつつ (testo standard; University of Virginia Japanese Text Initiative; Wikipedia).
+- Immagine: Katsushika Hokusai, *Poesia dell'imperatore Tenchi*, serie *Hyakunin isshu uba ga etoki* (Cento poesie spiegate dalla balia), c. 1835–36 – Cleveland Museum of Art, 1916.1164, https://archive.org/details/clevelandart-1916.1164-poem-by-emperor-tenc, CC0 1.0. **Nota: è una stampa (xilografia), non una pagina di libro.** La poesia sulla slide 2 è composta in caratteri moderni, non letta dalla stampa.
+- Contesto (antologia scelta da Fujiwara no Teika negli anni 1230; poesia simile anonima più antica nel Man'yōshū, libro 10): Wikipedia "Hyakunin Isshu" e "Emperor Tenji"; Britannica.
+- Slide 5 ("then & now"): nessuna affermazione di fatto oltre a quelle già citate.
+- Traduzione: Dusty Folios.
+
+## Didascalia
+
+Japan’s best-loved poetry anthology opens in a rice field, on a cold and wet harvest night.
+The poem is credited to Emperor Tenji. Around 1835 Hokusai turned it into a woodblock print of farmers at work.
+—
+La più amata antologia di poesia giapponese si apre in una risaia, in una fredda e umida notte di raccolto.
+La poesia è attribuita all’imperatore Tenji. Intorno al 1835 Hokusai ne fece una xilografia di contadini al lavoro.
+
+📜 Emperor Tenji, poem no. 1 of the Hyakunin isshu (anthology compiled in the 1230s)
+🏛 Katsushika Hokusai, Poem by Emperor Tenchi, from One Hundred Poems Explained by the Nurse, c. 1835–36 – Cleveland Museum of Art, 1916.1164
+⚖️ CC0 1.0
+✍️ Traduzione: Dusty Folios
+
+#hokusai #japanesepoetry #hyakuninisshu #ukiyoe #historyfacts
