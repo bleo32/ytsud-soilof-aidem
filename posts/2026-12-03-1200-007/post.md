@@ -9,7 +9,7 @@
 - Testo: *Cronaca anglosassone*, anno 793 (manoscritti D ed E). Testo antico inglese come stampato da Gibson 1692 ("Her wæron reðe forebecna cumene ofer Norðanhymbra land… fyrene dracan… on Lindisfarena-ee"); confronto con le edizioni online (Wikisource / Ingram 1823 per la traduzione inglese ottocentesca).
 - Immagine: *Chronicon Saxonicum*, ed. Edmund Gibson, Oxford 1692 – John Adams Library, Boston Public Library, https://archive.org/details/chroniconsaxonic00adam (immagine n83). Licenza: campo vuoto, stato "NOT_IN_COPYRIGHT" → **eccezione accettata dall'utente il 30/11/2026** (vedi `LICENZE.md`).
 - Contesto (Lindisfarne, primo attacco vichingo registrato in Inghilterra): English Heritage; Britannica; Wikipedia "Lindisfarne".
-- Slide 5: la Cronaca data il raid al 6 delle idi di gennaio (8 gennaio); altre fonti (Annali di Simeone di Durham) e gli storici lo pongono all'8 giugno 793, mese più adatto alla navigazione (Wikipedia; English Heritage).
+- Slide 5: la Cronaca data il raid al 6 delle idi di gennaio (8 gennaio); altre fonti medievali e gli storici lo pongono all'8 giugno 793, mese più adatto alla navigazione (Wikipedia; English Heritage).
 - Traduzione: Dusty Folios.
 
 ## Didascalia
