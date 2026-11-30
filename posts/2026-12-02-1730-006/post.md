@@ -1,7 +1,7 @@
 # Post 006 – Saadi, Bani Adam
 
 - Uscita prevista: 2026-12-02 17:30 (Europe/Rome)
-- Stato: bozza in Buffer (ID 6b0ca25a29c771e720e04e7d), da approvare
+- Stato: approvato dall\'utente e programmato in Buffer (ID 6b0ca25a29c771e720e04e7d)
 - Design Canva: DAHcVdwdEHo
 - Tema: religione / etica · Cultura: Persia
 

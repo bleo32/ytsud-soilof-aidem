@@ -1,7 +1,7 @@
 # Post 012 – Luqman, the lion and the two bulls
 
 - Uscita prevista: 2026-12-05 17:30 (Europe/Rome)
-- Stato: bozza in Buffer (ID 6b0d10d5f3fb620256a157f2), da approvare (seconda prova del limite: 11ª bozza)
+- Stato: pubblicato su Instagram via Buffer il 30/11/2026 alle 13:26, anticipato dall'utente (Buffer ID 6b0d10d5f3fb620256a157f2). La cartella mantiene la data prevista in origine
 - Design Canva: DAHcXYumXDc
 - Tema: favole / unità · Cultura: mondo arabo
 

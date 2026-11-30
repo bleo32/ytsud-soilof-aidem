@@ -1,7 +1,7 @@
 # Post 011 – Erasmus, blowing your nose
 
 - Uscita prevista: 2026-12-05 12:00 (Europe/Rome)
-- Stato: bozza in Buffer (ID 6b0d0d7129c771e7200f85f8), da approvare (creata anche come test del limite di 10 post del piano gratuito)
+- Stato: pubblicato su Instagram via Buffer il 30/11/2026 alle 13:25, anticipato dall'utente (Buffer ID 6b0d0d7129c771e7200f85f8). La cartella mantiene la data prevista in origine
 - Design Canva: DAHcXXb_IzM
 - Tema: buone maniere / vita quotidiana · Cultura: Rinascimento europeo (Erasmo, Paesi Bassi)
 

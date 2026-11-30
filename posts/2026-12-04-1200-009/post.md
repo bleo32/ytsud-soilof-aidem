@@ -1,7 +1,7 @@
 # Post 009 – Hitopadesha, the silent fool
 
 - Uscita prevista: 2026-12-04 12:00 (Europe/Rome)
-- Stato: bozza in Buffer (ID 6b0d0791fdca5b489436c68d), da approvare
+- Stato: approvato dall\'utente e programmato in Buffer (ID 6b0d0791fdca5b489436c68d)
 - Design Canva: DAHcXRJVVKw
 - Tema: saggezza / comportamento · Cultura: India
 
