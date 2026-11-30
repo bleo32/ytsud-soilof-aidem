@@ -1,7 +1,7 @@
 # Post 008 – Hyakunin isshu no. 1, Emperor Tenji
 
 - Uscita prevista: 2026-12-03 17:30 (Europe/Rome)
-- Stato: bozza in Buffer, da approvare
+- Stato: bozza in Buffer (ID 6b0d0790f3fb6202569e17c6), da approvare
 - Design Canva: DAHcXUbI3Jw
 - Tema: poesia / lavoro nei campi · Cultura: Giappone
 
