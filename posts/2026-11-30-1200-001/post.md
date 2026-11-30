@@ -1,6 +1,6 @@
 # Post 001 – Cato, buying a farm
 
-- Uscita: 2026-11-30 12:00 (Europe/Rome) – anticipata dall'utente; il nome della cartella resta 2026-12-01-1200 perché Buffer usa questi link
+- Uscita: 2026-11-30 12:00 (Europe/Rome) – anticipata dall'utente. Cartella rinominata il 30/11/2026 da `posts/2026-12-01-1200/` a `posts/2026-11-30-1200-001/`; link delle immagini aggiornati in Buffer prima di cancellare la vecchia cartella
 - Stato: approvato e programmato in Buffer (ID 6b0c9b87ccd88670283146b1)
 - Design Canva: DAHcVdkHAtw ("Dusty Folios – Post 001 – Cato, buying a farm")
 
