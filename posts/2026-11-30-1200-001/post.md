@@ -26,3 +26,6 @@ Catone mette questo consiglio all'inizio del suo manuale di agricoltura, prima a
 ✍️ Traduzione: Dusty Folios
 
 #ancientrome #latin #cato #oldbooks #historyfacts
+
+## Modifiche
+- 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "Ever fallen in love with a house you should have walked away from?" (prima: "How many times did you see your home before saying yes?"). Link della slide 6 in Buffer con `?v=2`.

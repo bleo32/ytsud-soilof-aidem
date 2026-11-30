@@ -26,3 +26,6 @@ Berretto, manica, gomito, mano: elenca tutti i modi sbagliati di soffiarselo pri
 ✍️ Traduzione: Dusty Folios
 
 #erasmus #renaissance #etiquette #oldbooks #historyfacts
+
+## Modifiche
+- 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "What’s one “bad manner” you refuse to give up?" (prima: "Which of today’s manners would shock Erasmus?"). Link della slide 6 in Buffer con `?v=2`.

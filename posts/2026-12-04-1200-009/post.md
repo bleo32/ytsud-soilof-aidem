@@ -26,3 +26,6 @@ Questi versi vengono dall’Hitopadesha, il “Buon consiglio”, una raccolta d
 ✍️ Traduzione: Dusty Folios
 
 #hitopadesha #sanskrit #indianliterature #oldbooks #historyfacts
+
+## Modifiche
+- 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "Ever spoken up and instantly wished you hadn’t?" (prima: "When was silence the smartest thing you said?"). Link della slide 6 in Buffer con `?v=2`.

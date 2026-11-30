@@ -26,3 +26,6 @@ Un leone non può battere due tori che restano fianco a fianco. Allora li convin
 ✍️ Traduzione: Dusty Folios
 
 #fables #arabic #luqman #oldbooks #historyfacts
+
+## Modifiche
+- 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "Have you ever been the bull who walked away?" (prima: "Who is the other bull you’d never leave?"). Link della slide 6 in Buffer con `?v=2`.

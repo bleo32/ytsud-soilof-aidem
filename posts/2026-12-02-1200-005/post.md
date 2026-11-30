@@ -26,3 +26,6 @@ Columella spiega perché: un cane da pastore bianco non si confonde con il lupo 
 ✍️ Traduzione: Dusty Folios
 
 #ancientrome #dogs #maremmasheepdog #oldbooks #historyfacts
+
+## Modifiche
+- 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "Does your dog actually have a job, or is it the boss?" (prima: "What colour is your dog, and what is its job?"). Link della slide 6 in Buffer con `?v=2`.

@@ -26,3 +26,6 @@ Nel 793 gli uomini del Nord saccheggiarono il monastero di Lindisfarne, e il cro
 ✍️ Traduzione: Dusty Folios
 
 #vikings #anglosaxon #lindisfarne #oldbooks #historyfacts
+
+## Modifiche
+- 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "Have you ever felt a bad omen before something went wrong?" (prima: "What do you think the “dragons” really were?"). Link della slide 6 in Buffer con `?v=2`.

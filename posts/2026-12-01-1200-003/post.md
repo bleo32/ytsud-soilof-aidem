@@ -27,3 +27,6 @@ Questa è storia, non un consiglio medico.
 ✍️ Traduzione: Dusty Folios
 
 #herbalism #medievalmedicine #sage #oldbooks #historyfacts
+
+## Modifiche
+- 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "Which grandma remedy do you still secretly trust?" (prima: "Which herb could you never give up?"). Link della slide 6 in Buffer con `?v=2`.

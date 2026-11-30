@@ -26,3 +26,6 @@ Le Opere e i giorni di Esiodo, scritte intorno al 700 a.C., trasformano il cielo
 ✍️ Traduzione: Dusty Folios
 
 #hesiod #pleiades #ancientgreece #oldbooks #historyfacts
+
+## Modifiche
+- 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "When did you last really look at the night sky?" (prima: "Can you find the Pleiades in the night sky?"). Link della slide 6 in Buffer con `?v=2`.

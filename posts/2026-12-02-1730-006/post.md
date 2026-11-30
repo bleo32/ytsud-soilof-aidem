@@ -27,3 +27,6 @@ Il messaggio di Saadi è semplice: l’umanità è un solo corpo, e chi ignora i
 ✍️ Traduzione: Dusty Folios
 
 #saadi #persianpoetry #gulistan #oldbooks #historyfacts
+
+## Modifiche
+- 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "Can we still feel everyone’s pain, or have we gone numb?" (prima: "Which line would you weave into a carpet?"). Link della slide 6 in Buffer con `?v=2`.

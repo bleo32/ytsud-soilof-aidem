@@ -25,3 +25,6 @@ Questi versi sono pronunciati da Odino nell’Hávamál, un poema di consigli gi
 ✍️ Traduzione: Dusty Folios
 
 #havamal #vikings #norsemythology #oldbooks #historyfacts
+
+## Modifiche
+- 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "Would you rather be rich, or well remembered?" (prima: "What would you like people to say about you?"). Link della slide 6 in Buffer con `?v=2`.
