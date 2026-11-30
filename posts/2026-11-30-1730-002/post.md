@@ -25,3 +25,6 @@ Lo disse a Zilu, il suo discepolo più audace e impulsivo: sapere significa esse
 ✍️ Traduzione: Dusty Folios
 
 #confucius #analects #philosophy #oldbooks #historyfacts
+
+## Modifiche
+- 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) cambiata in "How powerful does it feel to say “I don’t know”?" (prima: "When did you last say I don't know out loud?"), più provocatoria per spingere i commenti. Link della slide 6 in Buffer con `?v=2`.
