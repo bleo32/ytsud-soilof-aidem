@@ -25,6 +25,7 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 008 | 03/12/2026 17:30 | Hokusai, Poesia dell'imperatore Tenchi, c. 1835–36 (stampa, non libro) – archive.org `clevelandart-1916.1164-poem-by-emperor-tenc` | Cleveland Museum of Art | CC0 1.0 |
 | 009 | 04/12/2026 12:00 | Hitopadesa, ed. Müller, Londra 1864 – archive.org `firstbookofhitop00ml` n29 | Harold B. Lee Library, BYU | Nessuna licenza indicata – eccezione del 30/11/2026 |
 | 010 | 04/12/2026 17:30 | Hesiodi opera, Basilea 1542 – archive.org `ARes30405` n42 | Biblioteca de la Universidad de Sevilla | Public Domain Mark 1.0 |
+| 011 | 05/12/2026 12:00 | De civilitate morum puerilium, Colonia 1530 – e-rara `10271210` (IIIF 10271216) | Zentralbibliothek Zürich | Public Domain Mark 1.0 |
 
 ## Fonti scartate per licenza
 - Duke University, Regimen sanitatis 1500 (`regimensanitatis00arna`): licenza non indicata e politica del sito "uso non commerciale" → scartata.
