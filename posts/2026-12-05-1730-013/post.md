@@ -1,7 +1,7 @@
 # Post 013 – Hippocrates, fever after childbirth (link to Semmelweis)
 
 - Uscita prevista: 2026-12-05 17:30 (Europe/Rome)
-- Stato: bozza Buffer da approvare (Buffer ID: da aggiungere)
+- Stato: bozza Buffer da approvare (Buffer ID 6b0e8086573fd523b5128cc9)
 - Design Canva: DAHceHJHqO0
 - Tema: medicina / storia · Cultura: Grecia antica
 - Richiesta dell'utente (01/12/2026): un post del 5/12 che rimandi alla storia di Ignaz Semmelweis. Scelta dell'utente: testo pre-1700 (Ippocrate) e Semmelweis nella slide "today we know", per rispettare il limite del 1700.
