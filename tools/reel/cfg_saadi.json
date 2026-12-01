@@ -1,0 +1,89 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-02-1730-006/source-scan.jpg",
+ "label": "SAADI · PERSIA · 1258",
+ "rtl": true,
+ "radius": 26,
+ "hook": [
+  "A Persian poem",
+  "that now hangs",
+  "at the UN."
+ ],
+ "hook_size": 100,
+ "wide": [
+  900,
+  538,
+  1077
+ ],
+ "mid": [
+  800,
+  760,
+  1000
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     140,
+     465,
+     745,
+     560
+    ]
+   ],
+   "cam0": [
+    600,
+    634,
+    900
+   ],
+   "cam1": [
+    330,
+    634,
+    900
+   ]
+  },
+  {
+   "lines": [
+    [
+     290,
+     820,
+     1630,
+     935
+    ]
+   ],
+   "cam0": [
+    1380,
+    999,
+    900
+   ],
+   "cam1": [
+    540,
+    999,
+    900
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "text": [
+    "The children of Adam are limbs",
+    "of one another. […]"
+   ]
+  },
+  {
+   "text": [
+    "You who feel nothing for others’",
+    "suffering do not deserve",
+    "to be called human."
+   ]
+  }
+ ],
+ "context": [
+  "Saadi, Gulistan · Shiraz, 1258",
+  "Today, woven into a carpet",
+  "at the UN."
+ ],
+ "question": [
+  "Can we still feel",
+  "everyone’s pain, or",
+  "have we gone numb?"
+ ]
+}

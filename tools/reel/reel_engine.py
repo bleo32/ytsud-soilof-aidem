@@ -3,7 +3,7 @@ import numpy as np, subprocess, math, sys, json, importlib
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 BAR=2.4; W,H,FPS=1080,1920,30
 F='/home/claude/fonts/EBG.ttf'
-def words(lines): return sum(len(l.replace('[…]','').split()) for l in lines)
+def words(lines): return sum(len([w for w in l.replace('[…]','').split() if w not in ('·','—','–')]) for l in lines)
 def bars_for(lines,wps,extra): return max(1,math.ceil((words(lines)/wps+extra)/BAR))
 def plan_timeline(cfg):
     T=[]; t=0
@@ -73,7 +73,7 @@ def render(cfg,T,dur,out):
     # tempi delle passate: ogni gruppo nella prima parte del suo blocco, riga dopo riga in proporzione alla lunghezza
     sweeps=[]
     for g,s in zip(groups,trs):
-        L=[r[2]-r[0] for r in g['lines']]; tot=sum(L); a=s['t0']+0.2; span=min(2.2,(s['t1']-s['t0'])*0.6); acc=a; sw=[]
+        L=[r[2]-r[0] for r in g['lines']]; tot=sum(L); a=s['t0']+0.2; span=min((s['t1']-s['t0'])*0.75,max(2.4,tot/450)); acc=a; sw=[]
         for l in L: d=span*l/tot; sw.append((acc,acc+d)); acc+=d
         sweeps.append(sw)
     # telecamera
