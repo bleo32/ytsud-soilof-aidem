@@ -78,14 +78,16 @@ def render(cfg,T,dur,out):
         sweeps.append(sw)
     # telecamera
     tt=T[0]; z=T[1]; c=next(s for s in T if s['kind']=='ctx'); q=T[-1]
-    wide=cfg['wide']; keys=[(0,*wide),(tt['t1'],wide[0],wide[1]-18,wide[2]*0.93)]
+    wide=cfg['wide']; keys=[(0,*wide),(tt['t1'],wide[0]+25,wide[1]-30,wide[2]*0.80)]
     for g,s,sw in zip(groups,trs,sweeps):
         keys.append((s['t0'],*g['cam0'])); keys.append((sw[-1][1],*g['cam1']))
     keys.append((c['t0']+0.6,*cfg['mid'])); keys.append((q['t0'],cfg['mid'][0]+40,cfg['mid'][1]-10,cfg['mid'][2])); keys.append((dur,*wide))
     keys.sort(key=lambda k:k[0])
     def cam(t):
         for (t0,*a),(t1,*b) in zip(keys,keys[1:]):
-            if t<=t1: k=ss(t0,t1,t); return [x+(y-x)*k for x,y in zip(a,b)]
+            if t<=t1:
+                k=ss(t0,t1,t) if t0>0 else 1-(1-lin(t0,t1,t))**2
+                return [x+(y-x)*k for x,y in zip(a,b)]
         return keys[-1][1:]
     col=lambda f: np.repeat(np.array([f(y) for y in range(H)],np.float32)[:,None],W,1)[...,None]
     grad=col(lambda y:min(1,max(0,(y-930)/400))**0.9*0.95); top=col(lambda y:max(0,(320-y)/320)*0.55); dof=col(lambda y:min(1,abs(y-720)/460))
@@ -127,6 +129,10 @@ def render(cfg,T,dur,out):
                 mc=np.asarray(Image.fromarray((m*255).astype(np.uint8)).resize((W,H),Image.BILINEAR,box=box),dtype=np.float32)/255
                 if rtl: hl=np.maximum(hl,mc*(xs>r[2]-(r[2]-r[0])*pr)[None,:])
                 else: hl=np.maximum(hl,mc*(xs<r[0]+(r[2]-r[0])*pr)[None,:])
+        tz=ss(0.15,0.55,t)*(1-ss(1.7,2.2,t))
+        if tz>0:
+            m0=masks[0][0]; mc=np.asarray(Image.fromarray((m0*255).astype(np.uint8)).resize((W,H),Image.BILINEAR,box=box),dtype=np.float32)/255
+            hl=np.maximum(hl,mc*tz)
         hl=hl[...,None]*fo
         small=fr.resize((W//6,H//6)).filter(ImageFilter.GaussianBlur(2.5)).resize((W,H),Image.BILINEAR)
         img=np.asarray(fr,dtype=np.float32)*(1-dof)+np.asarray(small,dtype=np.float32)*dof
