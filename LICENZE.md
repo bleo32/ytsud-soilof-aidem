@@ -27,6 +27,7 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 010 | 04/12/2026 17:30 | Hesiodi opera, Basilea 1542 – archive.org `ARes30405` n42 | Biblioteca de la Universidad de Sevilla | Public Domain Mark 1.0 |
 | 011 | 05/12/2026 12:00 | De civilitate morum puerilium, Colonia 1530 – e-rara `10271210` (IIIF 10271216) | Zentralbibliothek Zürich | Public Domain Mark 1.0 |
 | 012 | 05/12/2026 17:30 | Erpenius, Arabicae linguae tyrocinium, Leida 1656 – archive.org `arabicaelinguaet00erpe` n184 | Getty Research Institute | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 014 | 05/12/2026 12:00 | Cicerone, De officiis, Magonza (Fust e Schoeffer) 1465 – loc.gov item 50049560, immagine 0104 | Library of Congress (Rosenwald) | "Not aware of any copyright or other restrictions" (LoC) |
 | 013 | 05/12/2026 17:30 | Hippocratis Coi opera, ed. Mercuriale, Venezia 1588 – archive.org `ARes04101` n257 | Biblioteca de la Universidad de Sevilla | Public Domain Mark 1.0 |
 
 ## Fonti scartate per licenza
