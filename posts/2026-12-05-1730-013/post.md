@@ -1,0 +1,33 @@
+# Post 013 – Hippocrates, fever after childbirth (link to Semmelweis)
+
+- Uscita prevista: 2026-12-05 17:30 (Europe/Rome)
+- Stato: bozza Buffer da approvare (Buffer ID: da aggiungere)
+- Design Canva: DAHceHJHqO0
+- Tema: medicina / storia · Cultura: Grecia antica
+- Richiesta dell'utente (01/12/2026): un post del 5/12 che rimandi alla storia di Ignaz Semmelweis. Scelta dell'utente: testo pre-1700 (Ippocrate) e Semmelweis nella slide "today we know", per rispettare il limite del 1700.
+- Rotazione: segue Esiodo (Grecia, 4/12 17:30), ma in mezzo c'è il post del 5/12 12:00, che deve essere di un'altra cultura.
+
+## Fonti
+- Testo: *Epidemie* I, malato 4 (la moglie di Filino a Taso), Corpus ippocratico, c. 410–400 a.C. Slide 2 trascritta dalla stampa del 1588, p. 98 (inizio del caso) e p. 99 (fine: "εἰκοστῇ ἀπέθανε"): "Ἐν Θάσῳ Φιλίνου γυναῖκα, θυγατέρα τεκοῦσαν, κατὰ φύσιν καθάρσεως γινομένης, καὶ τ’ ἄλλα κούφως διάγουσαν, τεσσαρεσκαιδεκάτην ἐοῦσαν μετὰ τὸν τόκον, πῦρ ἔλαβε μετὰ ῥίγεος. […] Εἰκοστῇ ἀπέθανε."
+- Traduzione: Dusty Folios, dal greco, confrontata con la traduzione latina di Mercuriale nella stessa pagina ("decimaquarta a partu die febris vehemens corripuit cum rigore… Vigesima mortua est") e con Adams 1849 (pubblico dominio, "Case 4… on the fourteenth day after delivery was seized with fever, attended with rigor"). "κάθαρσις" = perdite dopo il parto (lochi), reso con "the bleeding after the birth".
+- Immagine: *Hippocratis Coi opera quae extant, Graece et Latine*, a cura di Girolamo Mercuriale, Venezia, Giunti 1588 – Biblioteca de la Universidad de Sevilla, https://archive.org/details/ARes04101 (immagine n257, p. 98), **Public Domain Mark 1.0**.
+- Contesto: *Epidemie* I e III, diari clinici giorno per giorno a Taso (Loeb, W.H.S. Jones 1923, Case IV; Robin Lane Fox / Lit Hub sulle *Epidemie* come prime cartelle cliniche). Altre puerpere nello stesso libro: casi V (moglie di Epicrate) e XI (moglie di Dromeade); nella descrizione generale "dopo il parto si ammalavano, e queste soprattutto morivano".
+- Slide 5 ("today we know"): febbre puerperale come infezione dopo il parto; Semmelweis, 1847, Ospedale generale di Vienna, lavaggio delle mani con cloruro di calce dopo le autopsie; mortalità ridotta di circa dieci volte (Wikipedia "Ignaz Semmelweis" e "Contemporary reaction to Ignaz Semmelweis"; Britannica; PBS; Science History Institute); internato in manicomio dai colleghi nel 1865 e morto lì lo stesso anno (Wikipedia, Britannica). "Probably": diagnosi retrospettiva, non certa.
+- Nota per il verificatore: la versione popolare ("rinchiuso perché diceva di lavarsi le mani") semplifica. Le fonti dicono che fu internato nel 1865 dopo un crollo nervoso, dopo anni di rifiuto delle sue idee. Nella slide si scrive solo "Few believed him. He died in an asylum in 1865": nessun nesso causale diretto.
+
+## Didascalia
+
+A mother in ancient Greece gave birth, was doing well, then caught a fever. Her doctor wrote down every day until the end.
+More than 2,000 years later, Ignaz Semmelweis found what was spreading the fever in Vienna’s maternity wards: doctors’ unwashed hands.
+—
+Una madre nell’antica Grecia partorì, stava bene, poi le venne la febbre. Il suo medico annotò ogni giorno, fino alla fine.
+Più di 2.000 anni dopo, Ignaz Semmelweis scoprì cosa diffondeva la febbre nei reparti di maternità di Vienna: le mani non lavate dei medici.
+
+📜 Hippocratic Corpus, Epidemics I, case 4 (c. 400 BC)
+🏛 Hippocratis Coi opera, ed. Girolamo Mercuriale, Venice 1588 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios
+
+#hippocrates #historyofmedicine #semmelweis #oldbooks #historyfacts
+
+## Modifiche
