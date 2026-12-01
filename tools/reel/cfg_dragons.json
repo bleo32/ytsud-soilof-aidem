@@ -1,0 +1,137 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-03-1200-007/source-scan.jpg",
+ "label": "ANGLO-SAXON CHRONICLE · AD 793",
+ "hook": [
+  "First, fiery dragons",
+  "in the sky.",
+  "Then, the Vikings."
+ ],
+ "hook_size": 94,
+ "wide": [
+  450,
+  538,
+  1077
+ ],
+ "mid": [
+  460,
+  700,
+  1000
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     470,
+     382,
+     800,
+     422
+    ],
+    [
+     88,
+     428,
+     800,
+     468
+    ]
+   ],
+   "cam0": [
+    620,
+    542,
+    900
+   ],
+   "cam1": [
+    350,
+    580,
+    900
+   ]
+  },
+  {
+   "lines": [
+    [
+     225,
+     557,
+     800,
+     597
+    ],
+    [
+     88,
+     600,
+     228,
+     640
+    ]
+   ],
+   "cam0": [
+    500,
+    722,
+    900
+   ],
+   "cam1": [
+    330,
+    740,
+    900
+   ]
+  },
+  {
+   "lines": [
+    [
+     178,
+     726,
+     800,
+     766
+    ],
+    [
+     88,
+     767,
+     800,
+     807
+    ],
+    [
+     88,
+     810,
+     510,
+     850
+    ]
+   ],
+   "cam0": [
+    500,
+    912,
+    900
+   ],
+   "cam1": [
+    400,
+    912,
+    900
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "text": [
+    "[…] Dire portents came over",
+    "the land of Northumbria […]"
+   ]
+  },
+  {
+   "text": [
+    "and fiery dragons were seen",
+    "flying in the air […]"
+   ]
+  },
+  {
+   "text": [
+    "the raiding of heathen men […]",
+    "destroyed God’s church",
+    "on Lindisfarne […]"
+   ]
+  }
+ ],
+ "context": [
+  "Lindisfarne, England · AD 793",
+  "The first recorded Viking raid",
+  "on England."
+ ],
+ "question": [
+  "Have you ever felt",
+  "a bad omen before",
+  "something went wrong?"
+ ]
+}
