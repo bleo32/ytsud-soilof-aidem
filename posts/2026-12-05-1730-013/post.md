@@ -31,3 +31,26 @@ Più di 2.000 anni dopo, Ignaz Semmelweis scoprì cosa diffondeva la febbre nei 
 #hippocrates #historyofmedicine #semmelweis #oldbooks #historyfacts
 
 ## Modifiche
+
+- 01/12/2026 (sera): nuova copertina con la scansione `slide-01-cover.jpg` (script `tools/copertine_005_014.py`). Da sostituire alla slide 1 in Buffer.
+- 01/12/2026: Reel `reel.mp4` (31,2 s, musica "mito", scheda `tools/reel/cfg_hippocrates.json`, scansione `reel-scan.jpg` = ritaglio di ARes04101 n257), da programmare il 05/12 alle 21:00.
+
+### Didascalia del Reel
+She gave birth safely. Then came the fever.
+A Greek doctor followed her case day by day around 400 BC. In 1847 Ignaz Semmelweis showed that doctors’ hands spread childbed fever, the likely cause.
+Send this to someone who needs it.
+—
+Partorì senza problemi. Poi arrivò la febbre.
+Un medico greco seguì il suo caso giorno per giorno intorno al 400 a.C. Nel 1847 Ignaz Semmelweis dimostrò che erano le mani dei medici a diffondere la febbre puerperale, la causa più probabile.
+
+📜 Hippocratic Corpus, Epidemics I, case 4 (c. 400 BC)
+🏛 Hippocratis Coi opera, ed. Girolamo Mercuriale, Venice 1588 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+
+#hippocrates #historyofmedicine #semmelweis #oldbooks #historyfacts
+
+### Primo commento (da pubblicare a mano)
+📜 Full translation, context and sources: see the Semmelweis carousel on @dusty.folios
+—
+📜 Traduzione completa, contesto e fonti nel carosello su Semmelweis in @dusty.folios

@@ -29,3 +29,5 @@ La poesia è attribuita all’imperatore Tenji. Intorno al 1835 Hokusai ne fece 
 
 ## Modifiche
 - 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "Can someone who never did the work truly write about it?" (prima: "Which poem would open your own anthology?"). Link della slide 6 in Buffer con `?v=2`.
+
+- 01/12/2026 (sera): nuova copertina con la scansione `slide-01-cover.jpg` (script `tools/copertine_005_014.py`). Da sostituire alla slide 1 in Buffer.

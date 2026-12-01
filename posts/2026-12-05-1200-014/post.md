@@ -31,3 +31,5 @@ Lo scrisse nel 44 a.C., in un libro di consigli per il figlio. Questa copia fu s
 #cicero #ancientrome #latin #oldbooks #historyfacts
 
 ## Modifiche
+
+- 01/12/2026 (sera): nuova copertina con la scansione `slide-01-cover.jpg` (script `tools/copertine_005_014.py`). Da sostituire alla slide 1 in Buffer.

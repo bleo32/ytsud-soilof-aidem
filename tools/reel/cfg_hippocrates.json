@@ -1,0 +1,98 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-05-1730-013/reel-scan.jpg",
+ "label": "HIPPOCRATES · GREECE · c. 400 BC",
+ "hook": [
+  "She gave birth safely.",
+  "Then came",
+  "the fever."
+ ],
+ "hook_size": 96,
+ "wide": [
+  750,
+  690,
+  1375
+ ],
+ "mid": [
+  750,
+  820,
+  1100
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     235,
+     470,
+     1325,
+     527
+    ]
+   ],
+   "cam0": [
+    480,
+    618,
+    900
+   ],
+   "cam1": [
+    1080,
+    618,
+    900
+   ]
+  },
+  {
+   "lines": [
+    [
+     670,
+     625,
+     1325,
+     685
+    ],
+    [
+     170,
+     688,
+     1325,
+     750
+    ]
+   ],
+   "cam0": [
+    920,
+    780,
+    900
+   ],
+   "cam1": [
+    700,
+    820,
+    900
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "text": [
+    "In Thasos, Philinus’ wife",
+    "gave birth to a daughter. […]"
+   ]
+  },
+  {
+   "text": [
+    "On the fourteenth day,",
+    "a fever seized her,",
+    "with shivering. […]"
+   ]
+  },
+  {
+   "text": [
+    "On the twentieth day",
+    "she died."
+   ]
+  }
+ ],
+ "context": [
+  "Epidemics · c. 400 BC",
+  "1847: Semmelweis traces it",
+  "to doctors’ hands."
+ ],
+ "question": [
+  "Have you ever been right,",
+  "and nobody believed you?"
+ ]
+}

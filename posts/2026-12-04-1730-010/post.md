@@ -29,3 +29,26 @@ Le Opere e i giorni di Esiodo, scritte intorno al 700 a.C., trasformano il cielo
 
 ## Modifiche
 - 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "When did you last really look at the night sky?" (prima: "Can you find the Pleiades in the night sky?"). Link della slide 6 in Buffer con `?v=2`.
+
+- 01/12/2026 (sera): nuova copertina con la scansione `slide-01-cover.jpg` (script `tools/copertine_005_014.py`). Da sostituire alla slide 1 in Buffer.
+- 01/12/2026: Reel `reel.mp4` (31,2 s, musica "mito", scheda `tools/reel/cfg_hesiod.json`), da programmare il 04/12 alle 21:00.
+
+### Didascalia del Reel
+Before calendars, Greek farmers read the stars.
+Hesiod, around 700 BC: when the Pleiades rise, begin the harvest; when they set, begin the ploughing.
+Send this to someone who needs it.
+—
+Prima dei calendari, i contadini greci leggevano le stelle.
+Esiodo, intorno al 700 a.C.: quando sorgono le Pleiadi si miete, quando tramontano si ara.
+
+📜 Hesiod, Works and Days 383–384 (c. 700 BC)
+🏛 Hesiodi opera, Basel 1542 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+
+#hesiod #pleiades #ancientgreece #oldbooks #historyfacts
+
+### Primo commento (da pubblicare a mano)
+📜 Full translation, context and sources: see the Pleiades carousel on @dusty.folios
+—
+📜 Traduzione completa, contesto e fonti nel carosello sulle Pleiadi in @dusty.folios

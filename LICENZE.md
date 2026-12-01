@@ -29,6 +29,8 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 012 | 05/12/2026 17:30 | Erpenius, Arabicae linguae tyrocinium, Leida 1656 – archive.org `arabicaelinguaet00erpe` n184 | Getty Research Institute | Nessuna licenza indicata – eccezione del 30/11/2026 |
 | 014 | 05/12/2026 12:00 | Cicerone, De officiis, Magonza (Fust e Schoeffer) 1465 – loc.gov item 50049560, immagine 0104 | Library of Congress (Rosenwald) | "Not aware of any copyright or other restrictions" (LoC) |
 | 013 | 05/12/2026 17:30 | Hippocratis Coi opera, ed. Mercuriale, Venezia 1588 – archive.org `ARes04101` n257 | Biblioteca de la Universidad de Sevilla | Public Domain Mark 1.0 |
+| 015 | 06/12/2026 12:00 | Gerard, The Herball, Londra 1597, p. 1391 – archive.org `b30330944_0002` n1420 | Wellcome Collection | Public Domain Mark 1.0 |
+| 016 | 06/12/2026 17:30 | Ramusio, Navigationi et viaggi I, Venezia 1554, c. 85 (Leone Africano) – archive.org `b13151010_0002` n252 | Wellcome Collection | Public Domain Mark 1.0 |
 
 ## Fonti scartate per licenza
 - Duke University, Regimen sanitatis 1500 (`regimensanitatis00arna`): licenza non indicata e politica del sito "uso non commerciale" → scartata.
