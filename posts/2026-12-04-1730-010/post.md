@@ -54,3 +54,16 @@ Esiodo, intorno al 700 a.C.: quando sorgono le Pleiadi si miete, quando tramonta
 📜 Traduzione completa, contesto e fonti nel carosello sulle Pleiadi in @dusty.folios
 - Reel in Buffer: 6b0fd26af9cba2d54a8a11f5 (bozza, 04/12 21:00)
 - 02/12/2026: copertina sostituita in Buffer (resta programmato).
+
+## Correzioni del 02/12/2026 (dopo la verifica indipendente)
+- Gancio **"Long before apps, Greek farmers read the stars."** (decisione dell'utente: "Before calendars" era impreciso, Esiodo nomina i mesi). Cambiato in copertina (`slide-01-cover2.jpg`), didascalia del carosello ("Long before apps…" / "Molto prima delle app…"), Reel e sua didascalia.
+- Slide 2 **`slide-02-v2.jpg`**: il font del modello Canva rendeva π e μ con un carattere di riserva; il testo greco è stato ricomposto con EB Garamond fuori da Canva (il design Canva resta con il difetto).
+- Registro: la slide 4 in Buffer è `slide-04.jpg?v=2` (aggiornamento del 30/11, non registrato prima).
+- Reel **v2** (`reel-v2.mp4`, scheda `cfg_hesiod.json`): evidenziatore diviso in tre parti come la traduzione (verso 383 + "νάων" / "Ἄρχεσθ’ ἀμήτου" x 455–812 / "ἀρότοιο δὲ δυσομε-νάων" x 818–1300 + riga sotto); frasi "When the Pleiades, daughters of Atlas, are rising," / "begin the harvest;" / "and the ploughing, when they are setting."; contesto "Hesiod · c. 700 BC / A farming calendar in the stars."
+### Didascalia del Reel (aggiornata)
+Long before apps, Greek farmers read the stars.
+Hesiod, around 700 BC: when the Pleiades rise, begin the harvest; when they set, begin the ploughing.
+Send this to someone who needs it.
+—
+Molto prima delle app, i contadini greci leggevano le stelle.
+Esiodo, intorno al 700 a.C.: quando sorgono le Pleiadi si miete, quando tramontano si ara.

@@ -1,7 +1,7 @@
 # Post 014 – Cicero, greed in those who govern
 
 - Uscita prevista: 2026-12-05 12:00 (Europe/Rome)
-- Stato: bozza Buffer da approvare (Buffer ID 6b0e82f2dc7b624937aee911)
+- Stato: approvato dall'utente e programmato in Buffer (ID 6b0e82f2dc7b624937aee911)
 - Design Canva: DAHceEk5PrU
 - Tema: etica pubblica / onestà di chi governa · Cultura: Roma antica
 - Richiesta dell'utente (01/12/2026): argomento scelto da Claude, "nei dintorni della correttezza dei politici". Slide 5 e domanda tenute lontane dalla politica di oggi (nessun partito, nessun riferimento attuale).

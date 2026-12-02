@@ -47,8 +47,20 @@ Send this to someone who needs it.
 —
 Scritti nella Shiraz del Duecento, questi versi oggi sono appesi alle Nazioni Unite.
 Il messaggio di Saadi: l’umanità è un solo corpo. Quando un membro soffre, gli altri non trovano pace.
-(blocco fonti come il carosello, con "🎵 Music: Dusty Folios"; #saadi #persianpoetry #gulistan #oldbooks #historyfacts)
+📜 Saadi, Gulistan (1258), chapter 1, story 10
+🏛 Gulistan, manuscript copied in Ahmedabad in 1622 – BULAC, Paris, MS.PERS.102 (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+
+#saadi #persianpoetry #gulistan #oldbooks #historyfacts
 ### Primo commento (da pubblicare a mano)
 📜 Full translation, context and sources: see the Saadi carousel on @dusty.folios
 —
 📜 Traduzione completa, contesto e fonti nel carosello su Saadi in @dusty.folios
+
+## Correzioni del 02/12/2026 (dopo la verifica indipendente)
+- Reel **v4** (`reel-v4.mp4`, 31,2 s, scheda `tools/reel/cfg_saadi.json`), sostituito in Buffer (6b0f3fddc2cc749a77a071ab, 02/12 21:00). Correzioni:
+  - l'evidenziatore della seconda parte copriva anche "نماند قرار" (fine del distico precedente) e la coda della rubrica "حکایت": ora due gruppi, [795, 820, 1315, 935] e [360, 820, 762, 935], ricavati dai separatori rossi (x 1317–1349 e 763–794);
+  - frase 2 divisa in due ("You who feel nothing / for others’ suffering" e "do not deserve / to be called human.");
+  - contesto "Saadi · Shiraz, 1258 / Now woven into a UN carpet." (9 parole);
+  - etichetta "SAADI · SHIRAZ · 1258" come in copertina.

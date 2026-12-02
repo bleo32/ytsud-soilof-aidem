@@ -44,8 +44,19 @@ Send this to someone who needs it.
 —
 Prima, draghi di fuoco nel cielo. Poi, i vichinghi.
 Nel 793 la Cronaca anglosassone registrò presagi sulla Northumbria e, nelle stesse poche righe, il saccheggio del monastero di Lindisfarne.
-(blocco fonti come il carosello, con "🎵 Music: Dusty Folios"; #vikings #anglosaxon #lindisfarne #oldbooks #historyfacts)
+📜 Anglo-Saxon Chronicle, entry for the year 793
+🏛 Chronicon Saxonicum, ed. Edmund Gibson, Oxford 1692 – John Adams Library, Boston Public Library (via Internet Archive)
+⚖️ Public domain (1692 printing)
+✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+
+#vikings #anglosaxon #lindisfarne #oldbooks #historyfacts
 ### Primo commento (da pubblicare a mano)
 📜 Full translation, context and sources: see the Lindisfarne carousel on @dusty.folios
 —
 📜 Traduzione completa, contesto e fonti nel carosello su Lindisfarne in @dusty.folios
+
+## Correzioni del 02/12/2026 (dopo la verifica indipendente)
+- "first recorded Viking raid/attack" → **"first major"** (approvato dall'utente: la Cronaca registra già un attacco a Portland nel 787/789). Cambiato in:
+  - slide 4 in Canva (DAHcXZRX7jo, pagina 4) → `slide-04-v2.jpg`, sostituita in Buffer;
+  - didascalia del carosello: "Before the first major Viking raid on England…" / "Prima del primo grande raid vichingo in Inghilterra…";
+  - contesto del Reel: "The first major Viking raid on England." → `reel-v4.mp4`.

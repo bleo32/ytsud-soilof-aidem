@@ -1,7 +1,7 @@
 # Post 013 – Hippocrates, fever after childbirth (link to Semmelweis)
 
 - Uscita prevista: 2026-12-05 17:30 (Europe/Rome)
-- Stato: bozza Buffer da approvare (Buffer ID 6b0e8086573fd523b5128cc9)
+- Stato: approvato dall'utente e programmato in Buffer (ID 6b0e8086573fd523b5128cc9)
 - Design Canva: DAHceHJHqO0
 - Tema: medicina / storia · Cultura: Grecia antica
 - Richiesta dell'utente (01/12/2026): un post del 5/12 che rimandi alla storia di Ignaz Semmelweis. Scelta dell'utente: testo pre-1700 (Ippocrate) e Semmelweis nella slide "today we know", per rispettare il limite del 1700.
@@ -56,3 +56,8 @@ Un medico greco seguì il suo caso giorno per giorno intorno al 400 a.C. Nel 184
 📜 Traduzione completa, contesto e fonti nel carosello su Semmelweis in @dusty.folios
 - Reel in Buffer: 6b0fd26b137ce17cbbbf8b1e (bozza, 05/12 21:00)
 - 02/12/2026: copertina sostituita in Buffer (resta programmato).
+
+## Correzioni del 02/12/2026 (dopo la verifica indipendente)
+- Slide 2 **`slide-02-v2.jpg`**: greco ricomposto con EB Garamond (π e μ del font Canva sbagliati), sostituita in Buffer.
+- Proposte in attesa dell'utente: didascalia del Reel ("the likely cause" ambiguo), "[…]" dove la frase 2 del Reel toglie "after the birth", "about tenfold" nella slide 5.
+- La frase 3 del Reel ("On the twentieth day she died.") non ha evidenziatore: il testo è a p. 99, fuori dalla scansione.

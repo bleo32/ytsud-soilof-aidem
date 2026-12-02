@@ -39,7 +39,12 @@ Send this to someone who needs it.
 —
 Muore il bestiame, muoiono i parenti, morirai anche tu. Una cosa sola non muore.
 Un poema dell’epoca vichinga, Hávamál 77, scritto in Islanda intorno al 1270 in un solo manoscritto giunto fino a noi: il Codex Regius.
-(blocco fonti come il carosello, con "🎵 Music: Dusty Folios"; hashtag #havamal #vikings #norsemythology #oldbooks #historyfacts)
+📜 Hávamál, stanza 77 – Codex Regius (c. 1270)
+🏛 Codex Regius (GKS 2365 4to), photographic facsimile, Copenhagen 1891 – University of Toronto copy (via Internet Archive)
+⚖️ Public domain (1891 facsimile of a 13th-century manuscript)
+✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+
+#havamal #vikings #norsemythology #oldbooks #historyfacts
 ### Primo commento (da pubblicare a mano)
 📜 Full translation, context and sources: see the Hávamál carousel on @dusty.folios
 —

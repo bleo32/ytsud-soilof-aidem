@@ -32,3 +32,7 @@ La poesia è attribuita all’imperatore Tenji. Intorno al 1835 Hokusai ne fece 
 
 - 01/12/2026 (sera): nuova copertina con la scansione `slide-01-cover.jpg` (script `tools/copertine_005_014.py`). Da sostituire alla slide 1 in Buffer.
 - 02/12/2026: copertina sostituita in Buffer (resta programmato).
+
+## Correzioni del 02/12/2026 (dopo la verifica indipendente)
+- Copertina **`slide-01-cover2.jpg`**: etichetta con la data della poesia "EMPEROR TENJI · JAPAN · 7TH CENTURY" (decisione dell'utente: la data in etichetta è quella del testo, non della stampa del c. 1835); riquadro dell'evidenziatore esteso al fondo delle colonne (y 590–1250 su `source-page.jpg`). Sostituita in Buffer.
+- Restano da decidere (proposte all'utente): il gancio "Japan’s favourite poetry book" e "best-loved" in didascalia sono superlativi senza fonte; nel credito della slide 2 manca "c." davanti a 1835–36.
