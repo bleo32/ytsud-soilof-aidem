@@ -64,3 +64,7 @@ Il messaggio di Saadi: l’umanità è un solo corpo. Quando un membro soffre, g
   - frase 2 divisa in due ("You who feel nothing / for others’ suffering" e "do not deserve / to be called human.");
   - contesto "Saadi · Shiraz, 1258 / Now woven into a UN carpet." (9 parole);
   - etichetta "SAADI · SHIRAZ · 1258" come in copertina.
+
+## Pubblicazione (02/12/2026)
+- Carosello: uscito da Buffer alle 17:30, ma Buffer lo segna in stato "error" ("potential spam") come il 005 (falso errore). Non riprovarlo (6b0ca25a29c771e720e04e7d).
+- Reel: **pubblicato a mano dall'utente dall'app alle 19:57** (video `reel-v4.mp4`, didascalia del Reel qui sopra, primo commento a mano). Il post Buffer del Reel (6b0f3fddc2cc749a77a071ab) è stato cancellato dall'utente. Statistiche del Reel: dagli Insights di Instagram, non da Buffer.

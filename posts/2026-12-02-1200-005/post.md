@@ -32,3 +32,8 @@ Columella spiega perché: un cane da pastore bianco non si confonde con il lupo 
 
 - 01/12/2026 (sera): nuova copertina con la scansione `slide-01-cover.jpg` (script `tools/copertine_005_014.py`). Da sostituire alla slide 1 in Buffer.
 - 02/12/2026: copertina sostituita in Buffer (resta programmato).
+
+## Pubblicazione (02/12/2026)
+- Uscito da Buffer all'ora prevista (12:00 circa), ma Buffer lo segna in stato "error" con "Instagram flagged this post as potential spam" (falso errore: il post è su Instagram).
+- L'utente, credendolo fallito, lo aveva ripubblicato a mano dall'app; la copia manuale è stata rimossa. Resta quella di Buffer.
+- Il post in errore resta in Buffer (6b0ca25a7409e3e862b78998): non riprovarlo.
