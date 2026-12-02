@@ -1,6 +1,6 @@
 # Historygram – impostazione della pubblicazione automatica
 
-Aggiornato il 02/12/2026. Documenti collegati: `claude/guida-di-stile-historygram.md` (regole editoriali, copertina e Reel), `claude/reel-e-copertine-historygram.md` (manuale tecnico di copertine, Reel e musiche), `claude/fonti-historygram.md` (fonti e licenze).
+Aggiornato il 02/12/2026 (dopo la verifica indipendente e le correzioni). Documenti collegati: `claude/guida-di-stile-historygram.md` (regole editoriali, copertina e Reel), `claude/reel-e-copertine-historygram.md` (manuale tecnico di copertine, Reel e musiche), `claude/fonti-historygram.md` (fonti e licenze).
 
 ## Account
 - Instagram: **@dusty.folios** (creato come @historygram2026, rinominato il 29/11/2026). Account professionale **Creator**.
@@ -33,7 +33,7 @@ Aggiornato il 02/12/2026. Documenti collegati: `claude/guida-di-stile-historygra
 - **Internet Archive**: la ricerca restituisce la licenza (`licenseurl`). Solo Public Domain Mark / CC0, e NON da biblioteche statali italiane (molti "bub_gb_" sono della BNC di Roma: esclusi). Immagini: `https://archive.org/download/<id>/page/n<N>_w1600.jpg`. Per trovare un passo: "search inside" (`fulltext/inside.php`) sulle stampe in caratteri romani; OCR `_djvu.txt` per le edizioni interlineari; gotico e manoscritti → stimare la posizione e scorrere le miniature.
 - Fonti con licenza chiara usate finora: Boston Public Library, Bibliothèque Sainte-Geneviève, Universidad de Sevilla (ARes…), Wellcome Collection (b…) su IA (PDM); BULAC (PDM); Library of Congress / WDL ("no known restrictions"); e-rara (PDM, diritti nel campo `dc:rights` dell'OAI; IIIF `https://www.e-rara.ch/i3f/v20/<id>/full/full/0/default.jpg`); Cleveland Museum of Art (CC0).
 - **Eccezione accettata dall'utente (30/11/2026)**: scansioni senza licenza esplicita di opere in pubblico dominio (004 Codex Regius 1891, 007 Gibson 1692, 009 Müller 1864, 012 Erpenius 1656). Si scrive "Public domain" con la data dell'opera e si segnala in `post.md` e `LICENZE.md`.
-- Canva rende cinese, persiano, greco politonico e devanagari (persiano centrato e non corsivo; greco non corsivo).
+- Canva rende cinese, persiano e devanagari (persiano centrato e non corsivo). **Greco: il font del modello (fontRef YAFdJhX-538) non ha π e μ** e li sostituisce con un carattere di riserva più piccolo; l'API di Canva non permette di cambiare font. Finché non si cambia il font a mano nel modello, il testo greco della slide 2 si ricompone con EB Garamond fuori da Canva → `slide-02-v2.jpg` (fatto per 010 e 013).
 - Wellcome: il manifest b13150637 (Catone 1543) contiene per errore le immagini di un libro di Erasmo.
 
 ## Identità grafica (approvata il 29/11/2026)
@@ -60,7 +60,7 @@ Aggiornato il 02/12/2026. Documenti collegati: `claude/guida-di-stile-historygra
 - Alternative valutate: Metricool, Make (scartato), Meta Business Suite e API diretta (sconsigliate). Fase 2 possibile: tool su Samsung S10 Lite con l'API ufficiale (mai automazione dell'app Instagram).
 
 ## Post: registro sintetico (dettagli nei `post.md`)
-| N. | Uscita | Tema · cultura | Buffer ID | Stato al 02/12 mattina |
+| N. | Uscita | Tema · cultura | Buffer ID | Stato al 02/12 (dopo le correzioni) |
 |---|---|---|---|---|
 | 001 | 30/11 12:07 | Catone, comprare un podere · Roma | 6b0c9b87ccd88670283146b1 | pubblicato |
 | 002 | 30/11 13:23 | Confucio, "non lo so" · Cina | 6b0ca25829c771e720e04d81 | pubblicato (anticipato) |
@@ -70,22 +70,22 @@ Aggiornato il 02/12/2026. Documenti collegati: `claude/guida-di-stile-historygra
 | 004 | 01/12 17:30 | Hávamál 77 · norreno | 6b0ca2593e3c740122eee683 | pubblicato con copertina nuova (`-cover2`, strofa 77) |
 | 005 | 02/12 12:00 | Columella, cane bianco e nero · Roma | 6b0ca25a7409e3e862b78998 | programmato, copertina nuova |
 | 006 | 02/12 17:30 | Saadi, Bani Adam · Persia | 6b0ca25a29c771e720e04e7d | programmato, copertina nuova |
-| 007 | 03/12 12:00 | Cronaca anglosassone 793 · Inghilterra | 6b0d0790f861a56d875be612 | programmato, copertina nuova |
-| 008 | 03/12 17:30 | Hyakunin isshu 1, Tenji · Giappone | 6b0d0790f3fb6202569e17c6 | programmato, copertina nuova |
+| 007 | 03/12 12:00 | Cronaca anglosassone 793 · Inghilterra | 6b0d0790f861a56d875be612 | programmato; slide 4 `-v2` e didascalia "first major" |
+| 008 | 03/12 17:30 | Hyakunin isshu 1, Tenji · Giappone | 6b0d0790f3fb6202569e17c6 | programmato; copertina `-cover2` (data della poesia) |
 | 009 | 04/12 12:00 | Hitopadesha, lo sciocco · India | 6b0d0791fdca5b489436c68d | programmato, copertina nuova |
-| 010 | 04/12 17:30 | Esiodo, Pleiadi · Grecia | 6b0d07913e3c7401221bc8c5 | programmato, copertina nuova |
+| 010 | 04/12 17:30 | Esiodo, Pleiadi · Grecia | 6b0d07913e3c7401221bc8c5 | programmato; copertina `-cover2` "Long before apps", slide 2 `-v2` (greco), didascalia aggiornata |
 | 014 | 05/12 12:00 | Cicerone, De officiis 2.77 · Roma | 6b0e82f2dc7b624937aee911 | programmato, copertina nuova |
-| 013 | 05/12 17:30 | Ippocrate / Semmelweis · Grecia | 6b0e8086573fd523b5128cc9 | programmato, copertina nuova |
+| 013 | 05/12 17:30 | Ippocrate / Semmelweis · Grecia | 6b0e8086573fd523b5128cc9 | programmato; slide 2 `-v2` (greco) |
 | 015 | 06/12 12:00 | Gerard, oche dalle conchiglie · Inghilterra | 6b0fd26b88d9be09f5d54548 | **bozza da approvare** |
-| 016 | 06/12 17:30 | Leone Africano, libri di Timbuctù · Mali | 6b0fd26c841a104dfb2d4eeb | **bozza da approvare** (voce "dubbio": ritaglio della slide 2) |
+| 016 | 06/12 17:30 | Leone Africano, libri di Timbuctù · Mali | 6b0fd26c841a104dfb2d4eeb | **bozza da approvare**; copertina `-cover2` senza righe offensive (dubbio residuo: slide 2) |
 
 ### Reel (uno al giorno, 21:00)
 | Giorno | Reel | Durata | Buffer ID | Stato |
 |---|---|---|---|---|
 | 01/12 | Hávamál 77 (`reel-v2.mp4`) | 21,6 s | 6b0edd881724cfd3a9d66023 | pubblicato alle 21:02 |
-| 02/12 | Saadi (`reel-v3.mp4`) | 28,8 s | 6b0f3fddc2cc749a77a071ab | programmato |
-| 03/12 | Draghi su Lindisfarne (`reel-v3.mp4`) | 31,2 s | 6b0eecfedadbfb8ee9229b0d | programmato |
-| 04/12 | Esiodo, Pleiadi (`reel.mp4`) | 31,2 s | 6b0fd26af9cba2d54a8a11f5 | **bozza da approvare** |
+| 02/12 | Saadi (`reel-v4.mp4`) | 31,2 s | 6b0f3fddc2cc749a77a071ab | programmato |
+| 03/12 | Draghi su Lindisfarne (`reel-v4.mp4`) | 31,2 s | 6b0eecfedadbfb8ee9229b0d | programmato |
+| 04/12 | Esiodo, Pleiadi (`reel-v2.mp4`) | 28,8 s | 6b0fd26af9cba2d54a8a11f5 | **bozza da approvare** |
 | 05/12 | Ippocrate / Semmelweis (`reel.mp4`) | 31,2 s | 6b0fd26b137ce17cbbbf8b1e | **bozza da approvare** |
 
 - 01/12 sera: il Reel di Saadi v2 (6b0edff492546ad156a1723b) è uscito per errore alle 22:44; l'utente lo ha cancellato da Instagram e ha duplicato il post. In Buffer restano **due bozze duplicate senza data** dello stesso Reel (6b0f483e9e0adb4dceb98bea, 6b0f46c1b6fe6d9f77ccf47a): da cancellare (le cancella l'utente).
@@ -124,7 +124,7 @@ Tre ruoli, in contesti separati; i verificatori vedono solo il post finito.
 - Stile: rispetta la guida di stile.
 
 ## Regola di validazione
-- **Dal 30/11 al 29/12/2026: tutti i post e i Reel vanno in bozza** in Buffer, anche con verdetto positivo. Gli scartati restano scartati.
+- **Dal 30/11 al 29/12/2026: tutti i post e i Reel si creano in bozza** in Buffer, anche con verdetto positivo, e **li programma solo l'utente** (approvandoli dall'app). Claude può modificare un post già programmato (immagini, video, testo) senza cambiarne lo stato. Gli scartati restano scartati.
 - Dopo: in coda se tutto è verificato e ok; bozza se c'è un "non verificata" o un "dubbio"; scartato (cartella `scartati/`, con il motivo) se c'è un "errata" o una "violazione". Nel dubbio, sempre bozza.
 
 ## Meccanismo di apprendimento
@@ -146,9 +146,17 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
   - **musiche approvate**: "mito" (base), Giappone, Cina;
   - **durata dei Reel calcolata dal testo**, a battute intere, obiettivo 25–32 s; apertura dinamica;
   - nel Reel resta "Send this to someone who needs it."; il rimando al carosello va nel **primo commento, pubblicato a mano dall'utente**;
-  - guida di stile v1.3.
+  - guida di stile v1.3 e v1.4.
+- 02/12 (dopo la verifica indipendente, decisioni dell'utente):
+  - correzioni applicate: Reel di Saadi (evidenziatore e testi), copertina di Timbuctù senza righe offensive, Reel di Esiodo (evidenziatore e testi), greco delle slide 2 di 010 e 013;
+  - 007: "first major Viking raid" al posto di "first recorded";
+  - 008: nell'etichetta la data della poesia (VII secolo), non della stampa;
+  - 010: gancio "Long before apps";
+  - guida di stile v1.5 (pulizia delle regole contraddittorie).
 
 ## Decisioni aperte
+- **Proposte di testo in attesa dell'utente** (dalla verifica del 02/12): Ippocrate 013 (didascalia del Reel "the likely cause", […] nella frase 2 del Reel, "about tenfold" nella slide 5); Gerard 015 (slide 3 con una frase che la slide 2 non ha, "most popular", "no one ever saw their eggs"); Hokusai 008 (superlativo "favourite / best-loved", "c." nel credito della slide 2).
+- 016: la slide 2 lascia leggibile "molte schiave & schiavi" (tema sensibile, non termine offensivo): decisione dell'utente.
 - Passaggio a Buffer **Essentials** (limite di 10 raggiunto; darebbe anche il primo commento automatico).
 - Creazione delle attività pianificate (giornaliera e revisione settimanale).
 - Durata dei Reel: confronto tra Hávamál (21,6 s) e i Reel da 29–31 s dopo 5–6 Reel per tipo (tempo medio di visione e percentuale vista in Buffer).

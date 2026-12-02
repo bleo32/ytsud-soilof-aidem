@@ -1,6 +1,6 @@
 # Historygram – guida di stile
 
-Versione 1.4 · approvata dall'utente il 01/12/2026 · manuale tecnico di copertine, Reel e musiche: `claude/reel-e-copertine-historygram.md`
+Versione 1.5 · approvata dall'utente il 02/12/2026 · manuale tecnico di copertine, Reel e musiche: `claude/reel-e-copertine-historygram.md`
 Questa guida viene letta dal redattore a ogni esecuzione e dal revisore delle regole (voce "Stile" della checklist). Si modifica solo con l'approvazione dell'utente (vedi "Registro delle modifiche" in fondo).
 
 ---
@@ -37,12 +37,12 @@ Ordine (deciso il 29/11/2026): **prima inglese, poi italiano**, perché il pubbl
 4. Blocco fonti (formato al punto 6).
 5. 3-5 hashtag specifici.
 
-Emoji: nessuna nelle slide; al massimo 2 nella didascalia.
+Emoji: nessuna nelle slide. Nella didascalia al massimo 2, **oltre ai simboli fissi del blocco fonti** (📜 🏛 ⚖️ ✍️ e, nei Reel, 🎵), che non contano.
 
 ## 4. Regole di traduzione
 
 - Fedele al senso, in lingua moderna e scorrevole. Niente arcaismi finti ("thou", "codesto").
-- Le parti tagliate si segnano con […].
+- Le parti tagliate si segnano sempre con […], anche negli estratti dei Reel e nelle didascalie. I puntini "…" senza parentesi si usano solo come pausa nel gancio (es. "was… books."), mai per un taglio.
 - Le parole senza un equivalente si lasciano in originale con una breve spiegazione (es. *praedium*, podere).
 - Se la traduzione è nostra, nel blocco fonti si scrive "Traduzione: Dusty Folios". Se è storica, si indicano traduttore e anno (solo traduttori morti da oltre 70 anni, vedi `claude/fonti-historygram.md`).
 - Mai tradurre da un'altra traduzione senza averla confrontata con l'originale.
@@ -80,15 +80,20 @@ Formato fisso nel blocco fonti:
 
 ```
 📜 Autore, *Titolo* (data o "circa" + data), passo/foglio
-🏛 Biblioteca o archivio – link
+🏛 Edizione o copia (luogo e anno di stampa) – Biblioteca o archivio (via piattaforma)
 ⚖️ Licenza dell'immagine (es. CC0, Public Domain Mark, CC BY + attribuzione)
 ✍️ Traduzione: Dusty Folios / Traduttore, anno
 ```
+
+- Il **link** alla scansione va nel `post.md`, non nella didascalia (su Instagram i link nelle didascalie non sono cliccabili).
+- Se il testo è già in inglese: "✍️ Modern English: Dusty Folios" e, nella slide 2, l'etichetta "MODERN ENGLISH →" al posto di "TRANSLATION →".
+- Nei Reel si aggiunge "🎵 Music: Dusty Folios" sulla riga ✍️.
 
 Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC/a.C.
 
 ## 7. Slide "Oggi" (entrambe le varianti approvate il 29/11/2026)
 
+- Etichette della slide 5: "today we know" (o la forma breve "today") per la variante "Oggi sappiamo che"; "then & now" per "Ieri e oggi".
 - **"Oggi sappiamo che"**: solo per fatti scientifici o storici verificati, con una fonte affidabile nel registro. Il verificatore dei fatti la controlla come ogni altra affermazione.
 - **"Ieri e oggi"**: per collegare il testo alla vita moderna, senza affermazioni da verificare. Il revisore controlla che non contenga di nascosto un'affermazione di fatto.
 - **Salute:** per i rimedi si usa sempre "Oggi sappiamo che", mai "Ieri e oggi", e la slide dice chiaramente che il rimedio è storia, non un consiglio. Formula base: "This is history, not medical advice."
@@ -140,9 +145,10 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 
 - La **scansione originale riempie tutta la slide**: ritaglio verticale della pagina, con la riga tradotta **evidenziata in oro** (#E8B43C semitrasparente, bordi arrotondati e sfumati).
 - In basso, sopra una sfumatura marrone scuro (#1E0E0A), il **gancio** in serif crema (#F7F0E6), max 3 righe.
-- In alto a sinistra, un'**etichetta bordeaux** (#7A1F1A) con "AUTORE/OPERA · LUOGO · DATA". In basso "@dusty.folios" e "swipe →" in oro (#D6B26E).
+- In alto a sinistra, un'**etichetta bordeaux** (#7A1F1A) con "AUTORE/OPERA · LUOGO · DATA". **La data è quella del testo** (o dell'autore), non della stampa o della copia (deciso il 02/12/2026, post 008: "EMPEROR TENJI · JAPAN · 7TH CENTURY", non "c. 1835"); la data della copia va nel credito della slide 2 e nella didascalia. L'etichetta del Reel è uguale a quella della copertina. In basso "@dusty.folios" e "swipe →" in oro (#D6B26E).
 - Il gancio deve **aprire una curiosità senza risolverla** (es. "Rule #1 for buying a house was written in 160 BC.").
-- **Controllo obbligatorio del verificatore:** la riga evidenziata deve essere esattamente il passo tradotto (errore del 01/12: su Hávamál era evidenziata la strofa 76 invece della 77).
+- **Controllo obbligatorio del verificatore:** la riga evidenziata deve essere esattamente il passo tradotto (errori trovati: Hávamál 76 al posto della 77, 01/12; nel Reel di Saadi un mezzo verso del distico precedente e nel Reel di Esiodo la frase 1 evidenziata sotto la frase 2, 02/12).
+- **Righe vicine:** il revisore controlla anche le righe leggibili intorno al passo, in copertina, nella slide 2 e nel Reel: niente termini offensivi visibili (errore del 02/12: copertina di Timbuctù).
 - Script: `tools/copertina.py` (repository GitHub). Nome file: `slide-01-cover.jpg`; ogni nuova versione con un nome nuovo (es. `-cover2`), perché Buffer conserva i link.
 
 ## 12. Reel – deciso il 01/12/2026
@@ -187,3 +193,4 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 | 1.2 | 30/11/2026 | Nuova sezione 5b: domanda finale "viscerale" (confessione, dilemma, "sii sincero"), con esempi sì/no; aggiornata la domanda dell'esempio di Catone; corretto il riferimento al modello Canva in uso (DAHcVP0qyRo, 4:5) | sì, 30/11/2026 (l'utente ha approvato le nuove domande dei post 001–012) |
 | 1.3 | 01/12/2026 | Nuove sezioni 11 (copertina con la scansione e la riga evidenziata) e 12 (Reel: uno al giorno, 100 BPM, 21,6 s, estratto di max ~25 parole, musiche "mito", Giappone e Cina) | sì, 01/12/2026 |
 | 1.4 | 01/12/2026 (sera) | Sezione 12: durata dei Reel calcolata dal testo (a battute intere, 25–32 s, lunghezze massime dei testi), apertura dinamica (zoom immediato e lampo d'oro), test della durata, primo commento con il rimando al carosello pubblicato a mano dall'utente | sì, 01/12/2026 |
+| 1.5 | 02/12/2026 | Pulizia dopo la verifica indipendente: emoji del blocco fonti escluse dal conteggio; link solo nel post.md; formato del blocco fonti con edizione e biblioteca; "Modern English" e "🎵 Music"; etichette della slide 5; regola dei tagli con […]; data del testo nell'etichetta di copertina e Reel; controllo delle righe vicine | sì, 02/12/2026 |

@@ -1,6 +1,6 @@
 # Historygram – manuale tecnico di copertine, Reel e musiche
 
-Aggiornato il 02/12/2026. Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
+Aggiornato il 02/12/2026 (dopo la verifica indipendente). Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
 
 ## 0. Preparazione in una sessione nuova
 1. Aggiungere il repository: `add_repo` bleo32/ytsud-soilof-aidem (accesso "push"), poi `git clone --depth 1 https://github.com/bleo32/ytsud-soilof-aidem /home/claude/ytsud-soilof-aidem` (timeout lungo: il repository pesa).
@@ -18,6 +18,8 @@ Aggiornato il 02/12/2026. Le regole editoriali (cosa scrivere, lunghezze, tono) 
   - `hook`: 3 righe con a capo espliciti, `hook_size` 84 px (ridurre se una riga sborda).
   - `label`: etichetta bordeaux #7A1F1A in alto a sinistra, "AUTORE/OPERA · LUOGO · DATA" in maiuscolo.
   - In basso, in oro #D6B26E: "@dusty.folios" a sinistra e "swipe →" a destra.
+- Altri esempi con coordinate: `tools/copertine_2026-12-02.py` (010, 008 e 016 v2; per 016 la pagina si taglia prima delle righe da escludere, così la parte mancante sfuma nel marrone scuro).
+- **Righe vicine**: prima di salvare, leggere tutte le righe visibili sopra e sotto il passo. Se c'è un termine offensivo, ritagliare la pagina più in alto o tagliare la sorgente prima di quella riga (esempio 016).
 - Uscita: `posts/<cartella>/slide-01-cover.jpg` (JPG qualità 88). Ogni rifacimento con un nome nuovo (`-cover2`), poi si aggiorna la slide 1 del post in Buffer (edit_post con tutte e 6 le immagini).
 - **Come trovare le coordinate**: disegnare una griglia sulla scansione (righe ogni 25–100 px con le etichette), guardare un'anteprima ridotta, poi controllare il risultato a vista. Correggere sempre l'altezza: la prima stima tende a cadere mezza riga sopra o sotto.
 
@@ -25,7 +27,9 @@ Aggiornato il 02/12/2026. Le regole editoriali (cosa scrivere, lunghezze, tono) 
 - Script: `tools/reel/reel_engine.py`. Uso, dalla cartella che contiene anche `mhelp.py` (gli strumenti musicali), cioè `tools/reel/` o una sua copia di lavoro:
   `cd /home/claude/ytsud-soilof-aidem/tools/reel && python3 reel_engine.py cfg_<nome>.json /home/claude/reel/<nome>`
   Produce `<nome>.wav` (musica), `<nome>-video.mp4` (video muto) e `<nome>.mp4` (finale). Stampa la scaletta con i tempi. Ci vogliono circa 4–5 minuti per un Reel da 30 s.
-- Schede già pronte (esempi da copiare): `cfg_dragons.json` (latino/inglese antico, da sinistra a destra, 3 frasi), `cfg_saadi.json` (persiano, da destra a sinistra, 2 frasi), `cfg_hesiod.json`, `cfg_hippocrates.json`.
+- Schede già pronte (esempi da copiare, tutte entro i limiti di parole dal 02/12): `cfg_dragons.json` (inglese antico, da sinistra a destra, 3 frasi), `cfg_saadi.json` (persiano, da destra a sinistra, 3 frasi), `cfg_hesiod.json` (greco, 3 frasi con evidenziatore diviso a metà riga), `cfg_hippocrates.json`.
+- **Il generatore non controlla i limiti di parole**: li calcola solo per la durata. Controllarli con `words()` prima di lanciare il rendering (gancio ≤ 10, ogni frase ≤ 10, contesto ≤ 11, domanda ≤ 11).
+- **Una frase, un gruppo**: ogni frase della traduzione deve avere come gruppo esattamente le parole originali che traduce. Se una riga contiene due frasi, il gruppo si ferma a metà riga (misurare la x su un ritaglio con righello, es. Esiodo x 455–812 e 818–1300).
 
 ### 2.1 Scheda JSON del Reel
 | Campo | Cosa contiene |
@@ -58,7 +62,7 @@ Aggiornato il 02/12/2026. Le regole editoriali (cosa scrivere, lunghezze, tono) 
 - I separatori "·", "—", "–" e […] non contano come parole.
 - Passata dell'evidenziatore: parte 0,2 s dopo l'inizio del blocco e dura `min(75% del blocco, max(2,4 s, lunghezza riga / 450 px al s))`, divisa tra le righe del gruppo in proporzione alla lunghezza.
 - Le frasi della traduzione restano tutte sullo schermo fino all'inizio del contesto.
-- Risultati: Hávamál 21,6 s (vecchio metodo), Saadi 28,8 s, draghi, Esiodo e Ippocrate 31,2 s.
+- Risultati: Hávamál 21,6 s (vecchio metodo), Esiodo 28,8 s, Saadi, draghi e Ippocrate 31,2 s.
 
 ### 2.4 Aspetto (fissato nel generatore)
 - 1080×1920, 30 fps, H.264 CRF 20 (preset veryfast), AAC 192k.
@@ -97,7 +101,9 @@ Aggiornato il 02/12/2026. Le regole editoriali (cosa scrivere, lunghezze, tono) 
 
 ## 5. Lezioni imparate (01–02/12/2026)
 - **Controllare sempre che la riga evidenziata sia il passo tradotto.** Hávamál 76 e 77 iniziano con le stesse parole: la prima copertina evidenziava la 76.
-- **Scritture da destra a sinistra**: la posizione delle parole letta a vista sull'immagine non è affidabile (rischio di vederla specchiata). Ricavare le righe dai segni sicuri, come le rubriche rosse e i separatori, e dal verso di lettura; poi controllare un fotogramma a piena risoluzione.
+- **Scritture da destra a sinistra**: la posizione delle parole letta a vista sull'immagine non è affidabile (rischio di vederla specchiata). Ricavare le righe dai segni sicuri, come le rubriche rosse e i separatori, e dal verso di lettura; poi controllare un fotogramma a piena risoluzione. Esempio Saadi: separatori rossi a x 1317–1349 e 763–794 → "نماند قرار" a destra (fine del distico precedente), poi i due mezzi versi della frase finale.
+- **Greco nelle slide di Canva**: il font del modello non ha π e μ. Ricomporre il testo della slide 2 con EB Garamond (riquadro crema sopra il testo di Canva, stessa posizione e dimensione) → `slide-02-v2.jpg`.
+- La verifica indipendente del 02/12 ha trovato 7 errori su 108 controlli, tutti dovuti a passaggi non ricontrollati: evidenziatore non allineato alla frase, limiti di parole superati, righe vicine offensive, font. Per questo il controllo finale si fa sempre con un verificatore separato.
 - L'utente vuole **tempo per leggere**: meglio 30 s leggibili che 20 s di corsa. Testi brevi e di lunghezza costante tengono i Reel tra 25 e 32 s.
 - I generatori di immagini e video (ChatGPT/Sora) ridisegnano le pagine antiche e inventano il testo: si usano solo come riferimento di stile, mai come materiale pubblicato.
 - Buffer conserva i link: ogni rifacimento va caricato con un nome nuovo.
@@ -106,7 +112,7 @@ Aggiornato il 02/12/2026. Le regole editoriali (cosa scrivere, lunghezze, tono) 
 | Post | Scheda | Scrittura | Note |
 |---|---|---|---|
 | 004 Hávamál | `reel_havamal2.py` (vecchio script a tempi fissi) | norreno, sinistra→destra | 21,6 s, unico Reel "corto" del test |
-| 006 Saadi | `cfg_saadi.json` | persiano, destra→sinistra | estratto di 2 frasi; contesto accorciato a 2 righe |
+| 006 Saadi | `cfg_saadi.json` | persiano, destra→sinistra | v4: 3 frasi, gruppi ricavati dai separatori rossi |
 | 007 Draghi | `cfg_dragons.json` | inglese antico, sinistra→destra | 3 gruppi di righe, scansione allungata in basso |
-| 010 Esiodo | `cfg_hesiod.json` | greco, sinistra→destra | 2 gruppi |
+| 010 Esiodo | `cfg_hesiod.json` | greco, sinistra→destra | v2: 3 gruppi, uno spezzato a metà riga; 28,8 s |
 | 013 Ippocrate | `cfg_hippocrates.json` | greco, sinistra→destra | scansione dedicata `reel-scan.jpg` |
