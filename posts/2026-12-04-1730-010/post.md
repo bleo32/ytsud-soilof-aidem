@@ -52,3 +52,5 @@ Esiodo, intorno al 700 a.C.: quando sorgono le Pleiadi si miete, quando tramonta
 📜 Full translation, context and sources: see the Pleiades carousel on @dusty.folios
 —
 📜 Traduzione completa, contesto e fonti nel carosello sulle Pleiadi in @dusty.folios
+- Reel in Buffer: 6b0fd26af9cba2d54a8a11f5 (bozza, 04/12 21:00)
+- 02/12/2026: copertina sostituita in Buffer (resta programmato).

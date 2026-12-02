@@ -1,7 +1,7 @@
 # Post 015 – Gerard, the barnacle geese
 
 - Uscita prevista: 2026-12-06 12:00 (Europe/Rome)
-- Stato: preparato il 01/12/2026, **da caricare in Buffer come bozza** (accesso in scrittura a GitHub mancante nella sessione del 01/12)
+- Stato: bozza Buffer creata il 02/12/2026, da approvare
 - Design Canva: DAHchg8NZ34 (cartella dusty.folios)
 - Tema: credenze popolari / storia naturale · Cultura: Inghilterra elisabettiana
 
@@ -35,3 +35,4 @@ John Gerard chiuse il suo Herball di quasi 1.400 pagine con questa “meraviglia
 4. Context
 5. Today we know
 6. "What “fact” did you believe for years that turned out false?"
+- Buffer: 6b0fd26b88d9be09f5d54548 (bozza)

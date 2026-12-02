@@ -31,3 +31,4 @@ Nel 793 gli uomini del Nord saccheggiarono il monastero di Lindisfarne, e il cro
 - 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "Have you ever felt a bad omen before something went wrong?" (prima: "What do you think the “dragons” really were?"). Link della slide 6 in Buffer con `?v=2`.
 
 - 01/12/2026 (sera): nuova copertina con la scansione `slide-01-cover.jpg` (script `tools/copertine_005_014.py`). Da sostituire alla slide 1 in Buffer.
+- 02/12/2026: copertina sostituita in Buffer (resta programmato).

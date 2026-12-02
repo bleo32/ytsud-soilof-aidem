@@ -1,7 +1,7 @@
 # Post 016 – Leo Africanus, the books of Timbuktu
 
 - Uscita prevista: 2026-12-06 17:30 (Europe/Rome)
-- Stato: preparato il 01/12/2026, **da caricare in Buffer come bozza** (accesso in scrittura a GitHub mancante nella sessione del 01/12)
+- Stato: bozza Buffer creata il 02/12/2026, da approvare
 - Design Canva: DAHchju9480 (cartella dusty.folios)
 - Tema: storia / vita quotidiana (commercio dei libri) · Cultura: Africa occidentale (Mali) vista da un autore nordafricano
 
@@ -32,3 +32,4 @@ Leone l’Africano lo vide con i suoi occhi: un re che stipendiava giudici e dot
 1. Copertina `slide-01-cover.jpg` (riga evidenziata: "& il Re grandemente honora … delle mercatantie")
 2. Originale · 3. Translation · 4. Context · 5. Today we know
 6. "Would you risk your life to save a book?"
+- Buffer: 6b0fd26c841a104dfb2d4eeb (bozza)

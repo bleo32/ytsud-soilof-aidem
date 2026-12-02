@@ -54,3 +54,5 @@ Un medico greco seguì il suo caso giorno per giorno intorno al 400 a.C. Nel 184
 📜 Full translation, context and sources: see the Semmelweis carousel on @dusty.folios
 —
 📜 Traduzione completa, contesto e fonti nel carosello su Semmelweis in @dusty.folios
+- Reel in Buffer: 6b0fd26b137ce17cbbbf8b1e (bozza, 05/12 21:00)
+- 02/12/2026: copertina sostituita in Buffer (resta programmato).
