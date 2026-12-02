@@ -1,18 +1,122 @@
 {
  "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-04-1730-010/source-scan.jpg",
  "label": "HESIOD · GREECE · c. 700 BC",
- "hook": ["Before calendars,", "Greek farmers", "read the stars."],
+ "hook": [
+  "Long before apps,",
+  "Greek farmers",
+  "read the stars."
+ ],
  "hook_size": 100,
- "wide": [840, 538, 1077],
- "mid": [800, 700, 1000],
+ "wide": [
+  840,
+  538,
+  1077
+ ],
+ "mid": [
+  800,
+  700,
+  1000
+ ],
  "groups": [
-  {"lines": [[455,238,1300,298],[530,313,665,367]], "cam0": [760,420,1000], "cam1": [700,450,1000]},
-  {"lines": [[455,393,1300,457],[530,458,665,507]], "cam0": [760,570,1000], "cam1": [700,600,1000]}
+  {
+   "lines": [
+    [
+     455,
+     238,
+     1300,
+     298
+    ],
+    [
+     530,
+     313,
+     665,
+     367
+    ]
+   ],
+   "cam0": [
+    760,
+    420,
+    1000
+   ],
+   "cam1": [
+    700,
+    450,
+    1000
+   ]
+  },
+  {
+   "lines": [
+    [
+     455,
+     393,
+     812,
+     457
+    ]
+   ],
+   "cam0": [
+    600,
+    570,
+    1000
+   ],
+   "cam1": [
+    700,
+    570,
+    1000
+   ]
+  },
+  {
+   "lines": [
+    [
+     818,
+     393,
+     1300,
+     457
+    ],
+    [
+     530,
+     458,
+     665,
+     507
+    ]
+   ],
+   "cam0": [
+    900,
+    580,
+    1000
+   ],
+   "cam1": [
+    720,
+    600,
+    1000
+   ]
+  }
  ],
  "translation": [
-  {"text": ["When the Pleiades, daughters of Atlas,", "are rising, begin the harvest;"]},
-  {"text": ["and the ploughing,", "when they are setting."]}
+  {
+   "text": [
+    "When the Pleiades, daughters of Atlas,",
+    "are rising,"
+   ]
+  },
+  {
+   "text": [
+    "begin the harvest;"
+   ]
+  },
+  {
+   "text": [
+    "and the ploughing,",
+    "when they are setting."
+   ]
+  }
  ],
- "context": ["Hesiod, Works and Days · c. 700 BC", "A farming calendar", "written in the stars."],
- "question": ["When did you last", "really look at", "the night sky?"]
+ "context": [
+  "Hesiod · c. 700 BC",
+  "A farming calendar in the stars."
+ ],
+ "question": [
+  "When did you last",
+  "really look at",
+  "the night sky?"
+ ]
 }

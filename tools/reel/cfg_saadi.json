@@ -1,6 +1,6 @@
 {
  "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-02-1730-006/source-scan.jpg",
- "label": "SAADI · PERSIA · 1258",
+ "label": "SAADI · SHIRAZ · 1258",
  "rtl": true,
  "radius": 26,
  "hook": [
@@ -43,19 +43,39 @@
   {
    "lines": [
     [
-     290,
+     795,
      820,
-     1630,
+     1315,
      935
     ]
    ],
    "cam0": [
-    1380,
+    1180,
     999,
     900
    ],
    "cam1": [
-    540,
+    930,
+    999,
+    900
+   ]
+  },
+  {
+   "lines": [
+    [
+     360,
+     820,
+     762,
+     935
+    ]
+   ],
+   "cam0": [
+    700,
+    999,
+    900
+   ],
+   "cam1": [
+    480,
     999,
     900
    ]
@@ -70,16 +90,20 @@
   },
   {
    "text": [
-    "You who feel nothing for others’",
-    "suffering do not deserve",
+    "You who feel nothing",
+    "for others’ suffering"
+   ]
+  },
+  {
+   "text": [
+    "do not deserve",
     "to be called human."
    ]
   }
  ],
  "context": [
-  "Saadi, Gulistan · Shiraz, 1258",
-  "Today, woven into a carpet",
-  "at the UN."
+  "Saadi · Shiraz, 1258",
+  "Now woven into a UN carpet."
  ],
  "question": [
   "Can we still feel",
