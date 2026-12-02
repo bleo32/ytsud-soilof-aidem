@@ -28,7 +28,7 @@ Aggiornato il 02/12/2026 (dopo la verifica indipendente). Le regole editoriali (
   `cd /home/claude/ytsud-soilof-aidem/tools/reel && python3 reel_engine.py cfg_<nome>.json /home/claude/reel/<nome>`
   Produce `<nome>.wav` (musica), `<nome>-video.mp4` (video muto) e `<nome>.mp4` (finale). Stampa la scaletta con i tempi. Ci vogliono circa 4–5 minuti per un Reel da 30 s.
 - Schede già pronte (esempi da copiare, tutte entro i limiti di parole dal 02/12): `cfg_dragons.json` (inglese antico, da sinistra a destra, 3 frasi), `cfg_saadi.json` (persiano, da destra a sinistra, 3 frasi), `cfg_hesiod.json` (greco, 3 frasi con evidenziatore diviso a metà riga), `cfg_hippocrates.json`.
-- **Il generatore non controlla i limiti di parole**: li calcola solo per la durata. Controllarli con `words()` prima di lanciare il rendering (gancio ≤ 10, ogni frase ≤ 10, contesto ≤ 11, domanda ≤ 11).
+- **Il generatore non controlla i limiti di parole**: li calcola solo per la durata. Controllarli con `words()` prima di lanciare il rendering (gancio ≤ 10, ogni frase ≤ 10, contesto ≤ 11, domanda ≤ 11). `words()` non conta "[…]" né i segni senza lettere o cifre (·, —, la virgola isolata dopo "[…],").
 - **Una frase, un gruppo**: ogni frase della traduzione deve avere come gruppo esattamente le parole originali che traduce. Se una riga contiene due frasi, il gruppo si ferma a metà riga (misurare la x su un ritaglio con righello, es. Esiodo x 455–812 e 818–1300).
 
 ### 2.1 Scheda JSON del Reel

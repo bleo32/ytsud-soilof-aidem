@@ -71,12 +71,12 @@ Aggiornato il 02/12/2026 (dopo la verifica indipendente e le correzioni). Docume
 | 005 | 02/12 12:00 | Columella, cane bianco e nero · Roma | 6b0ca25a7409e3e862b78998 | programmato, copertina nuova |
 | 006 | 02/12 17:30 | Saadi, Bani Adam · Persia | 6b0ca25a29c771e720e04e7d | programmato, copertina nuova |
 | 007 | 03/12 12:00 | Cronaca anglosassone 793 · Inghilterra | 6b0d0790f861a56d875be612 | programmato; slide 4 `-v2` e didascalia "first major" |
-| 008 | 03/12 17:30 | Hyakunin isshu 1, Tenji · Giappone | 6b0d0790f3fb6202569e17c6 | programmato; copertina `-cover3` (data della poesia, riquadro fino al fondo delle colonne) |
+| 008 | 03/12 17:30 | Hyakunin isshu 1, Tenji · Giappone | 6b0d0790f3fb6202569e17c6 | programmato; copertina `-cover4` (gancio "A classic Japanese anthology"), slide 2 `-v2` ("c. 1835–36") |
 | 009 | 04/12 12:00 | Hitopadesha, lo sciocco · India | 6b0d0791fdca5b489436c68d | programmato, copertina nuova |
 | 010 | 04/12 17:30 | Esiodo, Pleiadi · Grecia | 6b0d07913e3c7401221bc8c5 | programmato; copertina `-cover2` "Long before apps", slide 2 `-v2` (greco), didascalia aggiornata |
 | 014 | 05/12 12:00 | Cicerone, De officiis 2.77 · Roma | 6b0e82f2dc7b624937aee911 | programmato, copertina nuova |
-| 013 | 05/12 17:30 | Ippocrate / Semmelweis · Grecia | 6b0e8086573fd523b5128cc9 | programmato; slide 2 `-v2` (greco) |
-| 015 | 06/12 12:00 | Gerard, oche dalle conchiglie · Inghilterra | 6b0fd26b88d9be09f5d54548 | **bozza da approvare** |
+| 013 | 05/12 17:30 | Ippocrate / Semmelweis · Grecia | 6b0e8086573fd523b5128cc9 | programmato; slide 2 `-v2` (greco), slide 5 `-v2` ("about tenfold") |
+| 015 | 06/12 12:00 | Gerard, oche dalle conchiglie · Inghilterra | 6b0fd26b88d9be09f5d54548 | **bozza da approvare**; slide 2, 4, 5 `-v2` |
 | 016 | 06/12 17:30 | Leone Africano, libri di Timbuctù · Mali | 6b0fd26c841a104dfb2d4eeb | **bozza da approvare**; copertina `-cover2` senza righe offensive (dubbio residuo: slide 2) |
 
 ### Reel (uno al giorno, 21:00)
@@ -86,7 +86,7 @@ Aggiornato il 02/12/2026 (dopo la verifica indipendente e le correzioni). Docume
 | 02/12 | Saadi (`reel-v4.mp4`) | 31,2 s | 6b0f3fddc2cc749a77a071ab | programmato |
 | 03/12 | Draghi su Lindisfarne (`reel-v4.mp4`) | 31,2 s | 6b0eecfedadbfb8ee9229b0d | programmato |
 | 04/12 | Esiodo, Pleiadi (`reel-v2.mp4`) | 28,8 s | 6b0fd26af9cba2d54a8a11f5 | **bozza da approvare** |
-| 05/12 | Ippocrate / Semmelweis (`reel.mp4`) | 31,2 s | 6b0fd26b137ce17cbbbf8b1e | **bozza da approvare** |
+| 05/12 | Ippocrate / Semmelweis (`reel-v2.mp4`) | 31,2 s | 6b0fd26b137ce17cbbbf8b1e | **bozza da approvare** |
 
 - 01/12 sera: il Reel di Saadi v2 (6b0edff492546ad156a1723b) è uscito per errore alle 22:44; l'utente lo ha cancellato da Instagram e ha duplicato il post. In Buffer restano **due bozze duplicate senza data** dello stesso Reel (6b0f483e9e0adb4dceb98bea, 6b0f46c1b6fe6d9f77ccf47a): da cancellare (le cancella l'utente).
 - **Limite raggiunto:** con 10 post programmati, le bozze 015, 016 e i Reel del 4 e 5/12 si possono approvare solo quando escono i post del 2/12 (un posto libero per ogni post uscito).
@@ -152,12 +152,13 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
   - 007: "first major Viking raid" al posto di "first recorded";
   - 008: nell'etichetta la data della poesia (VII secolo), non della stampa;
   - 010: gancio "Long before apps";
-  - guida di stile v1.5 (pulizia delle regole contraddittorie).
+  - guida di stile v1.5 (pulizia delle regole contraddittorie);
+  - proposte approvate: 013 didascalia del Reel riscritta, […] nella frase 2 del Reel (`reel-v2.mp4`), "about tenfold" nella slide 5; 015 slide 2 con "when it is perfectly formed", "a famous English herbal", "their nests were never seen in Britain", riga 🏛 con l'edizione; 008 gancio e didascalia senza superlativo (`-cover4`), "c. 1835–36" nel credito;
+  - generatore dei Reel: `words()` non conta più la punteggiatura isolata (es. la virgola dopo "[…],"), che aggiungeva una battuta.
 
 ## Decisioni aperte
-- **Proposte di testo in attesa dell'utente** (dalla verifica del 02/12): Ippocrate 013 (didascalia del Reel "the likely cause", […] nella frase 2 del Reel, "about tenfold" nella slide 5); Gerard 015 (slide 3 con una frase che la slide 2 non ha, "most popular", "no one ever saw their eggs"); Hokusai 008 (superlativo "favourite / best-loved", "c." nel credito della slide 2).
 - 016: la slide 2 lascia leggibile "molte schiave & schiavi" (tema sensibile, non termine offensivo); l'etichetta dice "c. 1510" (data della visita), mentre il testo è del 1526: decisioni dell'utente.
-- Punti minori della verifica non ancora corretti: tagli segnati con "…" invece di […] (005, 007, 015, 016); etichetta di 007 senza luogo; credito della slide 2 di 014 senza licenza; gancio di 009 che dà già la risposta; affermazione su Obama nel 006 con una sola fonte; in 015 la riga 🏛 senza edizione.
+- Punti minori della verifica non ancora corretti: tagli segnati con "…" invece di […] (005, 007, 015, 016); etichetta di 007 senza luogo; credito della slide 2 di 014 senza licenza; gancio di 009 che dà già la risposta; affermazione su Obama nel 006 con una sola fonte.
 - Passaggio a Buffer **Essentials** (limite di 10 raggiunto; darebbe anche il primo commento automatico).
 - Creazione delle attività pianificate (giornaliera e revisione settimanale).
 - Durata dei Reel: confronto tra Hávamál (21,6 s) e i Reel da 29–31 s dopo 5–6 Reel per tipo (tempo medio di visione e percentuale vista in Buffer).

@@ -37,11 +37,11 @@ Più di 2.000 anni dopo, Ignaz Semmelweis scoprì cosa diffondeva la febbre nei 
 
 ### Didascalia del Reel
 She gave birth safely. Then came the fever.
-A Greek doctor followed her case day by day around 400 BC. In 1847 Ignaz Semmelweis showed that doctors’ hands spread childbed fever, the likely cause.
+A Greek doctor followed her case day by day around 400 BC. It was probably childbed fever: in 1847 Ignaz Semmelweis showed that doctors' unwashed hands spread it.
 Send this to someone who needs it.
 —
 Partorì senza problemi. Poi arrivò la febbre.
-Un medico greco seguì il suo caso giorno per giorno intorno al 400 a.C. Nel 1847 Ignaz Semmelweis dimostrò che erano le mani dei medici a diffondere la febbre puerperale, la causa più probabile.
+Un medico greco seguì il suo caso giorno per giorno intorno al 400 a.C. Era probabilmente febbre puerperale: nel 1847 Ignaz Semmelweis dimostrò che a diffonderla erano le mani non lavate dei medici.
 
 📜 Hippocratic Corpus, Epidemics I, case 4 (c. 400 BC)
 🏛 Hippocratis Coi opera, ed. Girolamo Mercuriale, Venice 1588 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
@@ -59,5 +59,8 @@ Un medico greco seguì il suo caso giorno per giorno intorno al 400 a.C. Nel 184
 
 ## Correzioni del 02/12/2026 (dopo la verifica indipendente)
 - Slide 2 **`slide-02-v2.jpg`**: greco ricomposto con EB Garamond (π e μ del font Canva sbagliati), sostituita in Buffer.
-- Proposte in attesa dell'utente: didascalia del Reel ("the likely cause" ambiguo), "[…]" dove la frase 2 del Reel toglie "after the birth", "about tenfold" nella slide 5.
+- Proposte approvate dall'utente e applicate (02/12):
+  - didascalia del Reel riscritta (sopra): "the likely cause" era ambiguo;
+  - Reel **`reel-v2.mp4`** (31,2 s): frase 2 "On the fourteenth day […]," perché il testo toglie "after the birth"; aggiornato in Buffer (bozza 6b0fd26b137ce17cbbbf8b1e);
+  - slide 5 **`slide-05-v2.jpg`**: "Hand-washing cut deaths about tenfold." (Canva DAHceHJHqO0); aggiornata nel carosello 6b0e8086573fd523b5128cc9 (resta programmato).
 - La frase 3 del Reel ("On the twentieth day she died.") non ha evidenziatore: il testo è a p. 99, fuori dalla scansione.

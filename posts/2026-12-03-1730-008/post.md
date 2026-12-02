@@ -14,10 +14,10 @@
 
 ## Didascalia
 
-Japan’s best-loved poetry anthology opens in a rice field, on a cold and wet harvest night.
+A classic Japanese poetry anthology opens in a rice field, on a cold and wet harvest night.
 The poem is credited to Emperor Tenji. Around 1835 Hokusai turned it into a woodblock print of farmers at work.
 —
-La più amata antologia di poesia giapponese si apre in una risaia, in una fredda e umida notte di raccolto.
+Una celebre antologia di poesia giapponese si apre in una risaia, in una fredda e umida notte di raccolto.
 La poesia è attribuita all’imperatore Tenji. Intorno al 1835 Hokusai ne fece una xilografia di contadini al lavoro.
 
 📜 Emperor Tenji, poem no. 1 of the Hyakunin isshu (anthology compiled in the 1230s)
@@ -35,5 +35,10 @@ La poesia è attribuita all’imperatore Tenji. Intorno al 1835 Hokusai ne fece 
 
 ## Correzioni del 02/12/2026 (dopo la verifica indipendente)
 - Copertina `slide-01-cover2.jpg` (superata, vedi sotto): etichetta con la data della poesia "EMPEROR TENJI · JAPAN · 7TH CENTURY" (decisione dell'utente: la data in etichetta è quella del testo, non della stampa del c. 1835); riquadro dell'evidenziatore esteso al fondo delle colonne (y 590–1250 su `source-page.jpg`). Sostituita in Buffer.
-- Restano da decidere (proposte all'utente): il gancio "Japan’s favourite poetry book" e "best-loved" in didascalia sono superlativi senza fonte; nel credito della slide 2 manca "c." davanti a 1835–36.
-- Copertina **`slide-01-cover3.jpg`** (02/12, dopo la verifica finale): in `-cover2` il riquadro si fermava a y 1250 e lasciava fuori il fondo delle colonne 2 e 4 (fino a y ≈ 1295); ora (6575, 590, 7140, 1300). È la versione in Buffer.
+- Superlativi senza fonte ("Japan’s favourite poetry book", "best-loved") e "c." mancante nel credito della slide 2: risolti il 02/12, vedi sotto.
+- Copertina **`slide-01-cover3.jpg`** (02/12, dopo la verifica finale): in `-cover2` il riquadro si fermava a y 1250 e lasciava fuori il fondo delle colonne 2 e 4 (fino a y ≈ 1295); ora (6575, 590, 7140, 1300). Superata da `-cover4`.
+- Proposte approvate dall'utente e applicate (02/12):
+  - copertina **`slide-01-cover4.jpg`**: gancio "A classic Japanese / anthology opens / in a rice field." (stesso riquadro, evidenziatore ed etichetta di `-cover3`; script `tools/copertine_2026-12-02.py`). È la versione in Buffer;
+  - didascalia: "A classic Japanese poetry anthology…" / "Una celebre antologia di poesia giapponese…" (sopra);
+  - slide 2 **`slide-02-v2.jpg`**: credito "Hokusai, c. 1835–36 · Cleveland Museum of Art · CC0" (Canva DAHcXUbI3Jw);
+  - Buffer 6b0d0790f3fb6202569e17c6 aggiornato (resta programmato).

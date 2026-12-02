@@ -22,7 +22,7 @@ Nel 1597 un erborista inglese giurò che le oche nascono dalle conchiglie.
 John Gerard chiuse il suo Herball di quasi 1.400 pagine con questa “meraviglia”. Sugli alberi non giurava, ma le conchiglie, diceva, le aveva viste e toccate con le sue mani.
 
 📜 John Gerard, The Herball or Generall Historie of Plantes (1597), book 3, chap. 167, p. 1391
-🏛 Wellcome Collection, London (via Internet Archive)
+🏛 The Herball, London 1597 – Wellcome Collection, London (via Internet Archive)
 ⚖️ Public Domain Mark 1.0
 ✍️ Modern English: Dusty Folios
 
@@ -37,9 +37,10 @@ John Gerard chiuse il suo Herball di quasi 1.400 pagine con questa “meraviglia
 6. "What “fact” did you believe for years that turned out false?"
 - Buffer: 6b0fd26b88d9be09f5d54548 (bozza)
 
-## Proposte in attesa dell'utente (verifica del 02/12/2026)
-- Slide 3: inizia con "When the bird is fully formed,", che nella slide 2 non c'è → aggiungere "…when it is perfectly formed, the shel gapeth open…" alla slide 2 (testo di Gerard, p. 1391) oppure togliere l'inciso dalla slide 3.
-- Slide 4: "one of the most popular plant books in English" → "a famous English herbal" (nessun superlativo senza fonte).
-- Slide 5: "so no one in Britain ever saw their eggs" → "so their nests were never seen in Britain".
-- Blocco fonti: riga 🏛 senza l'edizione → "🏛 The Herball, London 1597 – Wellcome Collection, London (via Internet Archive)".
+## Proposte della verifica del 02/12/2026 (approvate e applicate il 02/12)
+- Slide 3: inizia con "When the bird is fully formed,", che nella slide 2 non c'era → **fatto:** slide 2 ora "…when it is perfectly formed, the shel gapeth open…" (testo di Gerard, p. 1391) → `slide-02-v2.jpg`.
+- Slide 4: "one of the most popular plant books in English" → "a famous English herbal" (nessun superlativo senza fonte) → **fatto:** `slide-04-v2.jpg`.
+- Slide 5: "so no one in Britain ever saw their eggs" → "so their nests were never seen in Britain" → **fatto:** `slide-05-v2.jpg`.
+- Blocco fonti: riga 🏛 senza l'edizione → "🏛 The Herball, London 1597 – Wellcome Collection, London (via Internet Archive)" → **fatto** (didascalia sopra e Buffer).
 - Le coordinate della copertina `slide-01-cover.jpg` (01/12 sera) non sono registrate in nessuno script.
+- Canva DAHchg8NZ34 aggiornato; in Buffer (bozza 6b0fd26b88d9be09f5d54548) slide 2, 4, 5 sostituite con le `-v2` e didascalia aggiornata.
