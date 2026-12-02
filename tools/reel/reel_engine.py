@@ -3,7 +3,7 @@ import numpy as np, subprocess, math, sys, json, importlib
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 BAR=2.4; W,H,FPS=1080,1920,30
 F='/home/claude/fonts/EBG.ttf'
-def words(lines): return sum(len([w for w in l.replace('[…]','').split() if w not in ('·','—','–')]) for l in lines)
+def words(lines): return sum(len([w for w in l.replace('[…]','').split() if any(ch.isalnum() for ch in w)]) for l in lines)
 def bars_for(lines,wps,extra): return max(1,math.ceil((words(lines)/wps+extra)/BAR))
 def plan_timeline(cfg):
     T=[]; t=0
