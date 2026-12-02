@@ -36,3 +36,10 @@ John Gerard chiuse il suo Herball di quasi 1.400 pagine con questa “meraviglia
 5. Today we know
 6. "What “fact” did you believe for years that turned out false?"
 - Buffer: 6b0fd26b88d9be09f5d54548 (bozza)
+
+## Proposte in attesa dell'utente (verifica del 02/12/2026)
+- Slide 3: inizia con "When the bird is fully formed,", che nella slide 2 non c'è → aggiungere "…when it is perfectly formed, the shel gapeth open…" alla slide 2 (testo di Gerard, p. 1391) oppure togliere l'inciso dalla slide 3.
+- Slide 4: "one of the most popular plant books in English" → "a famous English herbal" (nessun superlativo senza fonte).
+- Slide 5: "so no one in Britain ever saw their eggs" → "so their nests were never seen in Britain".
+- Blocco fonti: riga 🏛 senza l'edizione → "🏛 The Herball, London 1597 – Wellcome Collection, London (via Internet Archive)".
+- Le coordinate della copertina `slide-01-cover.jpg` (01/12 sera) non sono registrate in nessuno script.

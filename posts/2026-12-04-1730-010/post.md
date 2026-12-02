@@ -14,10 +14,10 @@
 
 ## Didascalia
 
-Before calendars, Greek farmers looked up: when the Pleiades rose, it was time to harvest.
+Long before apps, Greek farmers looked up: when the Pleiades rose, it was time to harvest.
 Hesiod’s Works and Days, written around 700 BC, turns the sky into a farming calendar. A reader of this 1542 copy covered the page with notes (probably a 16th-century student).
 —
-Prima dei calendari, i contadini greci guardavano in alto: quando sorgevano le Pleiadi, era ora di mietere.
+Molto prima delle app, i contadini greci guardavano in alto: quando sorgevano le Pleiadi, era ora di mietere.
 Le Opere e i giorni di Esiodo, scritte intorno al 700 a.C., trasformano il cielo in un calendario agricolo. Un lettore di questa copia del 1542 ha riempito la pagina di appunti (probabilmente uno studente del Cinquecento).
 
 📜 Hesiod, Works and Days 383–384 (c. 700 BC)
@@ -33,7 +33,7 @@ Le Opere e i giorni di Esiodo, scritte intorno al 700 a.C., trasformano il cielo
 - 01/12/2026 (sera): nuova copertina con la scansione `slide-01-cover.jpg` (script `tools/copertine_005_014.py`). Da sostituire alla slide 1 in Buffer.
 - 01/12/2026: Reel `reel.mp4` (31,2 s, musica "mito", scheda `tools/reel/cfg_hesiod.json`), da programmare il 04/12 alle 21:00.
 
-### Didascalia del Reel
+### Didascalia del Reel (superata il 02/12: vedi "Didascalia del Reel (aggiornata)" più sotto)
 Before calendars, Greek farmers read the stars.
 Hesiod, around 700 BC: when the Pleiades rise, begin the harvest; when they set, begin the ploughing.
 Send this to someone who needs it.
@@ -52,7 +52,7 @@ Esiodo, intorno al 700 a.C.: quando sorgono le Pleiadi si miete, quando tramonta
 📜 Full translation, context and sources: see the Pleiades carousel on @dusty.folios
 —
 📜 Traduzione completa, contesto e fonti nel carosello sulle Pleiadi in @dusty.folios
-- Reel in Buffer: 6b0fd26af9cba2d54a8a11f5 (bozza, 04/12 21:00)
+- Reel in Buffer: 6b0fd26af9cba2d54a8a11f5 (bozza, 04/12 21:00; dal 02/12 con `reel-v2.mp4`)
 - 02/12/2026: copertina sostituita in Buffer (resta programmato).
 
 ## Correzioni del 02/12/2026 (dopo la verifica indipendente)
@@ -67,3 +67,10 @@ Send this to someone who needs it.
 —
 Molto prima delle app, i contadini greci leggevano le stelle.
 Esiodo, intorno al 700 a.C.: quando sorgono le Pleiadi si miete, quando tramontano si ara.
+
+📜 Hesiod, Works and Days 383–384 (c. 700 BC)
+🏛 Hesiodi opera, Basel 1542 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+
+#hesiod #pleiades #ancientgreece #oldbooks #historyfacts

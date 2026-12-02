@@ -8,16 +8,16 @@
 ## Fonti
 - Testo: *Cronaca anglosassone*, anno 793 (manoscritti D ed E). Testo antico inglese come stampato da Gibson 1692 ("Her wæron reðe forebecna cumene ofer Norðanhymbra land… fyrene dracan… on Lindisfarena-ee"); confronto con le edizioni online (Wikisource / Ingram 1823 per la traduzione inglese ottocentesca).
 - Immagine: *Chronicon Saxonicum*, ed. Edmund Gibson, Oxford 1692 – John Adams Library, Boston Public Library, https://archive.org/details/chroniconsaxonic00adam (immagine n83). Licenza: campo vuoto, stato "NOT_IN_COPYRIGHT" → **eccezione accettata dall'utente il 30/11/2026** (vedi `LICENZE.md`).
-- Contesto (Lindisfarne, primo attacco vichingo registrato in Inghilterra): English Heritage; Britannica; Wikipedia "Lindisfarne".
+- Contesto (Lindisfarne, primo grande attacco vichingo in Inghilterra; la Cronaca registra già un attacco a Portland nel 787/789, per questo dal 02/12 si scrive "first major" e non "first recorded"): English Heritage; Britannica; Wikipedia "Lindisfarne".
 - Slide 5: la Cronaca data il raid al 6 delle idi di gennaio (8 gennaio); altre fonti medievali e gli storici lo pongono all'8 giugno 793, mese più adatto alla navigazione (Wikipedia; English Heritage).
 - Traduzione: Dusty Folios.
 
 ## Didascalia
 
-Before the first Viking raid on England, the Anglo-Saxon Chronicle reports fiery dragons in the sky.
+Before the first major Viking raid on England, the Anglo-Saxon Chronicle reports fiery dragons in the sky.
 In 793 the Northmen sacked the monastery of Lindisfarne, and the chronicler recorded omens and raid in the same few lines.
 —
-Prima del primo raid vichingo in Inghilterra, la Cronaca anglosassone registra draghi di fuoco nel cielo.
+Prima del primo grande raid vichingo in Inghilterra, la Cronaca anglosassone registra draghi di fuoco nel cielo.
 Nel 793 gli uomini del Nord saccheggiarono il monastero di Lindisfarne, e il cronista annotò presagi e incursione nelle stesse poche righe.
 
 📜 Anglo-Saxon Chronicle, entry for the year 793
@@ -34,8 +34,8 @@ Nel 793 gli uomini del Nord saccheggiarono il monastero di Lindisfarne, e il cro
 - 02/12/2026: copertina sostituita in Buffer (resta programmato).
 
 ## Reel (aggiornamento 02/12/2026)
-- Versioni: `reel.mp4` (21,6 s, tempi fissi) → `reel-v2.mp4` (31,2 s, durate calcolate dal testo) → **`reel-v3.mp4`** (31,2 s, apertura dinamica: zoom immediato e lampo d'oro su "Her wæron reðe forebecna"). Scheda `tools/reel/cfg_dragons.json`.
-- Estratto: "[…] Dire portents came over the land of Northumbria […]" / "and fiery dragons were seen flying in the air […]" / "the raiding of heathen men […] destroyed God’s church on Lindisfarne […]". Evidenziatore da sinistra a destra su 3 gruppi di righe. Contesto: "Lindisfarne, England · AD 793 / The first recorded Viking raid on England."
+- Versioni: `reel.mp4` (21,6 s, tempi fissi) → `reel-v2.mp4` (31,2 s, durate calcolate dal testo) → `reel-v3.mp4` (31,2 s, apertura dinamica: zoom immediato e lampo d'oro su "Her wæron reðe forebecna") → **`reel-v4.mp4`** (02/12, contesto "first major"; è la versione in Buffer). Scheda `tools/reel/cfg_dragons.json`.
+- Estratto: "[…] Dire portents came over the land of Northumbria […]" / "and fiery dragons were seen flying in the air […]" / "the raiding of heathen men […] destroyed God’s church on Lindisfarne […]". Evidenziatore da sinistra a destra su 3 gruppi di righe. Contesto (v4): "Lindisfarne, England · AD 793 / The first major Viking raid on England."
 - **Buffer 6b0eecfedadbfb8ee9229b0d, programmato il 03/12/2026 alle 21:00** (approvato dall'utente).
 ### Didascalia del Reel
 First, fiery dragons in the sky. Then, the Vikings.

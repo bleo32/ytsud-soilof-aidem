@@ -29,7 +29,7 @@ Leone l’Africano lo vide con i suoi occhi: un re che stipendiava giudici e dot
 #timbuktu #leoafricanus #manuscripts #africanhistory #oldbooks
 
 ## Slide
-1. Copertina `slide-01-cover.jpg` (riga evidenziata: "& il Re grandemente honora … delle mercatantie")
+1. Copertina `slide-01-cover.jpg` (superata il 02/12 da `slide-01-cover2.jpg`, vedi in fondo) (riga evidenziata: "& il Re grandemente honora … delle mercatantie")
 2. Originale · 3. Translation · 4. Context · 5. Today we know
 6. "Would you risk your life to save a book?"
 - Buffer: 6b0fd26c841a104dfb2d4eeb (bozza)
@@ -37,3 +37,4 @@ Leone l’Africano lo vide con i suoi occhi: un re che stipendiava giudici e dot
 ## Correzioni del 02/12/2026 (dopo la verifica indipendente)
 - Copertina **`slide-01-cover2.jpg`**: la prima copertina mostrava leggibile il paragrafo "Cabra Città" con termini d'epoca offensivi ("generationi de negri", "negrissimo huomo"). Nuova copertina da `source-page.jpg` tagliata a y 1035 (prima della riga "…molte schiave & schiavi") con sfumatura nel marrone scuro; ritaglio (300, 440, 1014, 1333). Sostituita nella bozza Buffer.
 - Resta il dubbio della slide 2 ("molte schiave & schiavi" leggibile): decisione dell'utente.
+- Dubbio aperto per l'utente: l'etichetta dice "c. 1510" (data della visita a Timbuctù descritta nel testo); il testo è del 1526. Con la regola v1.5 (data del testo) andrebbe "1526" o "c. 1510" va confermato come eccezione.

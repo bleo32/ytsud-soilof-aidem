@@ -38,7 +38,7 @@ Il messaggio di Saadi è semplice: l’umanità è un solo corpo, e chi ignora i
 - Versioni: `reel.mp4` (prova 19,2 s) → `reel-v2.mp4` (21,6 s) → **`reel-v3.mp4`** (28,8 s, generatore `tools/reel/reel_engine.py`, scheda `tools/reel/cfg_saadi.json`: passate più lente e inquadratura più larga, richiesta dell'utente "troppo veloce nei salti tra una riga e l'altra e poco tempo per leggere").
 - Estratto nel Reel: "The children of Adam are limbs of one another. […]" / "You who feel nothing for others’ suffering do not deserve to be called human." Evidenziatore da destra a sinistra. Contesto: "Saadi, Gulistan · Shiraz, 1258 / Today, woven into a carpet at the UN."
 - 01/12/2026: il Reel v2 (Buffer 6b0edff492546ad156a1723b) è **uscito per errore alle 22:44**; l'utente l'ha cancellato da Instagram e ha duplicato il post.
-- **Reel in uscita: Buffer 6b0f3fddc2cc749a77a071ab, programmato il 02/12/2026 alle 21:00** (video `reel-v3.mp4`).
+- Reel in uscita: Buffer 6b0f3fddc2cc749a77a071ab, programmato il 02/12/2026 alle 21:00 (video `reel-v3.mp4`, **sostituito da `reel-v4.mp4`**: vedi "Correzioni del 02/12/2026").
 - In Buffer restano due bozze duplicate senza data (6b0f483e9e0adb4dceb98bea, 6b0f46c1b6fe6d9f77ccf47a): da cancellare.
 ### Didascalia del Reel
 Written in 13th-century Shiraz, these verses now hang at the United Nations.
