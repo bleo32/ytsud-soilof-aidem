@@ -30,3 +30,6 @@ Questa è storia, non un consiglio medico.
 
 ## Modifiche
 - 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "Which grandma remedy do you still secretly trust?" (prima: "Which herb could you never give up?"). Link della slide 6 in Buffer con `?v=2`.
+
+## Aggiornamento 02/12/2026
+- 01/12/2026: slide 1 sostituita in Buffer con la copertina con la scansione `slide-01-cover.jpg` (righe "Cur moritur homo…" evidenziate). Pubblicato alle 12:07 con la nuova copertina.

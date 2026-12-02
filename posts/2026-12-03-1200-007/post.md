@@ -32,3 +32,20 @@ Nel 793 gli uomini del Nord saccheggiarono il monastero di Lindisfarne, e il cro
 
 - 01/12/2026 (sera): nuova copertina con la scansione `slide-01-cover.jpg` (script `tools/copertine_005_014.py`). Da sostituire alla slide 1 in Buffer.
 - 02/12/2026: copertina sostituita in Buffer (resta programmato).
+
+## Reel (aggiornamento 02/12/2026)
+- Versioni: `reel.mp4` (21,6 s, tempi fissi) → `reel-v2.mp4` (31,2 s, durate calcolate dal testo) → **`reel-v3.mp4`** (31,2 s, apertura dinamica: zoom immediato e lampo d'oro su "Her wæron reðe forebecna"). Scheda `tools/reel/cfg_dragons.json`.
+- Estratto: "[…] Dire portents came over the land of Northumbria […]" / "and fiery dragons were seen flying in the air […]" / "the raiding of heathen men […] destroyed God’s church on Lindisfarne […]". Evidenziatore da sinistra a destra su 3 gruppi di righe. Contesto: "Lindisfarne, England · AD 793 / The first recorded Viking raid on England."
+- **Buffer 6b0eecfedadbfb8ee9229b0d, programmato il 03/12/2026 alle 21:00** (approvato dall'utente).
+### Didascalia del Reel
+First, fiery dragons in the sky. Then, the Vikings.
+In 793 the Anglo-Saxon Chronicle recorded omens over Northumbria and, in the same few lines, the raid on the monastery of Lindisfarne.
+Send this to someone who needs it.
+—
+Prima, draghi di fuoco nel cielo. Poi, i vichinghi.
+Nel 793 la Cronaca anglosassone registrò presagi sulla Northumbria e, nelle stesse poche righe, il saccheggio del monastero di Lindisfarne.
+(blocco fonti come il carosello, con "🎵 Music: Dusty Folios"; #vikings #anglosaxon #lindisfarne #oldbooks #historyfacts)
+### Primo commento (da pubblicare a mano)
+📜 Full translation, context and sources: see the Lindisfarne carousel on @dusty.folios
+—
+📜 Traduzione completa, contesto e fonti nel carosello su Lindisfarne in @dusty.folios

@@ -28,3 +28,19 @@ Questi versi sono pronunciati da Odino nell’Hávamál, un poema di consigli gi
 
 ## Modifiche
 - 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "Would you rather be rich, or well remembered?" (prima: "What would you like people to say about you?"). Link della slide 6 in Buffer con `?v=2`.
+
+## Aggiornamento 02/12/2026
+- 01/12/2026: copertina con la scansione. La prima versione `slide-01-cover.jpg` evidenziava per errore la **strofa 76** (le strofe 76 e 77 iniziano con le stesse parole); sostituita prima dell'uscita con `slide-01-cover2.jpg` (riga "ec veit eitt at aldri deyr: dómr um dauðan hvern", strofa 77). Carosello pubblicato alle 17:33.
+- **Reel**: `reel.mp4` (prova da 19,2 s, non pubblicata) → `reel-v2.mp4` (21,6 s, musica "mito", script `tools/reel/reel_havamal2.py`). Buffer 6b0edd881724cfd3a9d66023, **pubblicato il 01/12/2026 alle 21:02** (https://www.instagram.com/reel/DgayjLRvcpc/). È il Reel "corto" del test sulla durata.
+### Didascalia del Reel
+Cattle die, kinsmen die, you yourself will die. One thing never does.
+A Viking-age poem, Hávamál 77, written down in Iceland around 1270 in a single surviving manuscript: the Codex Regius.
+Send this to someone who needs it.
+—
+Muore il bestiame, muoiono i parenti, morirai anche tu. Una cosa sola non muore.
+Un poema dell’epoca vichinga, Hávamál 77, scritto in Islanda intorno al 1270 in un solo manoscritto giunto fino a noi: il Codex Regius.
+(blocco fonti come il carosello, con "🎵 Music: Dusty Folios"; hashtag #havamal #vikings #norsemythology #oldbooks #historyfacts)
+### Primo commento (da pubblicare a mano)
+📜 Full translation, context and sources: see the Hávamál carousel on @dusty.folios
+—
+📜 Traduzione completa, contesto e fonti nel carosello su Hávamál in @dusty.folios
