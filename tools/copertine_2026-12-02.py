@@ -23,8 +23,8 @@ cover(R+'2026-12-03-1730-008/source-page.jpg', (5300, 250, 7600, 3125),
 src = '/tmp/016-cover-src.jpg'
 Image.open(R+'2026-12-06-1730-016/source-page.jpg').crop((0, 0, 3344, 1035)).save(src, quality=95)
 cover(src, (300, 440, 1014, 1333),
-      ["In Timbuktu, c. 1510,", "the best business", "was… books."], 'LEO AFRICANUS · TIMBUKTU · c. 1510',
-      R+'2026-12-06-1730-016/slide-01-cover2.jpg',
+      ["In Timbuktu, c. 1510,", "the best business", "was… books."], 'LEO AFRICANUS · TIMBUKTU · 1526',
+      R+'2026-12-06-1730-016/slide-01-cover3.jpg',  # cover3: etichetta con la data del testo (decisione utente 02/12)
       [(500, 598, 1014, 660), (300, 660, 1014, 722), (300, 722, 490, 782)], 780)
 
 # 015 Gerard: le coordinate della copertina (01/12 sera) non sono state registrate.
