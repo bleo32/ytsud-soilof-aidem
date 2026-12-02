@@ -59,7 +59,7 @@ Aggiornato il 02/12/2026 (dopo la verifica indipendente). Le regole editoriali (
   - gancio e ogni frase della traduzione: parole / 2,5 + 0,8 s;
   - contesto: parole / 3 + 0,8 s; domanda: parole / 3 + 1,0 s, minimo 2 battute;
   - zoom: 1 battuta.
-- I separatori "·", "—", "–" e […] non contano come parole.
+- Non contano come parole: […] e i segni senza lettere o cifre ("·", "—", "–", una virgola rimasta sola dopo "[…],"). Corretto il 02/12: prima la virgola dopo "[…]," contava e allungava il Reel di Ippocrate di una battuta.
 - Passata dell'evidenziatore: parte 0,2 s dopo l'inizio del blocco e dura `min(75% del blocco, max(2,4 s, lunghezza riga / 450 px al s))`, divisa tra le righe del gruppo in proporzione alla lunghezza.
 - Le frasi della traduzione restano tutte sullo schermo fino all'inizio del contesto.
 - Risultati: Hávamál 21,6 s (vecchio metodo), Esiodo 28,8 s, Saadi, draghi e Ippocrate 31,2 s.
@@ -115,4 +115,4 @@ Aggiornato il 02/12/2026 (dopo la verifica indipendente). Le regole editoriali (
 | 006 Saadi | `cfg_saadi.json` | persiano, destra→sinistra | v4: 3 frasi, gruppi ricavati dai separatori rossi |
 | 007 Draghi | `cfg_dragons.json` | inglese antico, sinistra→destra | 3 gruppi di righe, scansione allungata in basso |
 | 010 Esiodo | `cfg_hesiod.json` | greco, sinistra→destra | v2: 3 gruppi, uno spezzato a metà riga; 28,8 s |
-| 013 Ippocrate | `cfg_hippocrates.json` | greco, sinistra→destra | scansione dedicata `reel-scan.jpg` |
+| 013 Ippocrate | `cfg_hippocrates.json` | greco, sinistra→destra | v2: "[…]" nella frase 2; scansione dedicata `reel-scan.jpg` |
