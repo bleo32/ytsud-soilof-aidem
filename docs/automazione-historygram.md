@@ -77,7 +77,7 @@ Aggiornato il 02/12/2026 (dopo la verifica indipendente e le correzioni). Docume
 | 014 | 05/12 12:00 | Cicerone, De officiis 2.77 · Roma | 6b0e82f2dc7b624937aee911 | programmato, copertina nuova |
 | 013 | 05/12 17:30 | Ippocrate / Semmelweis · Grecia | 6b0e8086573fd523b5128cc9 | programmato; slide 2 `-v2` (greco), slide 5 `-v2` ("about tenfold") |
 | 015 | 06/12 12:00 | Gerard, oche dalle conchiglie · Inghilterra | 6b0fd26b88d9be09f5d54548 | **bozza da approvare**; slide 2, 4, 5 `-v2` |
-| 016 | 06/12 17:30 | Leone Africano, libri di Timbuctù · Mali | 6b0fd26c841a104dfb2d4eeb | **bozza da approvare**; copertina `-cover2` senza righe offensive (dubbio residuo: slide 2) |
+| 016 | 06/12 17:30 | Leone Africano, libri di Timbuctù · Mali | 6b0fd26c841a104dfb2d4eeb | **bozza da approvare**; copertina `-cover3` (senza righe offensive, etichetta 1526) (dubbio residuo: slide 2) |
 
 ### Reel (uno al giorno, 21:00)
 | Giorno | Reel | Durata | Buffer ID | Stato |
@@ -154,10 +154,11 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
   - 010: gancio "Long before apps";
   - guida di stile v1.5 (pulizia delle regole contraddittorie);
   - proposte approvate: 013 didascalia del Reel riscritta, […] nella frase 2 del Reel (`reel-v2.mp4`), "about tenfold" nella slide 5; 015 slide 2 con "when it is perfectly formed", "a famous English herbal", "their nests were never seen in Britain", riga 🏛 con l'edizione; 008 gancio e didascalia senza superlativo (`-cover4`), "c. 1835–36" nel credito;
+  - 016: etichetta "1526" (data del testo), gancio con "c. 1510" (anno della visita) → `-cover3`;
   - generatore dei Reel: `words()` non conta più la punteggiatura isolata (es. la virgola dopo "[…],"), che aggiungeva una battuta.
 
 ## Decisioni aperte
-- 016: la slide 2 lascia leggibile "molte schiave & schiavi" (tema sensibile, non termine offensivo); l'etichetta dice "c. 1510" (data della visita), mentre il testo è del 1526: decisioni dell'utente.
+- 016: la slide 2 lascia leggibile "molte schiave & schiavi" (tema sensibile, non termine offensivo): decisione dell'utente.
 - Punti minori della verifica non ancora corretti: tagli segnati con "…" invece di […] (005, 007, 015, 016); etichetta di 007 senza luogo; credito della slide 2 di 014 senza licenza; gancio di 009 che dà già la risposta; affermazione su Obama nel 006 con una sola fonte.
 - Passaggio a Buffer **Essentials** (limite di 10 raggiunto; darebbe anche il primo commento automatico).
 - Creazione delle attività pianificate (giornaliera e revisione settimanale).
