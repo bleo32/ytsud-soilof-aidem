@@ -26,7 +26,7 @@ Aggiornato il 02/12/2026 (dopo la verifica indipendente e le correzioni). Docume
 - Non si rinominano le cartelle dopo la creazione in Buffer. Se serve: copiare, verificare i link, aggiornare Buffer, solo dopo cancellare la vecchia cartella (fatto per il 001).
 - **Post pubblicati in anticipo** (011, 012): la cartella tiene la data prevista; la data reale è nel `post.md`.
 - `LICENZE.md` nella radice: una riga per post, eccezioni accettate, fonti scartate.
-- `tools/` nel repository: `copertina.py` e `copertine_005_014.py` (copertine), `tools/reel/` (generatore dei Reel, schede JSON, musiche). Vedi `claude/reel-e-copertine-historygram.md`.
+- `tools/` nel repository: `copertina.py`, `copertine_005_014.py` e `copertine_2026-12-02.py` (copertine), `tools/reel/` (generatore dei Reel, schede JSON, musiche). Vedi `claude/reel-e-copertine-historygram.md`.
 
 ## Fonti delle scansioni – note pratiche
 - Raggiungibili dallo spazio di lavoro di Claude: archive.org, iiif.wellcomecollection.org, e-rara.ch, loc.gov (API `?fo=json`, a volte "service unavailable": riprovare; immagini IIIF su tile.loc.gov), upload.wikimedia.org, raw.githubusercontent.com. NON raggiungibili: Gallica (403), nbn-resolving, Walters (403), handrit.is; l'API di Wikimedia Commons risponde spesso 429.
@@ -71,7 +71,7 @@ Aggiornato il 02/12/2026 (dopo la verifica indipendente e le correzioni). Docume
 | 005 | 02/12 12:00 | Columella, cane bianco e nero · Roma | 6b0ca25a7409e3e862b78998 | programmato, copertina nuova |
 | 006 | 02/12 17:30 | Saadi, Bani Adam · Persia | 6b0ca25a29c771e720e04e7d | programmato, copertina nuova |
 | 007 | 03/12 12:00 | Cronaca anglosassone 793 · Inghilterra | 6b0d0790f861a56d875be612 | programmato; slide 4 `-v2` e didascalia "first major" |
-| 008 | 03/12 17:30 | Hyakunin isshu 1, Tenji · Giappone | 6b0d0790f3fb6202569e17c6 | programmato; copertina `-cover2` (data della poesia) |
+| 008 | 03/12 17:30 | Hyakunin isshu 1, Tenji · Giappone | 6b0d0790f3fb6202569e17c6 | programmato; copertina `-cover3` (data della poesia, riquadro fino al fondo delle colonne) |
 | 009 | 04/12 12:00 | Hitopadesha, lo sciocco · India | 6b0d0791fdca5b489436c68d | programmato, copertina nuova |
 | 010 | 04/12 17:30 | Esiodo, Pleiadi · Grecia | 6b0d07913e3c7401221bc8c5 | programmato; copertina `-cover2` "Long before apps", slide 2 `-v2` (greco), didascalia aggiornata |
 | 014 | 05/12 12:00 | Cicerone, De officiis 2.77 · Roma | 6b0e82f2dc7b624937aee911 | programmato, copertina nuova |
@@ -156,7 +156,8 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 
 ## Decisioni aperte
 - **Proposte di testo in attesa dell'utente** (dalla verifica del 02/12): Ippocrate 013 (didascalia del Reel "the likely cause", […] nella frase 2 del Reel, "about tenfold" nella slide 5); Gerard 015 (slide 3 con una frase che la slide 2 non ha, "most popular", "no one ever saw their eggs"); Hokusai 008 (superlativo "favourite / best-loved", "c." nel credito della slide 2).
-- 016: la slide 2 lascia leggibile "molte schiave & schiavi" (tema sensibile, non termine offensivo): decisione dell'utente.
+- 016: la slide 2 lascia leggibile "molte schiave & schiavi" (tema sensibile, non termine offensivo); l'etichetta dice "c. 1510" (data della visita), mentre il testo è del 1526: decisioni dell'utente.
+- Punti minori della verifica non ancora corretti: tagli segnati con "…" invece di […] (005, 007, 015, 016); etichetta di 007 senza luogo; credito della slide 2 di 014 senza licenza; gancio di 009 che dà già la risposta; affermazione su Obama nel 006 con una sola fonte; in 015 la riga 🏛 senza edizione.
 - Passaggio a Buffer **Essentials** (limite di 10 raggiunto; darebbe anche il primo commento automatico).
 - Creazione delle attività pianificate (giornaliera e revisione settimanale).
 - Durata dei Reel: confronto tra Hávamál (21,6 s) e i Reel da 29–31 s dopo 5–6 Reel per tipo (tempo medio di visione e percentuale vista in Buffer).
