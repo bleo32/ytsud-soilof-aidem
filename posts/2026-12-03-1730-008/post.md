@@ -42,3 +42,8 @@ La poesia è attribuita all’imperatore Tenji. Intorno al 1835 Hokusai ne fece 
   - didascalia: "A classic Japanese poetry anthology…" / "Una celebre antologia di poesia giapponese…" (sopra);
   - slide 2 **`slide-02-v2.jpg`**: credito "Hokusai, c. 1835–36 · Cleveland Museum of Art · CC0" (Canva DAHcXUbI3Jw);
   - Buffer 6b0d0790f3fb6202569e17c6 aggiornato (resta programmato).
+
+## Pubblicazione (03/12/2026)
+- **Pubblicato a mano dall'utente dall'app il 03/12/2026 alle 17:00 circa** (test di visibilità: caroselli a mano vs caroselli via Buffer, confronto con 005 e 006 a 24 ore). Stesse 6 slide (copertina `-cover4`, slide 2 `-v2`) e stessa didascalia del post Buffer.
+- Il post Buffer (6b0d0790f3fb6202569e17c6) è stato spostato in bozza da Claude il 02/12 sera: non approvarlo (doppione).
+- Statistiche: dagli Insights di Instagram, non da Buffer.
