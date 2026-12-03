@@ -60,3 +60,8 @@ Nel 793 la Cronaca anglosassone registrò presagi sulla Northumbria e, nelle ste
   - slide 4 in Canva (DAHcXZRX7jo, pagina 4) → `slide-04-v2.jpg`, sostituita in Buffer;
   - didascalia del carosello: "Before the first major Viking raid on England…" / "Prima del primo grande raid vichingo in Inghilterra…";
   - contesto del Reel: "The first major Viking raid on England." → `reel-v4.mp4`.
+
+## Pubblicazione (03/12/2026)
+- **Pubblicato a mano dall'utente dall'app il 03/12/2026 alle 14:24 circa** (test di visibilità: caroselli a mano vs caroselli via Buffer, confronto con 005 e 006 a 24 ore). Stesse 6 slide (slide 4 `-v2`) e stessa didascalia del post Buffer.
+- Il post Buffer (6b0d0790f861a56d875be612) è stato spostato in bozza da Claude il 02/12 sera: non approvarlo (doppione).
+- Statistiche: dagli Insights di Instagram, non da Buffer.
