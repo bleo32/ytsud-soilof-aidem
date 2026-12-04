@@ -1,6 +1,6 @@
 # Historygram – impostazione della pubblicazione automatica
 
-Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il suo Reel alle 21:00; Reel di 009, 014, 015, 016; bozze 017–026 per il 09–18/12). Documenti collegati: `claude/guida-di-stile-historygram.md` (regole editoriali, copertina e Reel), `claude/reel-e-copertine-historygram.md` (manuale tecnico di copertine, Reel e musiche), `claude/fonti-historygram.md` (fonti e licenze).
+Aggiornato il 04/12/2026, consolidato su richiesta dell'utente: calendario (un post alle 16:00 + il suo Reel alle 21:00), bozze 017–026 per il 09–18/12, flusso con agente dell'attualità e verificatore, riepilogo dei problemi risolti (sezione in fondo). Documenti collegati: `claude/guida-di-stile-historygram.md` (regole editoriali, copertina e Reel), `claude/reel-e-copertine-historygram.md` (manuale tecnico di copertine, Reel e musiche), `claude/fonti-historygram.md` (fonti e licenze).
 
 ## Account
 - Instagram: **@dusty.folios** (creato come @historygram2026, rinominato il 29/11/2026). Account professionale **Creator**.
@@ -19,7 +19,8 @@ Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il su
 - Link diretti per Buffer: `https://raw.githubusercontent.com/bleo32/ytsud-soilof-aidem/main/<percorso>`. Mai link di esportazione di Canva (scadono).
 - Cartella per post: `posts/AAAA-MM-GG-HHMM-NNN/` (data e ora di uscita **previste alla creazione** + numero) con:
   - `slide-01-cover.jpg` = **copertina con la scansione** (slide 1 pubblicata, dal 01/12/2026); `slide-01.jpg` = vecchia slide 1 di Canva, non più pubblicata;
-  - `slide-02.jpg … slide-06.jpg` (da Canva);
+  - `slide-02.jpg … slide-06.jpg` (da Canva); le slide rifatte si salvano come `slide-0N-v2.jpg` e le copertine rifatte come `slide-01-cover2.jpg` (nome nuovo, vedi sotto);
+  - `slide2-scan.jpg` (ritaglio usato nella slide 2, caricato in Canva dal link raw);
   - `source-scan.jpg` (ritaglio della scansione), a volte `source-page.jpg` (pagina intera) e `reel-scan.jpg` (ritaglio per il Reel);
   - `reel.mp4` (Reel); le versioni successive hanno un nome nuovo (`reel-v2.mp4`, `reel-v3.mp4`);
   - `post.md` = **registro del post**: fonti, licenze, didascalie (carosello e Reel), testo del **primo commento** da pubblicare a mano, ID Canva e Buffer, modifiche, sezione "Pubblicazione" (come e quando è uscito davvero).
@@ -28,6 +29,7 @@ Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il su
 - **Post pubblicati in anticipo, a mano o spostati** (011, 012, Reel di Saadi, 007, 008, e dal 04/12 013–016 con il nuovo calendario): la cartella tiene la data prevista alla creazione; la data reale è nel `post.md` e nel registro qui sotto.
 - `LICENZE.md` nella radice: una riga per post, eccezioni accettate, fonti scartate.
 - `tools/` nel repository: `copertina.py`, `copertine_005_014.py` e `copertine_2026-12-02.py` (copertine), `tools/reel/` (generatore dei Reel, schede JSON, musiche). Vedi `claude/reel-e-copertine-historygram.md`.
+- `tools/lotto/` (dal 04/12): script per preparare un lotto di post in una volta (testi in `posts_data.py`, generazione di cartelle, copertine, schede Reel, `post.md`, download da Canva, fogli di fotogrammi). Istruzioni in `tools/lotto/LEGGIMI.md`.
 - `docs/` nel repository: copie di sola lettura dei documenti del progetto (il master è il documento del progetto).
 
 ## Fonti delle scansioni – note pratiche
@@ -48,12 +50,23 @@ Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il su
 - **Versione 3, in uso**: design **DAHcVP0qyRo** (https://www.canva.com/d/1C48PQIYUuU207y). 6 pagine: gancio, testo originale, traduzione, contesto, "Then & now" / "Today we know", domanda. La pagina 1 resta nel modello ma **dal 01/12/2026 si pubblica la copertina con la scansione** generata da script.
 - Sfondo crema #F7F0E6; etichetta a y=190 / x=128, linea oro, testo da y=340 / x=128; @dusty.folios e contatore a y≈1246. Logo solo nelle slide 1 e 6.
 - Slide 2: riquadro scansione LBX7FSQLJ7Z1jXMt (840×538, ritaglio ~1,56:1); testo "manuscript scan" LBjmNbFsplJmylCv da cancellare; testo originale LBTSxVKZRZxqTyhz (42–58 px, top 748 se lungo); credito LBmQNQfJx6yw5lpw; "TRANSLATION →" in basso a destra ("MODERN ENGLISH →" se il testo è già inglese, es. 015).
-- Slide 5: etichetta LBBPpTwWs1ykNF7W ("then & now", "today we know", "today"), testo LBHwB4zg8HZ2sCFT.
+- Slide 5: etichetta LBBPpTwWs1ykNF7W ("then & now", "today we know", "today"; allargarla a 400 px se più lunga di "today"), testo LBHwB4zg8HZ2sCFT.
+- **ID uguali in tutte le copie del modello** (verificato su 10 copie il 03–04/12):
+  | Pagina della copia | Slide | Elementi |
+  |---|---|---|
+  | 1 = PB1cYsLFPGcYtq0t | 2 (originale) | immagine LBX7FSQLJ7Z1jXMt; "manuscript scan" LBjmNbFsplJmylCv (cancellare); testo LBTSxVKZRZxqTyhz (38–46 px, top 745–760; arabo: non corsivo, allineato a destra); credito LBmQNQfJx6yw5lpw (24 px, larghezza 820, top 1110–1120); freccia LB5rvf44fynL2LzZ ("MODERN ENGLISH →": larghezza 330, allineata a destra, left 625, se no va a capo) |
+  | 2 = PBvbYryt0Vk1nCMb | 3 (traduzione) | etichetta LBZ0mHdZ3xy57BNt ("Translation" / "Modern English"); testo LB6GRv8dFp8C1pW8 (50–58 px, larghezza 824) |
+  | 3 = PB71VcHQMYf3YB1n | 4 (contesto) | testo LBqxSBJj6YjM9Hjp (50–52 px, larghezza 824) |
+  | 4 = PB1cTYD7YsNbDmsn | 5 (oggi) | etichetta LBBPpTwWs1ykNF7W; testo LBHwB4zg8HZ2sCFT (54–58 px, larghezza 824) |
+  | 5 = PBZNffHkJhJfMvc6 | 6 (domanda) | domanda LBGMvtLkkYqBHsGf (74–90 px; se lunga larghezza 840, left 120, top 400–440) |
+- Procedura che funziona: `copy-design` del modello con pagine [2..6] → spostare la copia nella cartella FAHcXybC9rE → caricare `slide2-scan.jpg` dal link raw (`upload-asset-from-url`) → `read-design` con `open_transaction` e solo `page_metadata` → **una pagina per chiamata** di `edit-design` (con `update_title` nella pagina 1: "NNN Tema (GG/MM/AAAA)") → `commit` → `export-design` JPG qualità 92, larghezza 1080 (per rifare solo alcune slide: `pages`).
+- Accorgimenti: domanda senza a capo forzati; date con spazio non separabile ("17\u00a0December") se vanno a capo male; dopo ogni modifica guardare l'anteprima restituita.
+- **Download delle esportazioni**: i link firmati di Canva vanno copiati **esattamente** (un carattere sbagliato dà un file XML "SignatureDoesNotMatch" al posto del JPG, successo il 04/12 con 020); controllare sempre che i file siano JPEG 1080×1350 (`dl.sh` lo conta).
 - Uso: copy-design → **spostare subito la copia nella cartella "dusty.folios"** (ID FAHcXybC9rE) → testi e immagine → export JPG larghezza 1080. In Canva solo progetti finiti; il materiale grezzo sta su GitHub.
 - Versioni precedenti: DAHcVCKbZ68 (3:4, non pubblicabile via Buffer), DAHcVOehBwo (scartata).
 
 ## Strumento di pubblicazione
-- **Buffer gratuito.** Al 04/12 mattina i programmati sono **7 su 10** (009, 010, 014, 013, Reel 013, 015, 016) più **4 bozze di Reel** da approvare (009, 014, 015, 016). Con le 4 approvazioni si arriva a 11: **le ultime vanno approvate dopo le 12:00 del 04/12** (quando esce il 009). Da valutare **Essentials** (circa 5–6 $ al mese per canale): post illimitati e primo commento automatico.
+- **Buffer gratuito.** Situazione letta da Buffer il 04/12 alle 9 circa: **9 programmati su 10** (009, 010, Reel 009, 014, Reel 014, 013, Reel 013, 015, 016) e **22 bozze** (Reel di Gerard e di Leone Africano, più i 20 del lotto 017–026). Oggi escono 009, 010 e il Reel 009 → restano 6 programmati. **Le bozze vanno approvate a blocchi** di 2–3 giorni (un carosello + un Reel al giorno = 2 posti), altrimenti l'approvazione oltre il decimo fallisce. Da valutare **Essentials** (circa 5–6 $ al mese per canale): post illimitati e primo commento automatico.
 - Cosa Claude può e non può fare in Buffer (verificato):
   - creare post e bozze, cambiare immagini, video e testi di un post esistente: sì;
   - **cambiare data e ora di un post programmato senza cambiarne lo stato: sì** (`edit_post` con `customScheduled` e `dueAt`, fatto il 04/12 per 013–016);
@@ -61,7 +74,9 @@ Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il su
   - **cancellare un post: sì** (fatto il 04/12 per il Reel di Esiodo, su richiesta dell'utente);
   - **approvare una bozza (da bozza a programmato): no**, il sistema lo blocca. Le bozze le approva l'utente dall'app (coerente con la regola dei primi 30 giorni);
   - **primo commento automatico: no** sul piano gratuito ("First comment requires a paid plan") → lo pubblica l'utente a mano, testo nel `post.md`;
-  - Reel: tipo `reel`, `shouldShareToFeed: true`, `thumbnailOffset` 1200–1500 ms; i file mp4 su GitHub raw funzionano (verificato il 01/12/2026 con Hávamál).
+  - Reel: tipo `reel`, `shouldShareToFeed: true`, `thumbnailOffset` 1500 ms; i file mp4 su GitHub raw funzionano (verificato il 01/12/2026 con Hávamál);
+  - **bozze già datate**: `create_post` con `mode: customScheduled`, `dueAt` (es. `2026-12-09T16:00:00+01:00`) e `saveToDraft: true`: la bozza conserva data e ora e l'utente la approva con un tocco (usato per i 20 post del lotto 017–026);
+  - carosello: 6 immagini con testo alternativo (campo `alt` dei post), tipo `post`.
 - **Falsi errori anti-spam (dal 02/12/2026):** 005 (12:00) e 006 (17:30) segnati da Buffer come "Instagram flagged this post as potential spam. Please edit the content and try again." (stato "error", sentAt vuoto, email di Buffer "One of your updates failed to post"), ma **entrambi pubblicati regolarmente su Instagram** all'ora prevista. Il 005 era stato ripubblicato a mano dall'utente credendolo fallito: copia manuale rimossa, resta quella di Buffer.
   - Regole: (1) dopo ogni uscita **controllare il profilo Instagram**, non l'email di Buffer; (2) **mai "Riprova" / "Pubblica ora"** su un post in errore (doppione); (3) i post in errore restano in Buffer (cancellarli di solito non tocca Instagram, ma non è verificato).
   - Indicazione ufficiale di Buffer per questo errore (quando il post non esce davvero): non riprovare il post fallito, crearne uno nuovo cambiando didascalia, hashtag, link o immagine.
@@ -82,8 +97,8 @@ Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il su
 | 006 | 02/12 17:30 | Saadi, Bani Adam · Persia | 6b0ca25a29c771e720e04e7d | **pubblicato da Buffer**; in Buffer stato "error" (falso errore spam) |
 | 007 | 03/12 14:24 | Cronaca anglosassone 793 · Inghilterra | 6b0d0790f861a56d875be612 | **pubblicato a mano** (test); la vecchia bozza Buffer resta: non approvarla |
 | 008 | 03/12 17:00 | Hyakunin isshu 1, Tenji · Giappone | 6b0d0790f3fb6202569e17c6 | **pubblicato a mano** (test); la vecchia bozza Buffer resta: non approvarla |
-| 009 | 04/12 12:00 | Hitopadesha, lo sciocco · India | 6b0d0791fdca5b489436c68d | programmato, copertina nuova |
-| 010 | 04/12 17:30 | Esiodo, Pleiadi · Grecia | 6b0d07913e3c7401221bc8c5 | programmato; copertina `-cover2`, slide 2 `-v2` (greco) |
+| 009 | 04/12 12:00 | Hitopadesha, lo sciocco · India | 6b0d0791fdca5b489436c68d | programmato (esce oggi), copertina nuova |
+| 010 | 04/12 17:30 | Esiodo, Pleiadi · Grecia | 6b0d07913e3c7401221bc8c5 | programmato (esce oggi); copertina `-cover2`, slide 2 `-v2` (greco) |
 | 014 | **05/12 16:00** | Cicerone, De officiis 2.77 · Roma | 6b0e82f2dc7b624937aee911 | programmato (spostato dal 05/12 12:00) |
 | 013 | **06/12 16:00** | Ippocrate / Semmelweis · Grecia | 6b0e8086573fd523b5128cc9 | programmato (spostato dal 05/12 17:30) |
 | 015 | **07/12 16:00** | Gerard, oche dalle conchiglie · Inghilterra | 6b0fd26b88d9be09f5d54548 | programmato (spostato dal 06/12 12:00) |
@@ -105,8 +120,8 @@ Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il su
 | 01/12 | Hávamál 77 (`reel-v2.mp4`) | 21,6 s | 6b0edd881724cfd3a9d66023 | pubblicato alle 21:02 |
 | 02/12 | Saadi (`reel-v4.mp4`) | 31,2 s | (cancellato da Buffer) | **pubblicato a mano dall'utente alle 19:57** |
 | 03/12 | Draghi su Lindisfarne (`reel-v4.mp4`) | 31,2 s | 6b0eecfedadbfb8ee9229b0d | pubblicato da Buffer alle 21:07, senza errore |
-| 04/12 | **Hitopadesha** (`reel.mp4`) | 26,4 s | 6b1230e3a1170022f5b727e3 | **bozza da approvare** (sostituisce Esiodo, cancellato su richiesta dell'utente) |
-| 05/12 | **Cicerone** (`reel-v2.mp4`) | 31,2 s | 6b123715bc85def9b1a4fbd1 | bozza da approvare |
+| 04/12 | **Hitopadesha** (`reel.mp4`) | 26,4 s | 6b1230e3a1170022f5b727e3 | programmato (approvato dall'utente; sostituisce Esiodo, cancellato su sua richiesta) |
+| 05/12 | **Cicerone** (`reel-v2.mp4`) | 31,2 s | 6b123715bc85def9b1a4fbd1 | programmato (approvato dall'utente) |
 | 06/12 | Ippocrate / Semmelweis (`reel-v2.mp4`) | 31,2 s | 6b0fd26b137ce17cbbbf8b1e | programmato (spostato dal 05/12) |
 | 07/12 | **Gerard** (`reel.mp4`) | 31,2 s | 6b1235dc2171fcbd6b0839a1 | bozza da approvare |
 | 08/12 | **Leone Africano** (`reel.mp4`) | 31,2 s | 6b1235ddbc85def9b1a499b4 | bozza da approvare |
@@ -135,32 +150,47 @@ Reel 09–18/12 (tutti alle 21:00, nuovo look):
 - L'utente ha pubblicato in anticipo 002, 011 e 012 oltre al 001, per non avere un profilo con un solo post. Erasmo e Luqman non vanno riproposti. I "primi 30 giorni" partono dal 30/11/2026.
 - Regola: l'anticipo di un post è una scelta dell'utente; Claude non anticipa di sua iniziativa, ma aggiorna `post.md`, questo documento e la scorta.
 
-## Flusso
-1. **Redattore** (Claude): sceglie lo stralcio, scrive carosello e didascalie secondo la guida di stile, prepara le slide 2–6 in Canva, la copertina con `tools/copertina.py` e il **Reel dello stesso post** con `tools/reel/reel_engine.py`; carica tutto su GitHub.
-2. **Verifica**: agenti di controllo (sotto), compreso il controllo che la riga evidenziata in copertina e nel Reel sia il passo tradotto.
-3. **Buffer**: carosello (16:00) e Reel (21:00) come bozze già datate (primi 30 giorni), con i link raw di GitHub.
-4. **Utente**: approva le bozze dall'app; pubblica a mano il **primo commento** sotto ogni Reel (testo nel `post.md`), e se vuole lo fissa in alto.
-5. Instagram: pubblicazione all'orario previsto. Controllo sul profilo (non sull'email di Buffer).
+## Flusso (consolidato il 04/12/2026)
+1. **Scelta dei temi** (Claude): rotazione di culture e temi (guida, sezione 9); per il lotto 09–18/12 almeno metà con un legame forte con l'attualità.
+2. **Agente dell'attualità** (prima di preparare il materiale): per ogni tema cerca un collegamento con fatti recenti e lo verifica con fonti e affidabilità 1–5. Si tengono solo i fatti a 4–5; quelli a 3 si riformulano in modo prudente o si tolgono.
+3. **Fonte e licenza**: scansione su Internet Archive o simili con licenza libera (vedi `claude/fonti-historygram.md`); si registra item, pagina (n…) e licenza.
+4. **Redattore** (Claude): testi del post in `posts_data.py` (slide 2–6, didascalie EN/IT, alt text, Reel), coordinate col profilo d'inchiostro, copertina, schede Reel; slide 2–6 in Canva; Reel col generatore (in primo piano, 2 alla volta); controllo dei fogli di fotogrammi; `post.md`; push su GitHub e controllo che i link raw rispondano 200.
+5. **Verificatore indipendente** (agente separato, vede solo il materiale finito): checklist sotto. Esito BLOCKING / FIX / NOTE con proposte e fonti.
+6. **Correzioni**: tutti i BLOCKING e i FIX accettati, con **file nuovi** (`-v2`, `-cover2`, `reel-v2`); registrate nel `post.md` (sezione "Correzioni").
+7. **Buffer**: carosello (16:00) e Reel (21:00) come **bozze già datate** (fino al 29/12), con i link raw di GitHub.
+8. **Utente**: approva le bozze dall'app a blocchi (limite di 10 programmati); pubblica a mano il **primo commento** sotto ogni Reel (testo nel `post.md`).
+9. **Il giorno prima dell'uscita**: ricontrollo dei fatti d'attualità che possono cambiare (registro sotto). Per Agricola (019, 11/12) l'utente chiederà a Claude di verificare se è uscita la certificazione NOAA.
+10. Instagram: pubblicazione all'orario previsto. Controllo sul profilo (non sull'email di Buffer).
+
+### Fatti d'attualità da ricontrollare prima dell'uscita
+| Post | Uscita | Fatto | Cosa controllare |
+|---|---|---|---|
+| 018 Ibn Khaldun | 10/12 | proposta USTR di nuovi dazi verso 14 partner (15% UE) | è ancora una proposta? (commenti fino al 5/1/2027) |
+| 019 Agricola | 11/12 | NOAA esamina la prima richiesta di estrazione dai fondali | **su richiesta dell'utente**: certificazione uscita? se sì, nuova slide 5 e didascalia |
+| 020 cioccolato | 12/12 | EUDR dal 30/12/2026 per le grandi aziende | nessun nuovo rinvio? |
 
 ## Frequenza, orari e anticipo
 - **Dal 05/12/2026 (decisione dell'utente del 04/12): 1 carosello al giorno alle 16:00 + il Reel dello stesso post alle 21:00** (Roma). Fino al 04/12: 2 caroselli (12:00 e 17:30) + 1 Reel alle 21:00. Obiettivo di 3–4 caroselli al giorno rimandato.
 - Scorta: **4–5 giorni di post pronti**; ogni giorno si prepara il post (con Reel) del giorno che chiude la finestra.
 
 ## Agenti di verifica
-Tre ruoli, in contesti separati; i verificatori vedono solo il post finito.
-1. **Redattore**: stralcio, carosello, fonti.
-2. **Verificatore dei fatti**: ogni affermazione cercata nella fonte digitalizzata con link (verificata / non verificata / errata); controlla che la slide 2 corrisponda alla scansione e che **la riga evidenziata in copertina e nel Reel sia il passo tradotto** (ritagliando i rettangoli della scheda JSON e leggendo le parole).
-3. **Revisore delle regole**: checklist (ok / dubbio / violazione).
+Quattro ruoli, in contesti separati; i verificatori vedono solo il materiale (non il ragionamento del redattore).
+1. **Redattore** (Claude): stralcio, carosello, Reel, fonti.
+2. **Agente dell'attualità** (dal 04/12): prima di preparare il materiale, trova e verifica il collegamento con l'attualità (fonti con link, data, affidabilità 1–5).
+3. **Verificatore dei fatti**: ogni affermazione cercata nella fonte digitalizzata con link (verificata / non verificata / errata); controlla che la slide 2 corrisponda alla scansione e che **la riga evidenziata in copertina e nel Reel sia il passo tradotto** (ritagliando i rettangoli della scheda JSON e leggendo le parole).
+4. **Revisore delle regole**: checklist (ok / dubbio / violazione).
+Dal 04/12 i ruoli 3 e 4 sono svolti da **un unico agente indipendente** per lotto, con istruzioni scritte (le 8 voci sotto) e risposta in formato BLOCKING / FIX / NOTE con proposte di testo e fonti.
 
 ### Checklist del revisore
-- Originalità: slide di contesto e slide "Oggi" presenti.
-- "Ieri e oggi" senza affermazioni di fatto nascoste.
-- Salute: rimedi come storia, mai consigli; sempre "Oggi sappiamo che".
-- Immagine: licenza libera verificata e fonte citata; niente biblioteche statali italiane; la slide 2 contiene la scansione reale.
-- Formato e link: JPG 4:5, Reel 9:16; link raw di GitHub.
-- Nudità: sempre dubbio; mai nei post sponsorizzati.
-- Contenuti sensibili nei testi antichi (anche nelle righe vicine visibili nella scansione o nel Reel): violazione, o dubbio se esclusi con il ritaglio (es. 016).
-- Stile: rispetta la guida di stile.
+1. **Trascrizione**: la slide 2 coincide con la stampa (ingrandire la scansione) e **tutto il testo è nella pagina mostrata**.
+2. **Traduzione** (slide 3, Reel, didascalie): fedele, nessuna aggiunta, ogni taglio segnato con […].
+3. **Fatti** di contesto, didascalie ed etichette (date, luoghi, nomi), con fonti e affidabilità 1–5.
+4. **Attualità** (slide 5): verificata oggi, dell'anno giusto, senza esagerazioni, previsioni scritte come previsioni.
+5. **Reel**: evidenziatore = parole tradotte nella frase (fino all'ultima); limiti di parole (gancio ≤ 10, frasi ≤ 10, contesto ≤ 11 in tutto il blocco, domanda ≤ 11, conteggio come `words()`); testo leggibile, non tagliato.
+6. **Contenuti visibili**: niente termini offensivi leggibili nelle righe vicine (copertina, slide 2, Reel); nudità sempre dubbio.
+7. **Licenza**: libera e verificata; niente biblioteche statali italiane né copie ProQuest EEB; eccezioni segnate nel `post.md`.
+8. **Italiano** delle didascalie corretto e con lo stesso significato dell'inglese.
+Più le voci di sempre: slide di contesto e "Oggi" presenti; "Ieri e oggi" senza affermazioni di fatto nascoste; salute come storia, mai consigli; formato JPG 4:5 e Reel 9:16; link raw di GitHub; stile secondo la guida.
 
 ## Regola di validazione
 - **Dal 30/11 al 29/12/2026: tutti i post e i Reel si creano in bozza** in Buffer, anche con verdetto positivo, e **li programma solo l'utente** (approvandoli dall'app). Claude può modificare un post già programmato (immagini, video, testo, data e ora) senza cambiarne lo stato, e spostarlo in bozza quando l'utente decide di pubblicarlo a mano. Gli scartati restano scartati.
@@ -174,7 +204,7 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 - Se l'attività pianificata riesce a fare da sola tutto il flusso (Canva, copertina, Reel, GitHub, Buffer).
 - Esito del test di visibilità (005/006 via Buffer vs 007/008 a mano, a 24 ore).
 - Se cancellare in Buffer un post in stato "error" ma uscito su Instagram tocca il post su Instagram.
-- Verificati: le bozze non contano nel limite (30/11); carosello 4:5 e Reel via Buffer su account Creator (30/11 e 01/12); primo commento solo a pagamento (01/12); Claude non può approvare le bozze (01/12); l'errore "potential spam" di Buffer non significa che il post non sia uscito (02/12, 005 e 006); i post in errore non contano tra i programmati (02/12); Claude può spostare un programmato in bozza (02/12); un Reel da Buffer (Lindisfarne, 03/12) è uscito senza falso errore; Claude può cambiare data e ora di un programmato senza toccarne lo stato (04/12).
+- Verificati: i processi lasciati in background nello spazio di lavoro **si fermano a fine turno** (04/12: 4 Reel da rifare); le bozze create con `customScheduled` + `saveToDraft` conservano data e ora (04/12); le bozze non contano nel limite (30/11); carosello 4:5 e Reel via Buffer su account Creator (30/11 e 01/12); primo commento solo a pagamento (01/12); Claude non può approvare le bozze (01/12); l'errore "potential spam" di Buffer non significa che il post non sia uscito (02/12, 005 e 006); i post in errore non contano tra i programmati (02/12); Claude può spostare un programmato in bozza (02/12); un Reel da Buffer (Lindisfarne, 03/12) è uscito senza falso errore; Claude può cambiare data e ora di un programmato senza toccarne lo stato (04/12).
 
 ## Decisioni prese
 - 29/11: guida di stile v1, firma "Traduzione: Dusty Folios", profilo Creator, stile leggero, orari 12:00 e 17:30, scorta 4–5 giorni, Buffer gratuito, GitHub come archivio, modello Canva 4:5 v3.
@@ -226,3 +256,28 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 - **Catena di Reel** con "Link a reel" (a mano dall'app): da valutare quando ci saranno almeno una decina di Reel.
 - Preparare post e Reel dal 19/12 in poi.
 
+## Problemi risolti (riepilogo, 29/11–04/12/2026)
+| Problema | Soluzione | Dove è scritto |
+|---|---|---|
+| Buffer e Instagram non accettano il 3:4 | modello Canva 4:5 (DAHcVP0qyRo) | Modello grafico Canva |
+| Falsi errori "potential spam" in Buffer (005, 006) ma post usciti | controllare il profilo, mai "Riprova" | Strumento di pubblicazione |
+| Limite di 10 programmati | bozze datate, approvazione a blocchi | Strumento di pubblicazione |
+| Primo commento automatico solo a pagamento | l'utente lo pubblica a mano, testo nel `post.md` | guida, sezione 12 |
+| Greco sbagliato in Canva (mancavano π, μ) | EB Garamond nel modello (02/12); 010 e 013 ricomposti | Fonti delle scansioni – note pratiche |
+| Riga evidenziata sbagliata (Hávamál 76/77, Saadi, Esiodo) | verificatore che ritaglia i rettangoli e legge le parole | Agenti di verifica |
+| Righe offensive vicine al passo (Timbuctù) | ritaglio prima delle righe; controllo delle righe vicine | guida, sezione 11 |
+| Coordinate lette a occhio sbagliate fino a 75 px | profilo d'inchiostro (`meas.py`, `lab.py`) | manuale Reel, 2.4 |
+| Righe raddoppiate nel profilo (Ramazzini) | passo delle righe per autocorrelazione | manuale Reel, 2.4 |
+| Ricerca della scansione dentro la pagina troppo lenta | OpenCV `matchTemplate` a più scale | manuale Reel, 2.5 |
+| Bordo netto pagina/marrone nel Reel (Gerard) | `reel-scan.jpg` allungata con le stesse coordinate | manuale Reel, 2.5 |
+| Lampo d'oro fuori quadro (Cicerone) | inquadratura `wide` sulla prima riga del gruppo 1 | manuale Reel, 5 |
+| Evidenziatore fuori quadro su righe lontane | `line_cams` e `travel` | manuale Reel, 2.2 |
+| Contrasto basso delle traduzioni e sfarfallio del gancio nel loop | nuovo look (ombra, sfumatura da y 800, gancio fermo) | manuale Reel, 2.7 |
+| Rendering fermati a fine turno | rendering in primo piano, 2 alla volta | manuale Reel, 2.8 |
+| Testo della slide 2 da una pagina non mostrata, tradotto male (022) | solo testo visibile; verificatore controlla la pagina | guida, sezione 2 |
+| Evidenziatore che tagliava l'ultima parola (022) | riquadro allungato, controllo su fotogramma intero | guida, sezione 12 |
+| Dato d'attualità esagerato o dell'anno sbagliato (023, 026) | regole sui fatti d'attualità + agente dedicato | guida, sezione 7 |
+| Download Canva rotto da un carattere sbagliato nel link | copiare i link esattamente e controllare i JPEG | Modello grafico Canva |
+| Domande e frecce che vanno a capo male in Canva | niente a capo forzati, larghezze indicate | Modello grafico Canva |
+| Pagina capovolta nella scansione (Ibn Khaldun) | rotazione di 180° prima del ritaglio | `post.md` del 018 |
+| Licenze: Butler senza copia usabile, Seneca solo in EEB ad alta risoluzione | Levett 1634; Seneca di Sevilla a bassa risoluzione (slide 2 accettata dall'utente) | `claude/fonti-historygram.md` |

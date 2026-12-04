@@ -1,6 +1,6 @@
 # Historygram – guida di stile
 
-Versione 1.5 · approvata dall'utente il 02/12/2026 · manuale tecnico di copertine, Reel e musiche: `claude/reel-e-copertine-historygram.md`
+Versione 1.6 · approvata dall'utente il 04/12/2026 · manuale tecnico di copertine, Reel e musiche: `claude/reel-e-copertine-historygram.md`
 Questa guida viene letta dal redattore a ogni esecuzione e dal revisore delle regole (voce "Stile" della checklist). Si modifica solo con l'approvazione dell'utente (vedi "Registro delle modifiche" in fondo).
 
 ---
@@ -26,6 +26,11 @@ Modello grafico Canva: "Dusty Folios Instagram carousel template" (design DAHcVP
 | 6 | Domanda | Una domanda "viscerale" che spinge a commentare (regole al punto 5b) | max 15 parole |
 
 Le slide sono in inglese (slide 2 in lingua originale). La didascalia è in inglese e italiano.
+
+- **Slide 2 – il testo deve essere tutto nella pagina mostrata** (deciso il 04/12/2026, errore del post 022: una frase della pagina successiva, non visibile, era stata trascritta e tradotta male). Se il passo continua in un'altra pagina, si taglia con […] o si mostra anche l'altra pagina.
+- **Slide 2 – trascrizione fedele alla stampa**, anche negli errori o nelle grafie antiche (es. 021 "to great" e non "too great"); la normalizzazione è ammessa solo per s lunga, u/v, i/j e abbreviazioni.
+- **Slide 3 – nessuna aggiunta e nessun taglio nascosto**: ogni parola omessa si segna con […]; niente parole aggiunte per enfasi (es. 021 "whole").
+- **Slide 6 – a capo**: in Canva la domanda va scritta senza a capo forzati, così il testo si distribuisce da solo su 2–3 righe equilibrate (gli a capo forzati davano righe di una parola).
 
 ## 3. Didascalia
 
@@ -86,7 +91,7 @@ Formato fisso nel blocco fonti:
 ```
 
 - Il **link** alla scansione va nel `post.md`, non nella didascalia (su Instagram i link nelle didascalie non sono cliccabili).
-- Se il testo è già in inglese: "✍️ Modern English: Dusty Folios" e, nella slide 2, l'etichetta "MODERN ENGLISH →" al posto di "TRANSLATION →".
+- Se il testo è già in inglese: "✍️ Modern English: Dusty Folios", nella slide 2 l'etichetta "MODERN ENGLISH →" al posto di "TRANSLATION →" e nella slide 3 l'etichetta "Modern English" al posto di "Translation" (021, 026).
 - Nei Reel si aggiunge "🎵 Music: Dusty Folios" sulla riga ✍️.
 
 Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC/a.C.
@@ -97,6 +102,12 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 - **"Oggi sappiamo che"**: solo per fatti scientifici o storici verificati, con una fonte affidabile nel registro. Il verificatore dei fatti la controlla come ogni altra affermazione.
 - **"Ieri e oggi"**: per collegare il testo alla vita moderna, senza affermazioni da verificare. Il revisore controlla che non contenga di nascosto un'affermazione di fatto.
 - **Salute:** per i rimedi si usa sempre "Oggi sappiamo che", mai "Ieri e oggi", e la slide dice chiaramente che il rimedio è storia, non un consiglio. Formula base: "This is history, not medical advice."
+- **Fatti d'attualità** (etichetta "today" o "then & now" con un fatto recente, regole del 04/12/2026):
+  - prima di preparare il materiale, un **agente dedicato** cerca e verifica il collegamento con l'attualità; ogni fatto ha fonti con link e un punteggio di affidabilità 1–5 nel `post.md`;
+  - il fatto deve essere **dell'anno giusto** (errore del 04/12: un sondaggio del 2025 presentato come del 2026, post 026) e **senza esagerazioni geografiche** (errore del 04/12: "il più forte in Campania" invece di "ai Campi Flegrei", post 023);
+  - numeri esatti come nella fonte (es. "15% sulle merci UE", non "15% e oltre su 14 partner"); per i sondaggi discordanti, una formula prudente ("surveys show many…");
+  - le **previsioni** si scrivono come previsioni ("expects to plant", non "is planting");
+  - i fatti che possono cambiare (proposte di legge, certificazioni attese, rinvii) si **ricontrollano il giorno prima dell'uscita**; il registro dei controlli da fare è nel documento di automazione.
 
 ## 8. Da evitare
 
@@ -112,6 +123,7 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 - Due post consecutivi non trattano la stessa cultura né lo stesso tema.
 - In una settimana: almeno 4 culture diverse e almeno 4 dei temi del progetto (erboristeria, religione, storia, vita quotidiana, agricoltura, allevamento, credenze popolari).
 - Alternanza tra stralci "divertenti" e stralci "che fanno pensare".
+- **Attualità:** per il lotto del 09–18/12/2026 l'utente ha chiesto che **almeno metà dei post** abbia un legame forte con l'attualità, qualunque sia l'argomento (risultato: 7 su 10). Da confermare se vale come regola fissa.
 
 ## 10. Esempio completo (riferimento approvato per il tono)
 
@@ -153,11 +165,13 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 
 ## 12. Reel – deciso il 01/12/2026
 
-- **Uno al giorno**, sul post più forte della giornata (immagine più bella, messaggio più condivisibile). Si aggiunge ai caroselli, non li sostituisce. Orario di partenza: 21:00 (Roma).
+- **Uno al giorno, sempre sul post del giorno** (dal 05/12/2026: carosello alle 16:00, il suo Reel alle 21:00, Roma). Fino al 04/12 il Reel andava sul post più forte dei due della giornata.
 - **Formato:** 9:16, 1080×1920, a tempo di musica a **100 BPM** (1 battuta = 2,4 s); si ripete senza stacchi.
-- **Durata variabile, calcolata dal testo** (deciso il 01/12/2026): ogni parte dura le battute intere necessarie per leggerla. Gancio e traduzione: 2,5 parole/s + 0,8 s; contesto e domanda: 3 parole/s (+0,8 s / +1,0 s). Obiettivo 25–32 s. Lunghezze massime: gancio ≤ 10 parole, ogni frase della traduzione ≤ 10 parole (max 3 frasi), contesto ≤ 11 parole, domanda ≤ 11 parole.
+- **Durata variabile, calcolata dal testo** (deciso il 01/12/2026): ogni parte dura le battute intere necessarie per leggerla. Gancio e traduzione: 2,5 parole/s + 0,8 s; contesto e domanda: 3 parole/s (+0,8 s / +1,0 s). Obiettivo 25–32 s. Lunghezze massime: gancio ≤ 10 parole, ogni frase della traduzione ≤ 10 parole (max 3 frasi), contesto ≤ 11 parole **in tutto il blocco** (riga con autore e data + frase), domanda ≤ 11 parole. Si contano come fa il generatore (`words()`): "[…]" e i segni senza lettere o cifre ("·", "—") non sono parole. Motivo del limite del contesto: 11 parole / 3 al secondo + 0,8 s = 4,5 s, cioè 2 battute (4,8 s); con 13 parole servirebbe una battuta in più.
 - **Apertura dinamica:** la telecamera si muove dal primo fotogramma e un lampo d'oro anticipa la riga da tradurre già sul gancio (i primi 1–2 secondi decidono se si resta).
-- **Test della durata:** Hávamál (21,6 s, uscito il 01/12) contro Saadi, draghi, Esiodo e Ippocrate (28,8–31,2 s, 02–05/12): dopo 5–6 Reel per tipo si confrontano tempo medio di visione e percentuale vista, e si decide la durata.
+- **Test della durata:** Reel corti (Hávamál 21,6 s; Hitopadesha e Íslendingabók 26,4 s) contro quelli da 28,8–31,2 s: dopo 5–6 Reel per tipo si confrontano tempo medio di visione e percentuale vista, e si decide la durata.
+- **Aspetto (nuovo look, deciso il 04/12/2026):** ombra morbida dietro tutti i testi, sfumatura scura che parte più in alto (y 800) perché le traduzioni non stiano sulla pergamena chiara, gancio fermo nel primo secondo (niente sfarfallio quando il Reel ricomincia). Vale per tutti i Reel dal 017; i Reel già fatti restano come sono.
+- **Evidenziatore:** deve coprire **tutte e sole** le parole tradotte nella frase che compare, fino all'ultima (errore del 04/12, post 022: il riquadro tagliava "vaso.").
 - Generatore unico: `tools/reel/reel_engine.py` + una scheda JSON per Reel (testi, righe da evidenziare, posizioni della telecamera). Musica costruita sulla stessa scaletta.
 - **Stile** (scelto dall'utente tra 3 riferimenti): pagina vera, mai ridisegnata; profondità di campo (riga a fuoco, sopra e sotto sfocato); luce calda; evidenziatore arrotondato che scorre nel verso di lettura della lingua (da destra a sinistra per persiano, arabo, ebraico).
 - **Scaletta:**
@@ -194,3 +208,4 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 | 1.3 | 01/12/2026 | Nuove sezioni 11 (copertina con la scansione e la riga evidenziata) e 12 (Reel: uno al giorno, 100 BPM, 21,6 s, estratto di max ~25 parole, musiche "mito", Giappone e Cina) | sì, 01/12/2026 |
 | 1.4 | 01/12/2026 (sera) | Sezione 12: durata dei Reel calcolata dal testo (a battute intere, 25–32 s, lunghezze massime dei testi), apertura dinamica (zoom immediato e lampo d'oro), test della durata, primo commento con il rimando al carosello pubblicato a mano dall'utente | sì, 01/12/2026 |
 | 1.5 | 02/12/2026 | Pulizia dopo la verifica indipendente: emoji del blocco fonti escluse dal conteggio; link solo nel post.md; formato del blocco fonti con edizione e biblioteca; "Modern English" e "🎵 Music"; etichette della slide 5; regola dei tagli con […]; data del testo nell'etichetta di copertina e Reel; controllo delle righe vicine | sì, 02/12/2026 |
+| 1.6 | 04/12/2026 | Consolidamento dopo il lotto 017–026: slide 2 solo con testo visibile nella pagina e trascrizione fedele; nessuna aggiunta né taglio nascosto nella traduzione; domanda senza a capo forzati; etichetta "Modern English" anche nella slide 3; regole per i fatti d'attualità (agente dedicato, anno giusto, niente esagerazioni, previsioni, ricontrollo il giorno prima); criterio "almeno metà con attualità" del lotto 09–18/12; Reel sul post del giorno (16:00 + 21:00); limite del contesto chiarito (tutto il blocco, conteggio come `words()`); nuovo look dei Reel; evidenziatore fino all'ultima parola tradotta | sì, 04/12/2026 (richiesta dell'utente di consolidare le scelte già prese) |

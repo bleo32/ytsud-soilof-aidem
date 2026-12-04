@@ -52,5 +52,6 @@ sagadb.org (saghe, PD) · Runor/Rundata (rune, ODbL) · handrit.is (manoscritti 
 
 ## Prossimi passi
 - Verificare le licenze incerte (BSB, Heidelberg, Chester Beatty, British Library, ETCSL).
-- Calendario editoriale di 30 giorni (2 caroselli + 1 Reel al giorno), con rotazione di culture e temi.
+- Calendario: dal 05/12/2026 **1 carosello (16:00) + il suo Reel (21:00) al giorno**, con rotazione di culture e temi; materiale pronto fino al 18/12 (bozze 017–026).
+- Prima di scegliere una scansione su Internet Archive controllare il campo `contributor`/`collection`: le copie Google (Google Books) sono di solito utilizzabili come pubblico dominio, quelle ProQuest EEB e delle biblioteche statali italiane no.
 - Per i Reel servono scansioni ad alta risoluzione con righe ben leggibili: preferire pagine con capilettera, xilografie o rubriche rosse, che rendono bene sia in copertina sia nel Reel.

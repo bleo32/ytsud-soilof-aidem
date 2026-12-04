@@ -101,7 +101,9 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
 ### 2.8 Rendering in lotti
 - 2 CPU nello spazio di lavoro: al massimo **2 Reel in parallelo** (circa 5–6 minuti per coppia).
 - I processi lasciati in background **si fermano quando finisce il turno di Claude**: lanciare i rendering in primo piano (coppie, timeout 10 minuti) e controllare che esista `rNNN.mp4` (non solo `rNNN-video.mp4`).
-- Controllo visivo con `/home/claude/build/sheets.sh NNN …`: un foglio di fotogrammi (inizio, metà, fine di ogni segmento) per Reel.
+- Controllo visivo con `tools/lotto/sheets.sh NNN …`: un foglio di fotogrammi (inizio, metà, fine di ogni segmento) per Reel.
+- **Lotti di più post** (dal 04/12): tutti i testi in `tools/lotto/posts_data.py`, poi `gen.py` (cartelle, copertine, schede), `queue.sh` (rendering), `gen2.py` per rifare solo copertine o schede corrette dopo la verifica. Istruzioni in `tools/lotto/LEGGIMI.md`.
+- **Contesto**: il limite di 11 parole vale per tutto il blocco (riga con autore e data + frase), contato con `words()` (esclusi "[…]" e segni come "·"). 11 parole = 2 battute (11/3 + 0,8 = 4,5 s ≤ 4,8 s); oltre, il Reel si allunga di una battuta.
 
 ## 3. Musiche (generate da Claude, senza diritti)
 - Strumenti di sintesi in `tools/reel/mhelp.py`: corde pizzicate (Karplus-Strong: lira, koto, guzheng, clavicembalo), fiati (flauto, shakuhachi, dizi, con soffio e vibrato), percussioni (doum/tek del tamburo a cornice, taiko, blocchi di legno, gong), eco.
@@ -137,6 +139,11 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
 - L'utente vuole **tempo per leggere**: meglio 30 s leggibili che 20 s di corsa. Testi brevi e di lunghezza costante tengono i Reel tra 25 e 32 s.
 - I generatori di immagini e video (ChatGPT/Sora) ridisegnano le pagine antiche e inventano il testo: si usano solo come riferimento di stile, mai come materiale pubblicato.
 - Buffer conserva i link: ogni rifacimento va caricato con un nome nuovo.
+- **Slide 2 e Reel solo con testo visibile nella pagina mostrata** (022: una frase della pagina dopo era stata trascritta e tradotta male).
+- **Il riquadro dell'evidenziatore arriva fino all'ultima parola tradotta**: controllare l'ultima parola sul fotogramma intero (022: tagliava "vaso."; corretto allargando il riquadro e la `line_cams`).
+- **Scansioni capovolte**: girarle prima di misurare (018, rotazione 180°; `meas.py` e `lab.py` accettano la rotazione).
+- **Rendering in background persi a fine turno** (04/12: 023–026 rifatti in primo piano).
+- **Il verificatore conta le parole a modo suo**: per i limiti vale `words()` del generatore (il "·" non è una parola).
 - Prima del rendering finale guardare i fotogrammi del gancio: il lampo d'oro deve cadere dentro l'inquadratura `wide` (Cicerone: rifatto due volte per mostrare "Nullum").
 
 ## 6. Esempi già fatti (per orientarsi)
