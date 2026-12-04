@@ -84,6 +84,22 @@ Aggiornato il 04/12/2026, consolidato su richiesta dell'utente: calendario (un p
   - **04/12: nuovi hashtag** (richiesta dell'utente) per ridurre la ripetitività dei post via API: regole nella guida di stile, sezione 3b. Aggiornati in Buffer tutti i 30 post in coda (10 programmati e 20 bozze, dal 010 delle 17:30 del 04/12 al Reel di Tusser del 18/12) senza cambiarne stato, data, immagini o testi alternativi; aggiornati anche i `post.md` e `tools/lotto/posts_data.py` (nuovo campo `reel_tags`). **Esito, stesso giorno:** il 010 (Esiodo, 17:30), primo post con gli hashtag nuovi, è uscito su Instagram (confermato dall'utente) ma Buffer lo segna ancora "error" con lo stesso messaggio → **gli hashtag non sono la causa**. Gli hashtag nuovi restano (utili per la ricerca).
   - **Schema dei casi (al 04/12):** tutti i caroselli pubblicati da Buffer dal 02/12 (005, 006, 009, 010) danno il falso errore; i caroselli 001–004 (30/11–01/12) no; i Reel da Buffer mai (Hávamál, Lindisfarne). Ipotesi rimaste: controllo anti-spam di Instagram sui caroselli via API per un account nuovo, o un problema di Buffer nel leggere la risposta. Da fare: segnalazione a Buffer con gli ID dei post e confronto della visibilità (test 005/006 contro 007/008).
 - **Test di visibilità (03/12/2026):** il 02/12 alle 18:16 Columella aveva 4 visualizzazioni dopo 6 ore e Saadi 0 dopo 45 minuti (Reel di Hávamál: 131). Per capire se i post "segnalati" via Buffer hanno distribuzione ridotta, **007 e 008 sono stati pubblicati a mano** (14:24 e 17:00 del 03/12; Buffer li mostra come "sent" con ID nuovi, via network; le bozze originali restano e non vanno approvate). Confronto: visualizzazioni a 24 ore di 005 e 006 (via Buffer) contro 007 e 008 (a mano), lette dagli Insights di Instagram. Il Reel di Lindisfarne (03/12 21:00) è uscito da Buffer alle 21:07 **senza errore** (stato "sent").
+  - **Esito (letto il 04/12 alle 21 circa, statistiche di Instagram via Buffer, `list_posts` con `includeMetrics`, aggiornate alle 20:55):**
+
+    | Post | Tipo | Pubblicazione | Falso errore | Visualizzazioni | Copertura |
+    |---|---|---|---|---|---|
+    | 005 Columella | carosello | Buffer | sì | 8 | 2 |
+    | 006 Saadi | carosello | Buffer | sì | 18 | 9 |
+    | 007 Cronaca anglosassone | carosello | a mano | no | 2 | 1 |
+    | 008 Hyakunin isshu | carosello | a mano | no | 1 | 1 |
+    | 009 Hitopadesha | carosello | Buffer | sì | 2 | 1 (parziale) |
+    | 010 Esiodo | carosello | Buffer | sì | 1 | 1 (parziale) |
+    | Reel Saadi | Reel | a mano | no | 694 | 623 (tempo medio di visione 5,4 s) |
+    | Reel Lindisfarne | Reel | Buffer | no | 124 | 109 (tempo medio di visione 5,8 s) |
+
+  - **Conclusioni:** (1) il falso errore "potential spam" **non riduce la visibilità** (i caroselli via Buffer vanno come o meglio di quelli a mano) → si continua con Buffer e si ignora l'errore; (2) **la copertura arriva dai Reel** (centinaia di persone contro 1–9 dei caroselli); (3) nei Reel il **tempo medio di visione è 5–6 s su ~31 s**: la gente esce dopo il gancio, da migliorare. Affidabilità 4 (dato ufficiale, una sola fonte, campione piccolo, aggiornamento fino a 24 h di ritardo).
+  - Le statistiche di tutti i post (anche quelli pubblicati a mano, che Buffer importa come "via network") si leggono da Buffer: non serve collegare Instagram.
+  - Il Reel di Hitopadesha (04/12 21:00) è uscito da Buffer alle 21:04 senza errore.
 - **Pubblicazione a mano dall'app** (quando serve): Claude prepara i file (slide JPG o video mp4) e la didascalia; per i Reel l'audio è già nel video (non aggiungere musica di Instagram), lasciare "condividi nel feed", scegliere la copertina, pubblicare subito il primo commento. Prima si **toglie il post da Buffer** (bozza o cancellazione) per evitare doppioni. Distanziare i post di qualche ora. Per chi guarda il risultato è identico; differenze: testo alternativo da mettere a mano, **statistiche solo negli Insights di Instagram** (non in Buffer).
 - Alternative valutate: Metricool, Make (scartato), Meta Business Suite e API diretta (sconsigliate). Fase 2 possibile: tool su Samsung S10 Lite con l'API ufficiale (mai automazione dell'app Instagram).
 
@@ -123,7 +139,7 @@ Aggiornato il 04/12/2026, consolidato su richiesta dell'utente: calendario (un p
 | 01/12 | Hávamál 77 (`reel-v2.mp4`) | 21,6 s | 6b0edd881724cfd3a9d66023 | pubblicato alle 21:02 |
 | 02/12 | Saadi (`reel-v4.mp4`) | 31,2 s | (cancellato da Buffer) | **pubblicato a mano dall'utente alle 19:57** |
 | 03/12 | Draghi su Lindisfarne (`reel-v4.mp4`) | 31,2 s | 6b0eecfedadbfb8ee9229b0d | pubblicato da Buffer alle 21:07, senza errore |
-| 04/12 | **Hitopadesha** (`reel.mp4`) | 26,4 s | 6b1230e3a1170022f5b727e3 | programmato (approvato dall'utente; sostituisce Esiodo, cancellato su sua richiesta) |
+| 04/12 | **Hitopadesha** (`reel.mp4`) | 26,4 s | 6b1230e3a1170022f5b727e3 | pubblicato da Buffer alle 21:04, senza errore (sostituisce Esiodo, cancellato su richiesta dell'utente) |
 | 05/12 | **Cicerone** (`reel-v2.mp4`) | 31,2 s | 6b123715bc85def9b1a4fbd1 | programmato (approvato dall'utente) |
 | 06/12 | Ippocrate / Semmelweis (`reel-v2.mp4`) | 31,2 s | 6b0fd26b137ce17cbbbf8b1e | programmato (spostato dal 05/12) |
 | 07/12 | **Gerard** (`reel.mp4`) | 31,2 s | 6b1235dc2171fcbd6b0839a1 | bozza da approvare |
@@ -205,9 +221,8 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 ## Da verificare
 - Cosa succede approvando una bozza quando i programmati sono già 10 (atteso: errore).
 - Se l'attività pianificata riesce a fare da sola tutto il flusso (Canva, copertina, Reel, GitHub, Buffer).
-- Esito del test di visibilità (005/006 via Buffer vs 007/008 a mano, a 24 ore).
 - Se cancellare in Buffer un post in stato "error" ma uscito su Instagram tocca il post su Instagram.
-- Verificati: i processi lasciati in background nello spazio di lavoro **si fermano a fine turno** (04/12: 4 Reel da rifare); le bozze create con `customScheduled` + `saveToDraft` conservano data e ora (04/12); le bozze non contano nel limite (30/11); carosello 4:5 e Reel via Buffer su account Creator (30/11 e 01/12); primo commento solo a pagamento (01/12); Claude non può approvare le bozze (01/12); l'errore "potential spam" di Buffer non significa che il post non sia uscito (02/12, 005 e 006); i post in errore non contano tra i programmati (02/12); Claude può spostare un programmato in bozza (02/12); un Reel da Buffer (Lindisfarne, 03/12) è uscito senza falso errore; Claude può cambiare data e ora di un programmato senza toccarne lo stato (04/12).
+- Verificati: i processi lasciati in background nello spazio di lavoro **si fermano a fine turno** (04/12: 4 Reel da rifare); le bozze create con `customScheduled` + `saveToDraft` conservano data e ora (04/12); le bozze non contano nel limite (30/11); carosello 4:5 e Reel via Buffer su account Creator (30/11 e 01/12); primo commento solo a pagamento (01/12); Claude non può approvare le bozze (01/12); l'errore "potential spam" di Buffer non significa che il post non sia uscito (02/12, 005 e 006); i post in errore non contano tra i programmati (02/12); Claude può spostare un programmato in bozza (02/12); un Reel da Buffer (Lindisfarne, 03/12) è uscito senza falso errore; il falso errore non riduce la visibilità dei caroselli (test 005/006 contro 007/008, 04/12); Claude può cambiare data e ora di un programmato senza toccarne lo stato (04/12).
 
 ## Decisioni prese
 - 29/11: guida di stile v1, firma "Traduzione: Dusty Folios", profilo Creator, stile leggero, orari 12:00 e 17:30, scorta 4–5 giorni, Buffer gratuito, GitHub come archivio, modello Canva 4:5 v3.
@@ -248,7 +263,7 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
   - limite del contesto nel Reel (≤ 11 parole): vale per **tutto il blocco** (riga con autore e data + frase), contato come `words()` del generatore, che non conta "·". Tutti i Reel 017–026 sono entro il limite (8–11). Il conteggio a 12–13 della verifica contava i "·" come parole. Il limite serve a far stare il contesto in 2 battute (11 / 3 parole al secondo + 0,8 s = 4,5 s ≤ 4,8 s).
 
 ## Decisioni aperte
-- Esito del test di visibilità → decidere se continuare con Buffer, pubblicare a mano o passare a un altro strumento.
+- Test di visibilità **chiuso il 04/12**: si continua con Buffer (vedi "Strumento di pubblicazione"). Aperto: come allungare il tempo di visione dei Reel (oggi 5–6 s su ~31 s).
 - Proposte della verifica del 04/12: (1) contrasto e (2) sfarfallio del gancio **risolti** dal 04/12 con il nuovo look (Reel 017–026; i Reel già fatti restano come sono); ancora da decidere: (3) "Send this to someone who needs it." configurabile per Reel (stona sotto alcune domande); (4) "Rome" nell'etichetta di Cicerone indica la civiltà, non il luogo di scrittura.
 - Punti minori della verifica del 02/12 non ancora corretti: tagli segnati con "…" invece di […] (005, 007, 015, 016); etichetta di 007 senza luogo; credito della slide 2 di 014 senza licenza; gancio di 009 che dà già la risposta; affermazione su Obama nel 006 con una sola fonte.
 - Passaggio a Buffer **Essentials** (darebbe post illimitati e primo commento automatico).
