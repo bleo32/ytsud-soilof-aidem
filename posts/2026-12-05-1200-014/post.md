@@ -51,3 +51,10 @@ Primo commento (da pubblicare a mano subito dopo l'uscita):
 Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
 - Carosello: #cicero #deofficiis #romanhistory #latinliterature #bookhistory
 - Reel: #cicero #deofficiis #ancientrome #classics #philosophy
+
+## Reel v2 di prova (04/12/2026)
+- Richiesta dell'utente: provare il formato "Reel v2" (`claude/strategia-reel-historygram.md`) **come copia**, senza sostituire il Reel attuale.
+- File: `reel-prova-v2.mp4` (14,4 s, versione corta), scheda `tools/reel/cfg_v2_cicero.json`, generatore `tools/reel/reel_v2.py`.
+- Testi: gancio "Getting rich from public office? Cicero’s verdict:"; frase "Using the state for profit / is shameful, criminal / and wicked." (frase 3 del Reel verificato, evidenziatore sul gruppo 2); colpo di scena "Written in 44 BC, as advice to his son."; domanda della slide 6; invito "Send this to someone who’d pass the test.".
+- Verifica indipendente: pronto per la bozza. Correzione applicata: 4 fotogrammi persi nel montaggio con l'audio (ora 432). Note non applicate: domanda con due "would" (è la domanda approvata della slide 6).
+- Buffer: **bozza** 6b133d8f7dfe7571aa04aa9c, 05/12 21:00, etichetta "prova Reel v2"; didascalia uguale al Reel 6b123715bc85def9b1a4fbd1 tranne la riga dell'invito. **Il Reel attuale resta programmato**: se si approva la bozza, prima va spostato in bozza il Reel attuale (altrimenti escono entrambi alle 21:00).

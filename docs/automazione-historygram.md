@@ -159,6 +159,7 @@ Reel 09–18/12 (tutti alle 21:00, nuovo look):
 | 17/12 | Seneca (`reel-v2.mp4`) | 6b1271edd3e9383dde5bb048 | **bozza da approvare** |
 | 18/12 | Tusser (`reel.mp4`) | 6b1271eecdf2d3a0413c12e9 | **bozza da approvare** |
 
+- 04/12 sera: **Reel v2 di prova** (richiesta dell'utente, copie, non sostituzioni): Cicerone 6b133d8f7dfe7571aa04aa9c (05/12 21:00) e Ippocrate 6b133d8feaa13026b61610e8 (06/12 21:00), in **bozza** con l'etichetta "prova Reel v2". I Reel attuali degli stessi giorni restano programmati: **non approvare la prova senza aver prima spostato in bozza il Reel attuale**, altrimenti escono entrambi. Dettagli in `claude/strategia-reel-historygram.md`, sezione 9.
 - 04/12: Reel di Esiodo (6b0fd26af9cba2d54a8a11f5) cancellato da Buffer su richiesta dell'utente; il video `reel-v2.mp4` resta nella cartella 010 (riutilizzabile).
 - 01/12 sera: il Reel di Saadi v2 (6b0edff492546ad156a1723b) è uscito per errore alle 22:44; l'utente lo ha cancellato da Instagram e ha duplicato il post. Le due bozze duplicate senza data (6b0f483e9e0adb4dceb98bea, 6b0f46c1b6fe6d9f77ccf47a) erano da cancellare (le cancella l'utente; da verificare se fatto).
 - **Scorta:** caroselli e Reel pronti fino al **18/12 sera** (017–026 in bozza dal 04/12); dal 19/12 non c'è niente.

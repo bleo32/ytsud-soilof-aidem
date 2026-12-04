@@ -73,3 +73,10 @@ Un medico greco seguì il suo caso giorno per giorno intorno al 400 a.C. Era pro
 Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
 - Carosello: #hippocrates #semmelweis #historyofmedicine #ancientgreece #handwashing
 - Reel: #hippocrates #semmelweis #medicalhistory #greekmedicine #historyofscience
+
+## Reel v2 di prova (04/12/2026)
+- Richiesta dell'utente: provare il formato "Reel v2" (`claude/strategia-reel-historygram.md`) **come copia**, senza sostituire il Reel attuale.
+- File: `reel-prova-v2.mp4` (19,2 s, versione media), scheda `tools/reel/cfg_v2_hippocrates.json`, generatore `tools/reel/reel_v2.py`.
+- Testi: gancio verificato; frase 1 "On the fourteenth day […], / a fever seized her, / with shivering. […]" (evidenziatore sul gruppo 1); frase 2 "On the twentieth day / she died." (fuori dalla scansione: l'evidenziatore si spegne); colpo di scena "1847: Semmelweis blamed / doctors’ unwashed hands. / Few believed him."; domanda della slide 6; invito "Send this to someone who works in a hospital.".
+- Verifica indipendente: **1 errore bloccante corretto** prima della bozza: il colpo di scena "1847: Semmelweis traced it to doctors’ unwashed hands." faceva intendere che Semmelweis avesse trovato la causa di questo caso (la diagnosi è solo probabile) → sostituito con la proposta A del verificatore (entrambe le parti già verificate: didascalia e slide 5). Corretta anche l'inquadratura della frase 1 (ora la telecamera scorre fino a "μετὰ ῥίγεος", x 1190–1325) e rallentata la comparsa di "she died.".
+- Buffer: **bozza** 6b133d8feaa13026b61610e8, 06/12 21:00, etichetta "prova Reel v2"; didascalia uguale al Reel 6b0fd26b137ce17cbbbf8b1e tranne la riga dell'invito. **Il Reel attuale resta programmato**: se si approva la bozza, prima va spostato in bozza il Reel attuale.

@@ -1,6 +1,6 @@
 # Historygram – analisi dei Reel e proposta "Reel v2"
 
-Scritto il 04/12/2026 su richiesta dell'utente ("analizza come farebbe un social media manager, cerca tutte le informazioni utili per il Reel perfetto, poi proponimi come modificare gli attuali"). **Proposta da approvare**: niente è ancora cambiato nei Reel o in Buffer. Documenti collegati: `claude/guida-di-stile-historygram.md` (sezione 12), `claude/reel-e-copertine-historygram.md` (generatore), `claude/automazione-historygram.md` (test di visibilità).
+Scritto il 04/12/2026 su richiesta dell'utente ("analizza come farebbe un social media manager, cerca tutte le informazioni utili per il Reel perfetto, poi proponimi come modificare gli attuali"). **Proposta da approvare.** Stato al 04/12 sera: su richiesta dell'utente sono stati fatti **due Reel di prova come copie** (Cicerone, versione corta, e Ippocrate, versione media), salvati in **bozza** su Buffer con l'etichetta "prova Reel v2"; i Reel attuali non sono stati toccati (vedi sezione 9). Documenti collegati: `claude/guida-di-stile-historygram.md` (sezione 12), `claude/reel-e-copertine-historygram.md` (generatore), `claude/automazione-historygram.md` (test di visibilità).
 
 ---
 
@@ -77,7 +77,7 @@ Tutte le frasi vengono da testi **già verificati** (Reel, slide e didascalie at
 | Uscita | Reel | Gancio | La frase | Colpo di scena | Invito |
 |---|---|---|---|---|---|
 | 05/12 | Cicerone | Getting rich from public office? Cicero's verdict: | Using the state for profit is shameful, criminal and wicked. | Written in 44 BC, as advice to his son. | Send this to someone who'd pass the test. |
-| 06/12 | Ippocrate (media) | She gave birth safely. Then came the fever. | On the fourteenth day […], a fever seized her […]. / On the twentieth day she died. | 1847: Semmelweis traced it to doctors' unwashed hands. | Send this to someone who works in a hospital. |
+| 06/12 | Ippocrate (media) | She gave birth safely. Then came the fever. | On the fourteenth day […], a fever seized her, with shivering. […] / On the twentieth day she died. | 1847: Semmelweis blamed doctors’ unwashed hands. Few believed him. | Send this to someone who works in a hospital. |
 | 07/12 | Gerard | 1597: a herbalist swore geese grow from seashells. | When it is perfectly formed, the shell gapes open, […] and it hangs on only by its beak. | He swore he'd seen the shells himself. | Send this to someone who still believes a myth. |
 | 08/12 | Leone Africano | Timbuktu, 1510: the best business was… books. | Many handwritten books are also sold […]: they make more profit than all the other goods. | Leo Africanus saw it with his own eyes. | Send this to a book lover. |
 | 09/12 | Ramazzini | 1700: a doctor's warning about sitting all day. | Scholars: […] busy minds and brains, idle bodies, suffer almost every ill of a sitting life […]. | Standing all day, he added, is no better. | Send this to someone glued to a desk. |
@@ -135,3 +135,16 @@ Tempi: il Reel di Cicerone esce domani (05/12) alle 21:00. Se la proposta è app
 - Reel di prova: [Instagram for Creators](https://creators.instagram.com/blog/instagram-trial-reels); soglia di follower discordante: [Superprofile](https://superprofile.bio/guides/instagram-trial-reels) (200 per account professionali), [Social Samosa](https://www.socialsamosa.com/news-2/instagram-introduces-wider-access-trial-reels-9493132) (1.000). Affidabilità 2 sulla soglia.
 - Visione senza audio: stime discordanti (dal 20% di Cropink all'85% citato da Captions.ai). Affidabilità 2.
 - Dati dei nostri Reel: statistiche di Instagram lette con Buffer (`includeMetrics`), aggiornate al 04/12/2026 alle 20:55. Affidabilità 4.
+
+## 9. Reel di prova (04/12/2026)
+
+| Reel | Durata | File | Bozza Buffer | Uscita prevista |
+|---|---|---|---|---|
+| Cicerone v2 (corta) | 14,4 s | `posts/2026-12-05-1200-014/reel-prova-v2.mp4` | 6b133d8f7dfe7571aa04aa9c | 05/12 21:00 |
+| Ippocrate v2 (media) | 19,2 s | `posts/2026-12-05-1730-013/reel-prova-v2.mp4` | 6b133d8feaa13026b61610e8 | 06/12 21:00 |
+
+- Generatore: `tools/reel/reel_v2.py` (modulo a parte; `reel_engine.py` invariato), schede `cfg_v2_cicero.json` e `cfg_v2_hippocrates.json`.
+- Le bozze hanno la stessa data, ora e didascalia dei Reel attuali (cambia solo la riga dell'invito). **I Reel attuali restano programmati**: per usare una prova, l'utente approva la bozza e Claude sposta in bozza il Reel attuale dello stesso giorno (altrimenti escono entrambi).
+- Verifica indipendente: Cicerone pronto (corretti 4 fotogrammi persi nel montaggio); Ippocrate con **1 errore bloccante corretto** (colpo di scena ambiguo su Semmelweis → "1847: Semmelweis blamed doctors’ unwashed hands. Few believed him.") e inquadratura corretta. Lezioni: (1) il colpo di scena non deve attribuire al caso singolo una causa solo probabile; (2) con l'inquadratura alta 900–950 px si vedono solo ~510–535 px di larghezza della scansione: per righe lunghe la telecamera deve scorrere fino alla fine della riga; (3) montare audio e video senza `-shortest`.
+- Note del verificatore da decidere: apostrofi tipografici ovunque; domanda di Cicerone con due "would" (è la domanda approvata della slide 6); se il v2 viene adottato, aggiornare la guida di stile, sezione 12.
+
