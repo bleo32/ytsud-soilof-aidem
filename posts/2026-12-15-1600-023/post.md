@@ -1,0 +1,59 @@
+# Post 023 – Vesuvius
+
+- Uscita prevista: carosello 15/12/2026 16:00, Reel 15/12/2026 21:00 (Europe/Rome)
+- Stato: bozze Buffer da approvare (regola fino al 29/12/2026)
+- Design Canva: DAHcvXgg7zs (cartella dusty.folios)
+
+## Fonti
+- Immagine: Plinio il Giovane, Epistolae, Lione 1542 – https://archive.org/details/ARes12603/page/n162/mode/1up (immagine n162) – Biblioteca de la Universidad de Sevilla – **Public Domain Mark 1.0**
+- 📜 Pliny the Younger, Letters 6.20 (c. AD 106–107)
+- 🏛 C. Plinii Caecilii Secundi epistolarum libri decem, Lyon: Sébastien Gryphe 1542, p. 161 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
+- ⚖️ Public Domain Mark 1.0
+- Attualità (slide 5): Terremoto di magnitudo 4,7 ai Campi Flegrei il 31/07/2026, il più forte in Campania da 40 anni; monitoraggio INGV. Fonti: INGV; stampa nazionale (verifica del 03/12). Affidabilità 5/5.
+- Traduzione: Dusty Folios.
+
+## Didascalia carosello
+
+Before Vesuvius erupted in AD 79, the ground shook for days. People were used to it.
+That night the tremors grew so violent that Pliny and his mother went out into the courtyard. In the morning they left town with a frightened crowd.
+—
+Prima dell'eruzione del Vesuvio, nel 79 d.C., la terra tremò per giorni. Ci erano abituati.
+Quella notte le scosse furono così forti che Plinio e la madre uscirono nel cortile. Al mattino lasciarono la città insieme a una folla spaventata.
+
+📜 Pliny the Younger, Letters 6.20 (c. AD 106–107)
+🏛 C. Plinii Caecilii Secundi epistolarum libri decem, Lyon: Sébastien Gryphe 1542, p. 161 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios
+
+#vesuvius #pompeii #campiflegrei #oldbooks #historyfacts
+
+## Slide
+1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
+6. "Could you live next to a volcano for the view?"
+- Buffer carosello: (da creare)
+
+## Reel
+
+- Video: `reel.mp4`, scheda `tools/reel/cfg_023.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
+- Buffer Reel: (da creare)
+
+Didascalia Reel:
+
+Before Vesuvius erupted, the earth shook for days.
+Pliny the Younger was at Misenum: the tremors were nothing new in Campania, until that night.
+Send this to someone who needs it.
+—
+Prima dell'eruzione del Vesuvio la terra tremò per giorni.
+Plinio il Giovane era a Miseno: in Campania le scosse non erano una novità, fino a quella notte.
+
+📜 Pliny the Younger, Letters 6.20 (c. AD 106–107)
+🏛 C. Plinii Caecilii Secundi epistolarum libri decem, Lyon: Sébastien Gryphe 1542, p. 161 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+
+#vesuvius #pompeii #campiflegrei #oldbooks #historyfacts
+
+Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
+> 📜 Full translation, context and sources: see the Vesuvius carousel on @dusty.folios
+> —
+> 📜 Traduzione completa, contesto e fonti nel carosello su Vesuvio in @dusty.folios

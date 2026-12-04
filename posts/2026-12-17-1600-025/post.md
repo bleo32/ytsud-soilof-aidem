@@ -1,0 +1,62 @@
+# Post 025 – Seneca and the Saturnalia
+
+- Uscita prevista: carosello 17/12/2026 16:00, Reel 17/12/2026 21:00 (Europe/Rome)
+- Stato: bozze Buffer da approvare (regola fino al 29/12/2026)
+- Design Canva: DAHcvQZm1VA (cartella dusty.folios)
+
+## Fonti
+- Immagine: Seneca, Lucubrationes, Basilea 1515 – https://archive.org/details/ARes15415/page/n210/mode/1up (immagine n210) – Biblioteca de la Universidad de Sevilla – **Public Domain Mark 1.0**
+- 📜 Seneca, Letters to Lucilius 18.1 (c. AD 63)
+- 🏛 Lucubrationes omnes, ed. Erasmus, Basel: Johann Froben 1515, p. 209 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
+- ⚖️ Public Domain Mark 1.0
+- Attualità (slide 5): Cyber Monday 2026 negli USA: record di 15,6 miliardi di dollari di spesa online. Fonti: Adobe Digital Insights (verifica del 03/12). Affidabilità 4/5.
+- Traduzione: Dusty Folios.
+
+## Note per il revisore
+- Unica copia libera trovata a bassa risoluzione (1094×1600); le copie migliori (KB/EEB) sono escluse per licenza.
+
+## Didascalia carosello
+
+December madness? Seneca complained about it almost 2,000 years ago.
+In the same letter he gives Lucilius odd advice for the holidays: spend a few days on the cheapest food and roughest clothes, and ask yourself, "Is this what I was afraid of?"
+—
+La follia di dicembre? Seneca se ne lamentava quasi 2.000 anni fa.
+Nella stessa lettera dà a Lucilio uno strano consiglio per le feste: passare qualche giorno con il cibo più povero e i vestiti più ruvidi, e chiedersi: "È questo che temevo?"
+
+📜 Seneca, Letters to Lucilius 18.1 (c. AD 63)
+🏛 Lucubrationes omnes, ed. Erasmus, Basel: Johann Froben 1515, p. 209 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios
+
+#seneca #saturnalia #ancientrome #oldbooks #historyfacts
+
+## Slide
+1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
+6. "Be honest: which December purchase would you undo?"
+- Buffer carosello: (da creare)
+
+## Reel
+
+- Video: `reel.mp4`, scheda `tools/reel/cfg_025.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
+- Buffer Reel: (da creare)
+
+Didascalia Reel:
+
+December madness? Seneca complained about it 2,000 years ago.
+Today the Saturnalia began in ancient Rome: gifts, feasts and a city that never stopped.
+Send this to someone who needs it.
+—
+La follia di dicembre? Seneca se ne lamentava 2.000 anni fa.
+Oggi, nell'antica Roma, cominciavano i Saturnali: regali, banchetti e una città che non si fermava mai.
+
+📜 Seneca, Letters to Lucilius 18.1 (c. AD 63)
+🏛 Lucubrationes omnes, ed. Erasmus, Basel: Johann Froben 1515, p. 209 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+
+#seneca #saturnalia #ancientrome #oldbooks #historyfacts
+
+Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
+> 📜 Full translation, context and sources: see the Seneca and the Saturnalia carousel on @dusty.folios
+> —
+> 📜 Traduzione completa, contesto e fonti nel carosello su Seneca e i Saturnali in @dusty.folios

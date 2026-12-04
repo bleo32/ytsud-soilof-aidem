@@ -1,0 +1,62 @@
+# Post 020 – chocolate
+
+- Uscita prevista: carosello 12/12/2026 16:00, Reel 12/12/2026 21:00 (Europe/Rome)
+- Stato: bozze Buffer da approvare (regola fino al 29/12/2026)
+- Design Canva: DAHcvTEhhHc (cartella dusty.folios)
+
+## Fonti
+- Immagine: León Pinelo, Question moral si el chocolate…, Madrid 1636 (frontespizio) – https://archive.org/details/questionmoralsie00lenp/page/n6/mode/1up (immagine n6) – John Carter Brown Library – **Nessuna licenza indicata – eccezione del 30/11/2026**
+- 📜 Antonio de León Pinelo, Question moral si el chocolate quebranta el ayuno eclesiastico (1636), title page
+- 🏛 Madrid: viuda de Juan González 1636 – John Carter Brown Library (via Internet Archive)
+- ⚖️ Public domain (1636 printing)
+- Attualità (slide 5): Dal 30/12/2026 il regolamento UE sulla deforestazione (EUDR) si applica alle grandi aziende, cacao incluso. Fonti: Commissione europea; stampa economica (verifica del 03/12). Il dato "raccolto ivoriano −47%" ha affidabilità 3 e NON è usato nelle slide. Affidabilità 5/5.
+- Traduzione: Dusty Folios.
+
+## Note per il revisore
+- La slide 2 mostra il frontespizio: il testo originale è il titolo del libro.
+
+## Didascalia carosello
+
+Does chocolate break a religious fast? In 1636 a whole book tried to answer.
+Drinking chocolate had come to Spain from Mexico and become a fashion. The engraved title page shows America as a woman crowned with feathers, holding a branch in each hand.
+—
+Il cioccolato rompe il digiuno religioso? Nel 1636 un libro intero cercò di rispondere.
+La cioccolata da bere era arrivata in Spagna dal Messico ed era diventata una moda. Il frontespizio inciso mostra l'America come una donna con una corona di piume, con un ramo in ciascuna mano.
+
+📜 Antonio de León Pinelo, Question moral si el chocolate quebranta el ayuno eclesiastico (1636), title page
+🏛 Madrid: viuda de Juan González 1636 – John Carter Brown Library (via Internet Archive)
+⚖️ Public domain (1636 printing)
+✍️ Traduzione: Dusty Folios
+
+#chocolate #cacao #spanishhistory #oldbooks #historyfacts
+
+## Slide
+1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
+6. "Which treat would you never give up, even for a day?"
+- Buffer carosello: (da creare)
+
+## Reel
+
+- Video: `reel.mp4`, scheda `tools/reel/cfg_020.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
+- Buffer Reel: (da creare)
+
+Didascalia Reel:
+
+Does chocolate break the fast? A 1636 book asks.
+Drinking chocolate had arrived from Mexico and taken over Madrid. Doctors and theologians could not agree.
+Send this to someone who needs it.
+—
+Il cioccolato rompe il digiuno? Se lo chiede un libro del 1636.
+La cioccolata da bere era arrivata dal Messico e aveva conquistato Madrid. Medici e teologi non erano d'accordo.
+
+📜 Antonio de León Pinelo, Question moral si el chocolate quebranta el ayuno eclesiastico (1636), title page
+🏛 Madrid: viuda de Juan González 1636 – John Carter Brown Library (via Internet Archive)
+⚖️ Public domain (1636 printing)
+✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+
+#chocolate #cacao #spanishhistory #oldbooks #historyfacts
+
+Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
+> 📜 Full translation, context and sources: see the chocolate carousel on @dusty.folios
+> —
+> 📜 Traduzione completa, contesto e fonti nel carosello su cioccolato in @dusty.folios

@@ -1,0 +1,62 @@
+# Post 017 – Ramazzini
+
+- Uscita prevista: carosello 09/12/2026 16:00, Reel 09/12/2026 21:00 (Europe/Rome)
+- Stato: bozze Buffer da approvare (regola fino al 29/12/2026)
+- Design Canva: DAHcvCicB_I (cartella dusty.folios)
+
+## Fonti
+- Immagine: Ramazzini, De morbis artificum, Modena 1700 – https://archive.org/details/b30502925/page/n319/mode/1up (immagine n319) – Wellcome Collection – **Public Domain Mark 1.0**
+- 📜 Bernardino Ramazzini, De morbis artificum diatriba (1700), last chapter
+- 🏛 First edition, Modena 1700 – Wellcome Collection, London (via Internet Archive)
+- ⚖️ Public Domain Mark 1.0
+- Attualità (slide 5): Stare seduti a lungo è legato a malattie cardiache e diabete di tipo 2; l'OMS consiglia di ridurre la sedentarietà. Fonti: Linee guida OMS 2020 su attività fisica e sedentarietà. Affidabilità 4/5.
+- Traduzione: Dusty Folios.
+
+## Note per il revisore
+- La slide 3 (traduzione) comprende la fine di una frase tagliata nella scansione della slide 2.
+
+## Didascalia carosello
+
+A doctor in 1700 warned that sitting all day catches up with you.
+Bernardino Ramazzini studied how each trade made people ill, from miners to painters. He closed his book with the people he knew best: scholars, busy in mind and idle in body.
+—
+Un medico nel 1700 avvertiva che stare seduti tutto il giorno, prima o poi, si paga.
+Bernardino Ramazzini studiò come ogni mestiere faceva ammalare, dai minatori ai pittori. Chiuse il libro con le persone che conosceva meglio: gli studiosi, con la mente sempre al lavoro e il corpo fermo.
+
+📜 Bernardino Ramazzini, De morbis artificum diatriba (1700), last chapter
+🏛 First edition, Modena 1700 – Wellcome Collection, London (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios
+
+#ramazzini #historyofmedicine #deskjob #oldbooks #historyfacts
+
+## Slide
+1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today we know
+6. "Be honest: how many hours have you sat today?"
+- Buffer carosello: (da creare)
+
+## Reel
+
+- Video: `reel.mp4`, scheda `tools/reel/cfg_017.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
+- Buffer Reel: (da creare)
+
+Didascalia Reel:
+
+A doctor in 1700 warned about sitting all day.
+Bernardino Ramazzini, the professor who studied the illnesses of every trade, saved his last chapter for scholars: busy minds, idle bodies.
+Send this to someone who needs it.
+—
+Un medico nel 1700 metteva in guardia dallo stare seduti tutto il giorno.
+Bernardino Ramazzini, il professore che studiò le malattie di ogni mestiere, dedicò l'ultimo capitolo agli studiosi: mente sempre al lavoro, corpo fermo.
+
+📜 Bernardino Ramazzini, De morbis artificum diatriba (1700), last chapter
+🏛 First edition, Modena 1700 – Wellcome Collection, London (via Internet Archive)
+⚖️ Public Domain Mark 1.0
+✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+
+#ramazzini #historyofmedicine #deskjob #oldbooks #historyfacts
+
+Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
+> 📜 Full translation, context and sources: see the Ramazzini carousel on @dusty.folios
+> —
+> 📜 Traduzione completa, contesto e fonti nel carosello su Ramazzini in @dusty.folios

@@ -31,7 +31,19 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 013 | 05/12/2026 17:30 | Hippocratis Coi opera, ed. Mercuriale, Venezia 1588 – archive.org `ARes04101` n257 | Biblioteca de la Universidad de Sevilla | Public Domain Mark 1.0 |
 | 015 | 06/12/2026 12:00 | Gerard, The Herball, Londra 1597, p. 1391 – archive.org `b30330944_0002` n1420 | Wellcome Collection | Public Domain Mark 1.0 |
 | 016 | 06/12/2026 17:30 | Ramusio, Navigationi et viaggi I, Venezia 1554, c. 85 (Leone Africano) – archive.org `b13151010_0002` n252 | Wellcome Collection | Public Domain Mark 1.0 |
+| 017 | 09/12/2026 16:00 | Ramazzini, De morbis artificum, Modena 1700 – archive.org `b30502925` n319 | Wellcome Collection | Public Domain Mark 1.0 |
+| 018 | 10/12/2026 16:00 | Ibn Khaldun, Prolégomènes (testo arabo), ed. Quatremère, Parigi 1858, vol. 2 – archive.org `prolgomnesde02abda` n86 | University of Toronto | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 019 | 11/12/2026 16:00 | Agricola, De re metallica, Basilea 1556 – archive.org `georgiiagricola00agria` n20 | Smithsonian Libraries (Biodiversity Heritage Library) | Pubblico dominio dichiarato da BHL |
+| 020 | 12/12/2026 16:00 | León Pinelo, Question moral si el chocolate…, Madrid 1636 (frontespizio) – archive.org `questionmoralsie00lenp` n6 | John Carter Brown Library | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 021 | 13/12/2026 16:00 | Levett, The Ordering of Bees, Londra 1634 – archive.org `CAT30334185` n65 | U.S. National Agricultural Library (USDA) | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 022 | 14/12/2026 16:00 | Erone, Spiritali, tr. Aleotti, Bologna 1647 – archive.org `gliartificiosiec00hero` n44 | Getty Research Institute | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 023 | 15/12/2026 16:00 | Plinio il Giovane, Epistolae, Lione 1542 – archive.org `ARes12603` n162 | Biblioteca de la Universidad de Sevilla | Public Domain Mark 1.0 |
+| 024 | 16/12/2026 16:00 | Íslendingabók, Reykjavík 1891 – archive.org `slendingabkersk00smgoog` n19 | University of Wisconsin-Madison | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 025 | 17/12/2026 16:00 | Seneca, Lucubrationes, Basilea 1515 – archive.org `ARes15415` n210 | Biblioteca de la Universidad de Sevilla | Public Domain Mark 1.0 |
+| 026 | 18/12/2026 16:00 | Tusser, Five Hundred Pointes, Londra 1878 – archive.org `fivehundredpoint08tussuoft` n57 | University of Toronto | Nessuna licenza indicata – eccezione del 30/11/2026 |
 
 ## Fonti scartate per licenza
 - Duke University, Regimen sanitatis 1500 (`regimensanitatis00arna`): licenza non indicata e politica del sito "uso non commerciale" → scartata.
 - Edda di Rask 1818 (`eddasmundarhinn00raskgoog`): scansione Google con annotazioni a mano, licenza non indicata → scartata.
+- Charles Butler, The Feminine Monarchie (1609/1634): nessuna copia con licenza utilizzabile → sostituito da Levett 1634 (post 021).
+- Seneca, copie KB (`ned-kbn-all`) ed EEB ad alta risoluzione: escluse (ProQuest EEB) → usata la copia Sevilla a bassa risoluzione (post 025).
