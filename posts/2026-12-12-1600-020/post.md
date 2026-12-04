@@ -9,11 +9,16 @@
 - 📜 Antonio de León Pinelo, Question moral si el chocolate quebranta el ayuno eclesiastico (1636), title page
 - 🏛 Madrid: viuda de Juan González 1636 – John Carter Brown Library (via Internet Archive)
 - ⚖️ Public domain (1636 printing)
-- Attualità (slide 5): Dal 30/12/2026 il regolamento UE sulla deforestazione (EUDR) si applica alle grandi aziende, cacao incluso. Fonti: Commissione europea; stampa economica (verifica del 03/12). Il dato "raccolto ivoriano −47%" ha affidabilità 3 e NON è usato nelle slide. Affidabilità 5/5.
+- Attualità (slide 5): Dal 30/12/2026 il regolamento UE sulla deforestazione (EUDR) si applica alle grandi aziende, cacao incluso. Fonti: Commissione europea; Baker McKenzie (05/2026); Addleshaw Goddard (12/11/2026). Da ricontrollare l'11/12. Affidabilità 5/5.
 - Traduzione: Dusty Folios.
 
 ## Note per il revisore
 - La slide 2 mostra il frontespizio: il testo originale è il titolo del libro.
+
+## Correzioni del 04/12/2026 (verifica indipendente)
+- Copertina → `slide-01-cover2.jpg`: gancio "In 1636, a book asked:" (non "Spain").
+- Slide 4 → `slide-04-v2.jpg`: "c. 1590–1660" (anno di nascita incerto).
+- Didascalia IT: "coronata di piume".
 
 ## Didascalia carosello
 
@@ -21,7 +26,7 @@ Does chocolate break a religious fast? In 1636 a whole book tried to answer.
 Drinking chocolate had come to Spain from Mexico and become a fashion. The engraved title page shows America as a woman crowned with feathers, holding a branch in each hand.
 —
 Il cioccolato rompe il digiuno religioso? Nel 1636 un libro intero cercò di rispondere.
-La cioccolata da bere era arrivata in Spagna dal Messico ed era diventata una moda. Il frontespizio inciso mostra l'America come una donna con una corona di piume, con un ramo in ciascuna mano.
+La cioccolata da bere era arrivata in Spagna dal Messico ed era diventata una moda. Il frontespizio inciso mostra l'America come una donna coronata di piume e con un ramo in ciascuna mano.
 
 📜 Antonio de León Pinelo, Question moral si el chocolate quebranta el ayuno eclesiastico (1636), title page
 🏛 Madrid: viuda de Juan González 1636 – John Carter Brown Library (via Internet Archive)
@@ -33,6 +38,7 @@ La cioccolata da bere era arrivata in Spagna dal Messico ed era diventata una mo
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Which treat would you never give up, even for a day?"
+File pubblicati: `slide-01-cover2.jpg`, `slide-02.jpg`, `slide-03.jpg`, `slide-04-v2.jpg`, `slide-05.jpg`, `slide-06.jpg`
 - Buffer carosello: (da creare)
 
 ## Reel

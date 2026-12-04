@@ -5,20 +5,25 @@
 - Design Canva: DAHcvTXA6-U (cartella dusty.folios)
 
 ## Fonti
-- Immagine: Íslendingabók, Reykjavík 1891 – https://archive.org/details/slendingabkersk00smgoog/page/n19/mode/1up (immagine n19) – University of Wisconsin-Madison – **Nessuna licenza indicata – eccezione del 30/11/2026**
+- Immagine: Íslendingabók, Reykjavík 1891 – https://archive.org/details/slendingabkersk00smgoog/page/n19/mode/1up (immagine n19) – University of Wisconsin-Madison (scansione Google) – **NOT_IN_COPYRIGHT (IA); Google chiede per cortesia uso non commerciale, senza vincolo legale**
 - 📜 Ari Thorgilsson (Ari the Wise), Íslendingabók (c. 1130), chapter 1
 - 🏛 Íslendingabók, er skrifað hefir Ari Þorgilsson, og Landnámabók, Reykjavík: Sigurður Kristjánsson 1891, p. 5 – University of Wisconsin-Madison (via Internet Archive)
 - ⚖️ Public domain (1891 printing)
-- Attualità (slide 5): Boschi su circa il 2% dell'Islanda (forse fino al 40% prima dell'insediamento); nel 2026 piantate oltre un milione di betulle. Fonti: Fonti raccolte dall'agente di verifica del 03/12 (stampa e dati forestali islandesi). Affidabilità 4/5.
+- Attualità (slide 5): Boschi su circa il 2% dell'Islanda (forse fino al 40% prima dell'insediamento); nel 2026 previste oltre un milione di piantine di betulla (550.000 piantate a settembre). Fonti: Iceland Review; skogur.is; Land og skógur (3/9/2026). Affidabilità 4/5.
 - Traduzione: Dusty Folios.
+
+## Correzioni del 04/12/2026 (verifica indipendente)
+- Copertina → `slide-01-cover2.jpg`: "Iceland was once covered in forest. Written c. 1130."
+- Slide 5 → `slide-05-v2.jpg`: "expects to plant more than a million birch seedlings".
+- Didascalia: "They later left, not wanting to live among heathens".
 
 ## Didascalia carosello
 
 Iceland was once covered in forest, says a book written around 1130.
-Ari the Wise also records that Irish monks were living on the island when the Norse arrived. They soon left, leaving behind books, bells and staffs.
+Ari the Wise also records that Irish monks were living on the island when the Norse arrived. They later left, not wanting to live among heathens, leaving behind books, bells and staffs.
 —
 Un tempo l'Islanda era coperta di boschi, dice un libro scritto intorno al 1130.
-Ari il Saggio racconta anche che, all'arrivo dei norreni, sull'isola vivevano monaci irlandesi. Se ne andarono presto, lasciando libri, campane e pastorali.
+Ari il Saggio racconta anche che, all'arrivo dei norreni, sull'isola vivevano monaci irlandesi. In seguito se ne andarono, per non vivere tra pagani, lasciando libri, campane e pastorali.
 
 📜 Ari Thorgilsson (Ari the Wise), Íslendingabók (c. 1130), chapter 1
 🏛 Íslendingabók, er skrifað hefir Ari Þorgilsson, og Landnámabók, Reykjavík: Sigurður Kristjánsson 1891, p. 5 – University of Wisconsin-Madison (via Internet Archive)
@@ -30,6 +35,7 @@ Ari il Saggio racconta anche che, all'arrivo dei norreni, sull'isola vivevano mo
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Would you plant a tree only your grandchildren will see grown?"
+File pubblicati: `slide-01-cover2.jpg`, `slide-02.jpg`, `slide-03.jpg`, `slide-04.jpg`, `slide-05-v2.jpg`, `slide-06.jpg`
 - Buffer carosello: (da creare)
 
 ## Reel

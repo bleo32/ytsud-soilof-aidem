@@ -9,20 +9,23 @@
 - 📜 Ibn Khaldun, Muqaddimah (1377), chapter 3, "On taxation and the reason for its decrease or growth"
 - 🏛 Prolégomènes d'Ebn-Khaldoun, texte arabe, ed. Étienne Quatremère, Paris 1858, vol. 2, p. 79 – University of Toronto (via Internet Archive)
 - ⚖️ Public domain (1858 printing)
-- Attualità (slide 5): Gli Stati Uniti hanno proposto il 25/11/2026 nuovi dazi dal 15% in su verso 14 partner; Laffer ha citato Ibn Khaldun. Fonti: Agenzie di stampa (verifica indipendente del 03/12); Laffer, "The Laffer Curve: Past, Present, and Future" (2004). Affidabilità 5/5.
+- Attualità (slide 5): Proposta USTR del 25/11/2026: nuovi dazi verso 14 partner, tra cui il 15% sulle merci UE (commenti fino al 5/1/2027); Laffer ha citato Ibn Khaldun. Fonti: Euronews e ABC11 (25/11/2026); Heritage Foundation 2004 (Laffer). Affidabilità 5/5.
 - Traduzione: Dusty Folios.
 
 ## Note per il revisore
 - La pagina sorgente nella scansione è capovolta: ruotata di 180° prima del ritaglio.
 - Testo arabo allineato a destra (slide 2).
 
+## Correzioni del 04/12/2026 (verifica indipendente)
+- Didascalia: dazi corretti ("14 partner, tra cui il 15% sulle merci UE").
+
 ## Didascalia carosello
 
 Low taxes, high revenue: a scholar explained the paradox in 1377.
-Ibn Khaldun wrote it while living in a remote castle in today's Algeria, Qal'at Ibn Salama. The debate is back in the news: in late November the US proposed new tariffs of 15% and more on 14 trading partners.
+Ibn Khaldun wrote it while living in a remote castle in today's Algeria, Qal'at Ibn Salama. The debate is back in the news: in late November the US proposed new tariffs on 14 trading partners, including 15% on EU goods.
 —
 Tasse basse, entrate alte: uno studioso spiegò il paradosso nel 1377.
-Ibn Khaldun lo scrisse mentre viveva in un castello isolato nell'attuale Algeria, Qal'at Ibn Salama. Il tema è tornato d'attualità: a fine novembre gli Stati Uniti hanno proposto nuovi dazi dal 15% in su verso 14 partner commerciali.
+Ibn Khaldun lo scrisse mentre viveva in un castello isolato nell'attuale Algeria, Qal'at Ibn Salama. Il tema è tornato d'attualità: a fine novembre gli Stati Uniti hanno proposto nuovi dazi verso 14 partner commerciali, tra cui il 15% sulle merci UE.
 
 📜 Ibn Khaldun, Muqaddimah (1377), chapter 3, "On taxation and the reason for its decrease or growth"
 🏛 Prolégomènes d'Ebn-Khaldoun, texte arabe, ed. Étienne Quatremère, Paris 1858, vol. 2, p. 79 – University of Toronto (via Internet Archive)
@@ -34,6 +37,7 @@ Ibn Khaldun lo scrisse mentre viveva in un castello isolato nell'attuale Algeria
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Would you work more hours if you kept more of your pay?"
+File pubblicati: `slide-01-cover.jpg`, `slide-02.jpg`, `slide-03.jpg`, `slide-04.jpg`, `slide-05.jpg`, `slide-06.jpg`
 - Buffer carosello: (da creare)
 
 ## Reel

@@ -5,23 +5,28 @@
 - Design Canva: DAHcvXeFop4 (cartella dusty.folios)
 
 ## Fonti
-- Immagine: Levett, The Ordering of Bees, Londra 1634 – https://archive.org/details/CAT30334185/page/n65/mode/1up (immagine n65) – U.S. National Agricultural Library (USDA) – **Nessuna licenza indicata – eccezione del 30/11/2026**
+- Immagine: Levett, The Ordering of Bees, Londra 1634 – https://archive.org/details/CAT30334185/page/n65/mode/1up (immagine n65) – U.S. National Agricultural Library (USDA) – **"Not in copyright" (NAL)**
 - 📜 John Levett, The Ordering of Bees (1634), p. 34
 - 🏛 London: Thomas Harper for John Harison 1634 – U.S. National Agricultural Library (via Internet Archive)
 - ⚖️ Public domain (1634 printing)
-- Attualità (slide 5): Fatti biologici sui fuchi (maschi, senza pungiglione, cacciati a fine estate); legame d'attualità: conferenza FAO sugli impollinatori, quasi il 75% delle colture dipende dall'impollinazione. Fonti: FAO; manuali di apicoltura. Affidabilità 4/5.
+- Attualità (slide 5): Fatti biologici sui fuchi (maschi, senza pungiglione, cacciati a fine estate); legame d'attualità: conferenza FAO sugli impollinatori, quasi il 75% delle colture dipende dall'impollinazione. Fonti: FAO (discorso del Direttore Generale alla prima Global Pollinator Conference, 5–6/11/2026). Affidabilità 4/5.
 - Traduzione: Dusty Folios.
 
 ## Note per il revisore
 - Testo inglese del 1634: etichette "Modern English" al posto di "Translation".
 
+## Correzioni del 04/12/2026 (verifica indipendente)
+- Slide 2 → `slide-02-v2.jpg`: "to great" come nella stampa e […] finale.
+- Slide 3 → `slide-03-v2.jpg`: "(like the lawyers of the Commonwealth) and finally ruin it".
+- Didascalia: "about 75% of the world's leading food crops" (FAO).
+
 ## Didascalia carosello
 
 In 1634, an English beekeeper compared drones to lawyers.
-The book is a friendly chat between two neighbours who keep hives, full of practical advice and the odd joke. Bees are in the news too: last month the FAO held its first Global Pollinator Conference, where it recalled that nearly 75% of the world's crops depend at least partly on animal pollination.
+The book is a friendly chat between two neighbours who keep hives, full of practical advice and the odd joke. Bees are in the news too: last month the FAO held its first Global Pollinator Conference, where it recalled that about 75% of the world's leading food crops depend at least partly on pollination.
 —
 Nel 1634 un apicoltore inglese paragonò i fuchi agli avvocati.
-Il libro è una chiacchierata tra due vicini che allevano api, piena di consigli pratici e di qualche battuta. Le api sono anche d'attualità: il mese scorso la FAO ha tenuto la sua prima conferenza mondiale sugli impollinatori, ricordando che quasi il 75% delle colture del mondo dipende almeno in parte dall'impollinazione animale.
+Il libro è una chiacchierata tra due vicini che allevano api, piena di consigli pratici e di qualche battuta. Le api sono anche d'attualità: il mese scorso la FAO ha tenuto la sua prima conferenza mondiale sugli impollinatori, ricordando che circa il 75% delle principali colture alimentari del mondo dipende almeno in parte dall'impollinazione.
 
 📜 John Levett, The Ordering of Bees (1634), p. 34
 🏛 London: Thomas Harper for John Harison 1634 – U.S. National Agricultural Library (via Internet Archive)
@@ -33,6 +38,7 @@ Il libro è una chiacchierata tra due vicini che allevano api, piena di consigli
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today we know
 6. "Ever worked with someone who eats the honey but never makes it?"
+File pubblicati: `slide-01-cover.jpg`, `slide-02-v2.jpg`, `slide-03-v2.jpg`, `slide-04.jpg`, `slide-05.jpg`, `slide-06.jpg`
 - Buffer carosello: (da creare)
 
 ## Reel

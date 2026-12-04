@@ -9,11 +9,16 @@
 - 📜 Seneca, Letters to Lucilius 18.1 (c. AD 63)
 - 🏛 Lucubrationes omnes, ed. Erasmus, Basel: Johann Froben 1515, p. 209 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
 - ⚖️ Public Domain Mark 1.0
-- Attualità (slide 5): Cyber Monday 2026 negli USA: record di 15,6 miliardi di dollari di spesa online. Fonti: Adobe Digital Insights (verifica del 03/12). Affidabilità 4/5.
+- Attualità (slide 5): Cyber Monday 2026 negli USA: record di 15,6 miliardi di dollari di spesa online. Fonti: Adobe (1/12/2026); Fox Business. Affidabilità 4/5.
 - Traduzione: Dusty Folios.
 
 ## Note per il revisore
 - Unica copia libera trovata a bassa risoluzione (1094×1600); le copie migliori (KB/EEB) sono escluse per licenza.
+
+## Correzioni del 04/12/2026 (verifica indipendente)
+- Slide 3 → `slide-03-v2.jpg` e Reel → `reel-v2.mp4`: "the city sweats more than ever" (maxime).
+- Didascalia Reel IT: "In questo giorno, nell'antica Roma…".
+- Nota: slide 2 a bassa risoluzione, poco leggibile (unica copia libera).
 
 ## Didascalia carosello
 
@@ -33,11 +38,12 @@ Nella stessa lettera dà a Lucilio uno strano consiglio per le feste: passare qu
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Be honest: which December purchase would you undo?"
+File pubblicati: `slide-01-cover.jpg`, `slide-02.jpg`, `slide-03-v2.jpg`, `slide-04.jpg`, `slide-05.jpg`, `slide-06.jpg`
 - Buffer carosello: (da creare)
 
 ## Reel
 
-- Video: `reel.mp4`, scheda `tools/reel/cfg_025.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
+- Video: `reel-v2.mp4`, scheda `tools/reel/cfg_025.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
 - Buffer Reel: (da creare)
 
 Didascalia Reel:
@@ -47,7 +53,7 @@ Today the Saturnalia began in ancient Rome: gifts, feasts and a city that never 
 Send this to someone who needs it.
 —
 La follia di dicembre? Seneca se ne lamentava 2.000 anni fa.
-Oggi, nell'antica Roma, cominciavano i Saturnali: regali, banchetti e una città che non si fermava mai.
+In questo giorno, nell'antica Roma, cominciavano i Saturnali: regali, banchetti e una città che non si fermava mai.
 
 📜 Seneca, Letters to Lucilius 18.1 (c. AD 63)
 🏛 Lucubrationes omnes, ed. Erasmus, Basel: Johann Froben 1515, p. 209 – Biblioteca de la Universidad de Sevilla (via Internet Archive)

@@ -9,8 +9,12 @@
 - 📜 Hero of Alexandria, Pneumatica (1st century AD), theorem 21
 - 🏛 Gli artificiosi e curiosi moti spiritali di Herone, tr. G. B. Aleotti, Bologna: Carlo Zenero 1647, p. 29 – Getty Research Institute (via Internet Archive)
 - ⚖️ Public domain (1647 printing)
-- Attualità (slide 5): Circa 5 milioni di robot industriali in funzione nel mondo. Fonti: IFR, World Robotics 2026 (verifica del 03/12). Affidabilità 4/5.
+- Attualità (slide 5): Circa 5 milioni di robot industriali in funzione nel mondo. Fonti: IFR, comunicato del 24/9/2026. Affidabilità 4/5.
 - Traduzione: Dusty Folios.
+
+## Correzioni del 04/12/2026 (verifica indipendente)
+- **Bloccante corretto**: slide 2 e 3 (`-v2`) solo con l'intestazione visibile a p. 29; tolta la frase di p. 30 tradotta male (era il coperchio, non la moneta).
+- Reel → `reel-v2.mp4`: evidenziatore del gruppo 2 allungato fino a "vaso."
 
 ## Didascalia carosello
 
@@ -30,11 +34,12 @@ La moneta cadeva su un piattello, inclinava una leva e apriva una valvola; quand
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Which job would you never hand over to a machine?"
+File pubblicati: `slide-01-cover.jpg`, `slide-02-v2.jpg`, `slide-03-v2.jpg`, `slide-04.jpg`, `slide-05.jpg`, `slide-06.jpg`
 - Buffer carosello: (da creare)
 
 ## Reel
 
-- Video: `reel.mp4`, scheda `tools/reel/cfg_022.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
+- Video: `reel-v2.mp4`, scheda `tools/reel/cfg_022.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
 - Buffer Reel: (da creare)
 
 Didascalia Reel:

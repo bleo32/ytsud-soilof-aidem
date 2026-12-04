@@ -20,7 +20,7 @@ Aggiornato il 02/12/2026. Documento completo delle fonti (29/11/2026): https://c
 - Getty Open Content; Library of Congress / World Digital Library; NDL Giappone; Qatar Digital Library; Biodiversity Heritage Library / NLM; Cleveland Museum of Art (CC0).
 - BSB Monaco e Heidelberg: Public Domain Mark su molti oggetti, ma da verificare oggetto per oggetto.
 
-### Usate finora (post 001–016)
+### Usate finora (post 001–026)
 | Fonte | Licenza | Post |
 |---|---|---|
 | Boston Public Library su IA (Scriptores rei rusticae 1482; Gibson 1692) | PDM / pubblico dominio | 001, 005, 007 |
@@ -33,7 +33,16 @@ Aggiornato il 02/12/2026. Documento completo delle fonti (29/11/2026): https://c
 | Universidad de Sevilla su IA (Esiodo 1542; Ippocrate 1588) | PDM | 010, 013 |
 | ZB Zürich via e-rara (Erasmo 1530) | PDM | 011 |
 | Getty Research Institute su IA (Erpenius 1656) | pubblico dominio (eccezione) | 012 |
-| Wellcome Collection su IA (Gerard 1597; Ramusio 1554) | PDM | 015, 016 |
+| Wellcome Collection su IA (Gerard 1597; Ramusio 1554; Ramazzini 1700) | PDM | 015, 016, 017 |
+| University of Toronto su IA (Ibn Khaldun, ed. Quatremère 1858; Tusser, ed. 1878) | pubblico dominio (eccezione) | 018, 026 |
+| Smithsonian Libraries / BHL su IA (Agricola 1556) | pubblico dominio (BHL) | 019 |
+| John Carter Brown Library su IA (León Pinelo 1636) | pubblico dominio (eccezione) | 020 |
+| USDA National Agricultural Library su IA (Levett 1634) | pubblico dominio (eccezione) | 021 |
+| Getty Research Institute su IA (Erone, tr. Aleotti 1647) | pubblico dominio (eccezione) | 022 |
+| Universidad de Sevilla su IA (Plinio 1542; Seneca 1515) | PDM | 023, 025 |
+| University of Wisconsin-Madison su IA (Íslendingabók 1891) | pubblico dominio (eccezione) | 024 |
+
+- **Da evitare su IA**: copie ProQuest EEB (`hin-wel-all`, `ned-kbn-all`, `bim_`) e biblioteche statali italiane (`bub_gb_`, `ita-bnc`). Caso Seneca (025): le copie belle erano EEB → usata la copia di Sevilla a bassa risoluzione. Caso api (021): Butler 1609/1634 senza copia utilizzabile → Levett 1634.
 
 ## Solo non commerciali (solo come fonte di testo)
 Gallica (BnF), Digital Bodleian, e-codices, Morgan, Cambridge/Parker. Da verificare: Chester Beatty, British Library, DigiVatLib.

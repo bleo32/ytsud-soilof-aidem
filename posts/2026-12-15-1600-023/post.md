@@ -9,15 +9,21 @@
 - 📜 Pliny the Younger, Letters 6.20 (c. AD 106–107)
 - 🏛 C. Plinii Caecilii Secundi epistolarum libri decem, Lyon: Sébastien Gryphe 1542, p. 161 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
 - ⚖️ Public Domain Mark 1.0
-- Attualità (slide 5): Terremoto di magnitudo 4,7 ai Campi Flegrei il 31/07/2026, il più forte in Campania da 40 anni; monitoraggio INGV. Fonti: INGV; stampa nazionale (verifica del 03/12). Affidabilità 5/5.
+- Attualità (slide 5): Terremoto di magnitudo 4,7 ai Campi Flegrei il 31/07/2026, il più forte ai Campi Flegrei da 40 anni; monitoraggio INGV. Fonti: Euronews (31/7/2026); Wanted in Rome. Affidabilità 5/5.
 - Traduzione: Dusty Folios.
+
+## Correzioni del 04/12/2026 (verifica indipendente)
+- **Bloccante corretto**: slide 5 → `slide-05-v2.jpg`, "the strongest there in 40 years" (ai Campi Flegrei, non in Campania).
+- Copertina → `slide-01-cover2.jpg`: gancio di 7 parole.
+- Slide 4 → `slide-04-v2.jpg`: "Nearly 30 years later".
+- Didascalia IT: "La gente ci era abituata."
 
 ## Didascalia carosello
 
 Before Vesuvius erupted in AD 79, the ground shook for days. People were used to it.
 That night the tremors grew so violent that Pliny and his mother went out into the courtyard. In the morning they left town with a frightened crowd.
 —
-Prima dell'eruzione del Vesuvio, nel 79 d.C., la terra tremò per giorni. Ci erano abituati.
+Prima dell'eruzione del Vesuvio, nel 79 d.C., la terra tremò per giorni. La gente ci era abituata.
 Quella notte le scosse furono così forti che Plinio e la madre uscirono nel cortile. Al mattino lasciarono la città insieme a una folla spaventata.
 
 📜 Pliny the Younger, Letters 6.20 (c. AD 106–107)
@@ -30,6 +36,7 @@ Quella notte le scosse furono così forti che Plinio e la madre uscirono nel cor
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Could you live next to a volcano for the view?"
+File pubblicati: `slide-01-cover2.jpg`, `slide-02.jpg`, `slide-03.jpg`, `slide-04-v2.jpg`, `slide-05-v2.jpg`, `slide-06.jpg`
 - Buffer carosello: (da creare)
 
 ## Reel

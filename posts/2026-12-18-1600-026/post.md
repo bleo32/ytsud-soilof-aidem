@@ -5,15 +5,19 @@
 - Design Canva: DAHcvXn_QMQ (cartella dusty.folios)
 
 ## Fonti
-- Immagine: Tusser, Five Hundred Pointes, Londra 1878 – https://archive.org/details/fivehundredpoint08tussuoft/page/n57/mode/1up (immagine n57) – University of Toronto – **Nessuna licenza indicata – eccezione del 30/11/2026**
+- Immagine: Tusser, Five Hundred Pointes, Londra 1878 – https://archive.org/details/fivehundredpoint08tussuoft/page/n57/mode/1up (immagine n57) – University of Toronto – **NOT_IN_COPYRIGHT (IA)**
 - 📜 Thomas Tusser, Five Hundred Points of Good Husbandry (1573; text of 1580)
 - 🏛 Five Hundred Pointes of Good Husbandrie, ed. W. Payne and S. J. Herrtage, London: English Dialect Society 1878, p. 28 – University of Toronto (via Internet Archive)
 - ⚖️ Public domain (1878 printing)
-- Attualità (slide 5): Più della metà degli acquirenti britannici dice di voler ridurre la spesa di Natale. Fonti: AHDB e sondaggi di settore (verifica del 03/12). Affidabilità 3/5.
+- Attualità (slide 5): Diversi sondaggi 2026: molti britannici intendono ridurre la spesa di Natale (Hall & Partners 31%; RSM 19% + 34%). Il dato "più della metà" era del 2025 ed è stato tolto. Fonti: Retail Tech Innovation Hub (10/11/2026); RSM UK (24/11/2026); IPA (07/2026). Affidabilità 4/5.
 - Traduzione: Dusty Folios.
 
 ## Note per il revisore
 - Testo inglese del 1580: etichette "Modern English" al posto di "Translation".
+
+## Correzioni del 04/12/2026 (verifica indipendente)
+- Slide 5 → `slide-05-v2.jpg`: "surveys show many UK shoppers planning to cut back" (il dato "più della metà" era del 2025).
+- Didascalia IT: "sia lui vivente sia dopo la sua morte".
 
 ## Didascalia carosello
 
@@ -21,7 +25,7 @@
 Thomas Tusser wrote his advice in rhyme so farmers could remember it month by month. The book was reprinted many times in his lifetime and after.
 —
 "Natale viene una volta l'anno" era già in un manuale di agricoltura del 1573.
-Thomas Tusser scrisse i suoi consigli in rima perché i contadini li ricordassero mese per mese. Il libro fu ristampato molte volte, mentre era in vita e dopo.
+Thomas Tusser scrisse i suoi consigli in rima perché i contadini li ricordassero mese per mese. Il libro fu ristampato molte volte, sia lui vivente sia dopo la sua morte.
 
 📜 Thomas Tusser, Five Hundred Points of Good Husbandry (1573; text of 1580)
 🏛 Five Hundred Pointes of Good Husbandrie, ed. W. Payne and S. J. Herrtage, London: English Dialect Society 1878, p. 28 – University of Toronto (via Internet Archive)
@@ -33,6 +37,7 @@ Thomas Tusser scrisse i suoi consigli in rima perché i contadini li ricordasser
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. then & now
 6. "Which Christmas tradition would you never cut, even on a budget?"
+File pubblicati: `slide-01-cover.jpg`, `slide-02.jpg`, `slide-03.jpg`, `slide-04.jpg`, `slide-05-v2.jpg`, `slide-06.jpg`
 - Buffer carosello: (da creare)
 
 ## Reel

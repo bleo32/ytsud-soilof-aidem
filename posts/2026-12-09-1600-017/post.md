@@ -9,11 +9,15 @@
 - 📜 Bernardino Ramazzini, De morbis artificum diatriba (1700), last chapter
 - 🏛 First edition, Modena 1700 – Wellcome Collection, London (via Internet Archive)
 - ⚖️ Public Domain Mark 1.0
-- Attualità (slide 5): Stare seduti a lungo è legato a malattie cardiache e diabete di tipo 2; l'OMS consiglia di ridurre la sedentarietà. Fonti: Linee guida OMS 2020 su attività fisica e sedentarietà. Affidabilità 4/5.
+- Attualità (slide 5): Stare seduti a lungo è legato a malattie cardiache e diabete di tipo 2; l'OMS consiglia di ridurre la sedentarietà. Fonti: Linee guida OMS 2020 su attività fisica e sedentarietà. Affidabilità 5/5.
 - Traduzione: Dusty Folios.
 
 ## Note per il revisore
 - La slide 3 (traduzione) comprende la fine di una frase tagliata nella scansione della slide 2.
+
+## Correzioni del 04/12/2026 (verifica indipendente)
+- Slide 3 → `slide-03-v2.jpg`: […] dopo "sitting life" e "over their books" (omissioni segnate).
+- Didascalia IT: "facesse ammalare".
 
 ## Didascalia carosello
 
@@ -21,7 +25,7 @@ A doctor in 1700 warned that sitting all day catches up with you.
 Bernardino Ramazzini studied how each trade made people ill, from miners to painters. He closed his book with the people he knew best: scholars, busy in mind and idle in body.
 —
 Un medico nel 1700 avvertiva che stare seduti tutto il giorno, prima o poi, si paga.
-Bernardino Ramazzini studiò come ogni mestiere faceva ammalare, dai minatori ai pittori. Chiuse il libro con le persone che conosceva meglio: gli studiosi, con la mente sempre al lavoro e il corpo fermo.
+Bernardino Ramazzini studiò come ogni mestiere facesse ammalare, dai minatori ai pittori. Chiuse il libro con le persone che conosceva meglio: gli studiosi, con la mente sempre al lavoro e il corpo fermo.
 
 📜 Bernardino Ramazzini, De morbis artificum diatriba (1700), last chapter
 🏛 First edition, Modena 1700 – Wellcome Collection, London (via Internet Archive)
@@ -33,6 +37,7 @@ Bernardino Ramazzini studiò come ogni mestiere faceva ammalare, dai minatori ai
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today we know
 6. "Be honest: how many hours have you sat today?"
+File pubblicati: `slide-01-cover.jpg`, `slide-02.jpg`, `slide-03-v2.jpg`, `slide-04.jpg`, `slide-05.jpg`, `slide-06.jpg`
 - Buffer carosello: (da creare)
 
 ## Reel

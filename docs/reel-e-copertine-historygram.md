@@ -1,6 +1,6 @@
 # Historygram – manuale tecnico di copertine, Reel e musiche
 
-Aggiornato il 04/12/2026 (inquadrature per riga `line_cams`, coordinate dal profilo d'inchiostro, scansioni allungate). Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
+Aggiornato il 04/12/2026 (inquadrature per riga `line_cams`, coordinate dal profilo d'inchiostro, scansioni allungate; **nuovo look predefinito** per contrasto e sfarfallio, Reel 017–026). Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
 
 ## 0. Preparazione in una sessione nuova
 1. Aggiungere il repository: `add_repo` bleo32/ytsud-soilof-aidem (accesso "push"), poi `git clone --depth 1 https://github.com/bleo32/ytsud-soilof-aidem /home/claude/ytsud-soilof-aidem` (timeout lungo: il repository pesa).
@@ -46,6 +46,8 @@ Aggiornato il 04/12/2026 (inquadrature per riga `line_cams`, coordinate dal prof
 | `translation` | una voce per frase: `text` = righe di testo (≤ 10 parole per frase, max 3 frasi, tagli con […]) |
 | `context` | 2–3 righe (≤ 11 parole); la prima è in oro |
 | `question` | domanda della slide 6 su 3 righe (≤ 11 parole) |
+| `q_size` | facoltativo: corpo della domanda (predefinito come il gancio; 84 se una riga è lunga, es. 021, 026) |
+| `legacy_look` | facoltativo: `true` = vecchio aspetto (senza ombra, sfumatura da y 930, gancio con sfarfallio). Solo per rifare Reel vecchi identici |
 
 ### 2.2 Inquadrature (regole pratiche)
 - Coordinate sempre in pixel della scansione. Un'inquadratura [cx, cy, h] mostra un rettangolo alto `h` e largo `h × 9/16`, centrato in (cx, cy). La telecamera non esce mai dalla scansione (il centro viene spostato).
@@ -125,6 +127,18 @@ Aggiornato il 04/12/2026 (inquadrature per riga `line_cams`, coordinate dal prof
 - Buffer conserva i link: ogni rifacimento va caricato con un nome nuovo.
 - Prima del rendering finale guardare i fotogrammi del gancio: il lampo d'oro deve cadere dentro l'inquadratura `wide` (Cicerone: rifatto due volte per mostrare "Nullum").
 
+### 2.6 Nuovo look (predefinito dal 04/12/2026)
+Deciso dall'utente il 04/12 dopo la verifica (contrasto e sfarfallio). Il motore lo applica da solo, senza campi nella scheda:
+- ombra morbida dietro tutti i testi (gancio, traduzioni, contesto, domanda);
+- sfumatura scura che parte da y 800 (prima 930): le traduzioni non stanno più sulla pergamena chiara;
+- il gancio non sparisce e non ritorna nel primo secondo: niente sfarfallio nel loop.
+Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per un Reel vecchio da rifare identico: `"legacy_look": true`.
+
+### 2.7 Rendering in lotti
+- 2 CPU nello spazio di lavoro: al massimo **2 Reel in parallelo** (circa 5–6 minuti per coppia).
+- I processi lasciati in background **si fermano quando finisce il turno di Claude**: lanciare i rendering in primo piano (coppie, timeout 10 minuti) e controllare che esista `rNNN.mp4` (non solo `rNNN-video.mp4`).
+- Controllo visivo con `/home/claude/build/sheets.sh NNN …`: un foglio di fotogrammi (inizio, metà, fine di ogni segmento) per Reel.
+
 ## 6. Esempi già fatti (per orientarsi)
 | Post | Scheda | Scrittura | Note |
 |---|---|---|---|
@@ -137,3 +151,13 @@ Aggiornato il 04/12/2026 (inquadrature per riga `line_cams`, coordinate dal prof
 | 014 Cicerone | `cfg_cicero.json` | latino, gotico 1465 | `line_cams` con `travel` 0,9; v2 dopo la verifica (frase 2); `wide` spostato su "Nullum" |
 | 015 Gerard | `cfg_gerard.json` | inglese 1597, testo piccolo | `h` 850, `radius` 14, `line_cams` 1,0; `reel-scan.jpg` allungata da `source-page.jpg` con le stesse coordinate |
 | 016 Leone Africano | `cfg_leo.json` | italiano 1554 | `reel-scan.jpg` = ritaglio (170, 250, 2340, 1022) di `source-page.jpg`, fermo prima delle righe offensive, fondo sfumato; `line_cams` 1,2 |
+| 017 Ramazzini | `cfg_017.json` | latino 1700 | prima riga con il profilo d'inchiostro per autocorrelazione (il metodo a picchi raddoppiava le righe) |
+| 018 Ibn Khaldun | `cfg_018.json` | arabo 1858, destra→sinistra | pagina capovolta nella scansione (ruotata di 180°), `rtl` |
+| 019 Agricola | `cfg_019.json` | latino 1556 | 3 frasi su righe lontane, `line_cams` |
+| 020 León Pinelo | `cfg_020.json` | frontespizio spagnolo 1636 | righe alte del titolo: evidenziatore molto largo |
+| 021 Levett | `cfg_021.json` | inglese 1634 | `q_size` 84 |
+| 022 Erone | `cfg_022.json` | italiano 1647, corsivo | titolo del teorema + inizio del testo |
+| 023 Plinio | `cfg_023.json` | latino corsivo 1542 | |
+| 024 Íslendingabók | `cfg_024.json` | norreno, stampa 1891 | scansione molto bianca (molto contrasto) |
+| 025 Seneca | `cfg_025.json` | latino 1515 | scansione a bassa risoluzione (1094×1600): `h` 760 |
+| 026 Tusser | `cfg_026.json` | inglese 1580 (ed. 1878) | `q_size` 84 |
