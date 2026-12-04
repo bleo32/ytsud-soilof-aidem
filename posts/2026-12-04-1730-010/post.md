@@ -83,3 +83,6 @@ Esiodo, intorno al 700 a.C.: quando sorgono le Pleiadi si miete, quando tramonta
 Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
 - Carosello: #hesiod #pleiades #ancientgreece #nightsky #rarebooks
 - Il Reel di Esiodo era stato cancellato da Buffer: le sue didascalie sopra restano con i vecchi hashtag.
+
+## Pubblicazione
+- 04/12/2026 17:30: uscito su Instagram da Buffer (confermato dall'utente); in Buffer stato "error", "Instagram flagged this post as potential spam" (4° falso errore, il primo con gli hashtag nuovi). Non riprovare.

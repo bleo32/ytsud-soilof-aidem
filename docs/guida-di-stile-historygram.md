@@ -60,7 +60,7 @@ L'utente ha chiesto di cambiare gli hashtag dopo i falsi errori "potential spam"
 - **Vietati** i generici e da "spam": #explore, #explorepage, #reels, #viral, #fyp, #instagood, #trending, #history, #books, #follow, #likeforlike.
 - Hashtag in inglese, minuscolo, senza accenti (#islendingabok); niente hashtag politici o religiosi di schieramento.
 - **Controllo automatico:** `python3 tools/lotto/check_hashtags.py` (repository) verifica numero, vietati, tag fissi, sovrapposizione carosello/Reel e tag di comunità in giorni consecutivi. I testi del lotto hanno i campi `tags` (carosello) e `reel_tags` (Reel) in `posts_data.py`.
-- Effetto sui falsi errori di Buffer: è un'ipotesi da verificare; si confrontano gli errori dal 05/12 in poi.
+- Effetto sui falsi errori di Buffer: **nessuno**. Il 010 (Esiodo, 04/12 17:30), primo post con gli hashtag nuovi, ha avuto lo stesso falso errore. La regola resta per la ricerca e per evitare tag ripetitivi.
 
 ## 4. Regole di traduzione
 
