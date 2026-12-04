@@ -94,5 +94,6 @@
  "question": [
   "Have you ever been right,",
   "and nobody believed you?"
- ]
+ ],
+ "legacy_look": true
 }

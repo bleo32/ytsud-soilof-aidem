@@ -97,13 +97,19 @@ def render(cfg,T,dur,out):
                 return [x+(y-x)*k for x,y in zip(a,b)]
         return keys[-1][1:]
     col=lambda f: np.repeat(np.array([f(y) for y in range(H)],np.float32)[:,None],W,1)[...,None]
-    grad=col(lambda y:min(1,max(0,(y-930)/400))**0.9*0.95); top=col(lambda y:max(0,(320-y)/320)*0.55); dof=col(lambda y:min(1,abs(y-720)/460))
+    g0=930 if cfg.get('legacy_look',False) else 800
+    grad=col(lambda y:min(1,max(0,(y-g0)/(1330-g0)))**0.9*0.95); top=col(lambda y:max(0,(320-y)/320)*0.55); dof=col(lambda y:min(1,abs(y-720)/460))
     yy,xx=np.mgrid[0:H,0:W]; vig=(1-0.35*np.clip(((xx-W/2)/(W*0.75))**2+((yy-H*0.45)/(H*0.7))**2,0,1))[...,None]
     glow=np.clip(1-np.sqrt((xx-200)**2+(yy-300)**2)/1400,0,1)[...,None]*np.array([40,22,0],np.float32)
     DARK=np.array([30,14,10],np.float32); CREAM=(247,240,230); GOLD=(214,178,110)
+    LEGACY=cfg.get('legacy_look',False)  # True = aspetto dei Reel fino al 04/12/2026 (niente ombra, sfumatura da 930, gancio in dissolvenza)
     def layer(items):
         im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im)
         for txt,y,sz,wt,cl in items: d.text((80,y),txt,font=font(sz,wt),fill=cl)
+        if not LEGACY:  # alone scuro morbido dietro il testo (leggibilità sulla pergamena)
+            a=im.split()[3].filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(10))
+            sh=Image.new('RGBA',(W,H),(30,14,10,0)); sh.putalpha(a.point(lambda v:int(v*0.62)))
+            im=Image.alpha_composite(sh,im)
         return np.asarray(im,dtype=np.float32)/255
     pill=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(pill); lf=font(34,600); lab=cfg['label']
     tw=d.textlength(lab,font=lf); d.rounded_rectangle([80,270,80+tw+52,334],radius=32,fill=(122,31,26,235)); d.text((106,279),lab,font=lf,fill=CREAM)
@@ -119,7 +125,7 @@ def render(cfg,T,dur,out):
     ql.append(("Send this to someone who needs it.",1080+len(cfg['question'])*int(qs*1.18)+40,46,500,GOLD)); L_q=layer(ql)
     def fade(t,a,b,fi=0.25,fo=0.3): return ss(a,a+fi,t)*(1-ss(b-fo,b,t))
     trend=c['t0']
-    segs=[(PILL,lambda t:1),(L_title,lambda t:(1 if t<0.01 else ss(0,0.3,t))*(1-ss(tt['t1']-0.3,tt['t1'],t)))]
+    segs=[(PILL,lambda t:1),(L_title,(lambda t:(1 if t<0.01 else ss(0,0.3,t))*(1-ss(tt['t1']-0.3,tt['t1'],t))) if LEGACY else (lambda t:1-ss(tt['t1']-0.3,tt['t1'],t)))]
     segs+=[(L_tr[i],(lambda s:lambda t:fade(t,s['t0'],trend))(trs[i])) for i in range(len(trs))]
     segs+=[(L_ctx,lambda t:fade(t,c['t0'],c['t1'])),(L_q,lambda t:fade(t,q['t0'],dur-0.05))]
     p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-',

@@ -118,5 +118,6 @@
   "When did you last",
   "really look at",
   "the night sky?"
- ]
+ ],
+ "legacy_look": true
 }
