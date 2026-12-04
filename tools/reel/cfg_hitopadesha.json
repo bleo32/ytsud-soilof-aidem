@@ -1,0 +1,85 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-04-1200-009/source-scan.jpg",
+ "label": "HITOPADESHA · INDIA · c. 900",
+ "hook": [
+  "A fool looks wise",
+  "until he opens",
+  "his mouth."
+ ],
+ "hook_size": 100,
+ "wide": [
+  460,
+  520,
+  1077
+ ],
+ "mid": [
+  480,
+  600,
+  1000
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     12,
+     280,
+     985,
+     350
+    ]
+   ],
+   "cam0": [
+    300,
+    450,
+    1000
+   ],
+   "cam1": [
+    700,
+    450,
+    1000
+   ]
+  },
+  {
+   "lines": [
+    [
+     12,
+     543,
+     932,
+     615
+    ]
+   ],
+   "cam0": [
+    300,
+    714,
+    1000
+   ],
+   "cam1": [
+    650,
+    714,
+    1000
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "text": [
+    "Even a fool shines in an assembly,",
+    "while finely dressed."
+   ]
+  },
+  {
+   "text": [
+    "And the fool shines",
+    "as long as he says nothing."
+   ]
+  }
+ ],
+ "context": [
+  "Hitopadesha · India · c. 900",
+  "A king's lament over his ignorant sons."
+ ],
+ "question": [
+  "Ever spoken up",
+  "and instantly wished",
+  "you hadn't?"
+ ]
+}

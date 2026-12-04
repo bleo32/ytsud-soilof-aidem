@@ -73,14 +73,21 @@ def render(cfg,T,dur,out):
     # tempi delle passate: ogni gruppo nella prima parte del suo blocco, riga dopo riga in proporzione alla lunghezza
     sweeps=[]
     for g,s in zip(groups,trs):
-        L=[r[2]-r[0] for r in g['lines']]; tot=sum(L); a=s['t0']+0.2; span=min((s['t1']-s['t0'])*0.75,max(2.4,tot/450)); acc=a; sw=[]
-        for l in L: d=span*l/tot; sw.append((acc,acc+d)); acc+=d
+        L=[r[2]-r[0] for r in g['lines']]; tot=sum(L); a=s['t0']+0.2
+        # 'line_cams' (facoltativo): una coppia di inquadrature [inizio, fine] per riga e una pausa di TRAVEL s tra le righe,
+        # in cui la telecamera va a capo (per righe lontane, es. fine riga a destra -> inizio della riga dopo a sinistra)
+        gap=g.get('travel',0.7) if 'line_cams' in g else 0.0
+        span=min((s['t1']-s['t0'])*0.75-gap*(len(L)-1),max(2.4,tot/450)); acc=a; sw=[]
+        for l in L: d=span*l/tot; sw.append((acc,acc+d)); acc+=d+gap
         sweeps.append(sw)
     # telecamera
     tt=T[0]; z=T[1]; c=next(s for s in T if s['kind']=='ctx'); q=T[-1]
     wide=cfg['wide']; keys=[(0,*wide),(tt['t1'],wide[0]+25,wide[1]-30,wide[2]*0.80)]
     for g,s,sw in zip(groups,trs,sweeps):
-        keys.append((s['t0'],*g['cam0'])); keys.append((sw[-1][1],*g['cam1']))
+        if 'line_cams' in g:
+            keys.append((s['t0'],*g['line_cams'][0][0]))
+            for (st,en),(c0,c1) in zip(sw,g['line_cams']): keys.append((st,*c0)); keys.append((en,*c1))
+        else: keys.append((s['t0'],*g['cam0'])); keys.append((sw[-1][1],*g['cam1']))
     keys.append((c['t0']+0.6,*cfg['mid'])); keys.append((q['t0'],cfg['mid'][0]+40,cfg['mid'][1]-10,cfg['mid'][2])); keys.append((dur,*wide))
     keys.sort(key=lambda k:k[0])
     def cam(t):
