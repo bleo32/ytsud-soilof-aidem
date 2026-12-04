@@ -1,0 +1,158 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-06-1200-015/reel-scan.jpg",
+ "label": "GERARD · LONDON · 1597",
+ "hook": [
+  "In 1597, an English",
+  "herbalist swore geese",
+  "hatch from seashells."
+ ],
+ "hook_size": 94,
+ "radius": 14,
+ "wide": [
+  1050,
+  1032,
+  1076
+ ],
+ "mid": [
+  760,
+  1060,
+  900
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1092,
+     922,
+     1422,
+     962
+    ],
+    [
+     94,
+     962,
+     458,
+     1000
+    ]
+   ],
+   "travel": 1.0,
+   "line_cams": [
+    [
+     [
+      1220,
+      1057,
+      850
+     ],
+     [
+      1290,
+      1057,
+      850
+     ]
+    ],
+    [
+     [
+      280,
+      1096,
+      850
+     ],
+     [
+      300,
+      1096,
+      850
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     1246,
+     962,
+     1422,
+     1000
+    ],
+    [
+     94,
+     1000,
+     556,
+     1039
+    ]
+   ],
+   "travel": 1.0,
+   "line_cams": [
+    [
+     [
+      1290,
+      1096,
+      850
+     ],
+     [
+      1320,
+      1096,
+      850
+     ]
+    ],
+    [
+     [
+      290,
+      1135,
+      850
+     ],
+     [
+      350,
+      1135,
+      850
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     462,
+     1039,
+     860,
+     1077
+    ]
+   ],
+   "cam0": [
+    600,
+    1173,
+    850
+   ],
+   "cam1": [
+    720,
+    1173,
+    850
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "text": [
+    "When it is perfectly formed,",
+    "the shell gapes open,"
+   ]
+  },
+  {
+   "text": [
+    "[…] next come the bird's legs,",
+    "hanging out […]"
+   ]
+  },
+  {
+   "text": [
+    "and it hangs on",
+    "only by its beak."
+   ]
+  }
+ ],
+ "context": [
+  "John Gerard · London · 1597",
+  "He swore he'd seen the shells himself."
+ ],
+ "question": [
+  "What “fact” did you",
+  "believe for years that",
+  "turned out false?"
+ ]
+}

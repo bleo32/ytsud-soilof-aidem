@@ -1,0 +1,179 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-05-1200-014/source-scan.jpg",
+ "label": "CICERO · ROME · 44 BC",
+ "hook": [
+  "Getting rich from",
+  "public office?",
+  "Criminal."
+ ],
+ "hook_size": 100,
+ "wide": [
+  1150,
+  496,
+  992
+ ],
+ "mid": [
+  700,
+  560,
+  1000
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1182,
+     198,
+     1403,
+     260
+    ],
+    [
+     44,
+     280,
+     565,
+     350
+    ]
+   ],
+   "travel": 0.9,
+   "line_cams": [
+    [
+     [
+      1180,
+      364,
+      1000
+     ],
+     [
+      1260,
+      364,
+      1000
+     ]
+    ],
+    [
+     [
+      290,
+      450,
+      1000
+     ],
+     [
+      320,
+      450,
+      1000
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     334,
+     370,
+     1423,
+     440
+    ],
+    [
+     47,
+     455,
+     310,
+     522
+    ]
+   ],
+   "travel": 0.9,
+   "line_cams": [
+    [
+     [
+      620,
+      540,
+      1000
+     ],
+     [
+      1150,
+      540,
+      1000
+     ]
+    ],
+    [
+     [
+      290,
+      623,
+      1000
+     ],
+     [
+      310,
+      623,
+      1000
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     322,
+     455,
+     1408,
+     522
+    ],
+    [
+     49,
+     540,
+     850,
+     610
+    ]
+   ],
+   "travel": 0.9,
+   "line_cams": [
+    [
+     [
+      600,
+      623,
+      1000
+     ],
+     [
+      1130,
+      623,
+      1000
+     ]
+    ],
+    [
+     [
+      330,
+      710,
+      1000
+     ],
+     [
+      570,
+      710,
+      1000
+     ]
+    ]
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "text": [
+    "No vice is uglier […]"
+   ]
+  },
+  {
+   "text": [
+    "than greed, especially in those",
+    "who govern the state."
+   ]
+  },
+  {
+   "text": [
+    "Using the state for profit",
+    "is shameful, criminal and wicked."
+   ]
+  }
+ ],
+ "context": [
+  "Cicero · Rome · 44 BC",
+  "Advice to his son, printed in 1465."
+ ],
+ "question": [
+  "Would you stay honest",
+  "if no one would",
+  "ever find out?"
+ ]
+}
