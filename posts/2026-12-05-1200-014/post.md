@@ -34,3 +34,15 @@ Lo scrisse nel 44 a.C., in un libro di consigli per il figlio. Questa copia fu s
 
 - 01/12/2026 (sera): nuova copertina con la scansione `slide-01-cover.jpg` (script `tools/copertine_005_014.py`). Da sostituire alla slide 1 in Buffer.
 - 02/12/2026: copertina sostituita in Buffer (resta programmato).
+
+## Reel (04/12/2026)
+- **Nuovo calendario (04/12/2026, decisione dell'utente: un post al giorno alle 16:00 + il suo Reel alle 21:00):** carosello spostato al 05/12/2026 16:00 (resta programmato, stesso ID Buffer).
+- Video: `reel-v2.mp4` (31,2 s), scheda `tools/reel/cfg_cicero.json`, musica "mito".
+- Buffer: 6b123715bc85def9b1a4fbd1 – **bozza** per il 05/12/2026 21:00, da approvare dall'utente.
+- 04/12/2026: la verifica indipendente ha trovato un errore nella v1 (`reel.mp4`, mai pubblicata): la frase 2 non traduceva "in principibus et". Corretta in "than greed, especially in leaders / and rulers of the state." → `reel-v2.mp4`.
+- Verifica indipendente del 04/12: evidenziatore = frase tradotta, limiti di parole, contesto, contenuti visibili, loop.
+
+Primo commento (da pubblicare a mano subito dopo l'uscita):
+> 📜 Full translation, context and sources: see the Cicero carousel on @dusty.folios
+> —
+> 📜 Traduzione completa, contesto e fonti nel carosello su Cicerone in @dusty.folios

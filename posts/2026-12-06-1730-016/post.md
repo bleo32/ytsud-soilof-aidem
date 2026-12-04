@@ -39,3 +39,15 @@ Leone l’Africano lo vide con i suoi occhi: un re che stipendiava giudici e dot
 - Resta il dubbio della slide 2 ("molte schiave & schiavi" leggibile): decisione dell'utente.
 - Etichetta: decisione dell'utente (02/12) → "1526", data del testo (regola v1.5). Il gancio resta "In Timbuktu, c. 1510,": è l'anno della visita che il testo racconta.
 - Copertina **`slide-01-cover3.jpg`** (02/12): come `-cover2` (stesso ritaglio ed evidenziatore), etichetta "LEO AFRICANUS · TIMBUKTU · 1526". Sostituita nella bozza Buffer 6b0fd26c841a104dfb2d4eeb (resta bozza).
+
+## Reel (04/12/2026)
+- **Nuovo calendario (04/12/2026, decisione dell'utente: un post al giorno alle 16:00 + il suo Reel alle 21:00):** carosello spostato al 08/12/2026 16:00 (resta programmato, stesso ID Buffer).
+- Video: `reel.mp4` (31,2 s), scheda `tools/reel/cfg_leo.json`, musica "mito".
+- Buffer: 6b1235ddbc85def9b1a499b4 – **bozza** per il 08/12/2026 21:00, da approvare dall'utente.
+- Scansione del Reel `reel-scan.jpg`: ritaglio di `source-page.jpg` (170, 250, 2340, 1022), tagliato prima delle righe con termini d'epoca offensivi (come la copertina), fondo sfumato nel marrone scuro. La verifica non ha trovato termini offensivi leggibili nel Reel.
+- Verifica indipendente del 04/12: evidenziatore = frase tradotta, limiti di parole, contesto, contenuti visibili, loop.
+
+Primo commento (da pubblicare a mano subito dopo l'uscita):
+> 📜 Full translation, context and sources: see the Timbuktu carousel on @dusty.folios
+> —
+> 📜 Traduzione completa, contesto e fonti nel carosello su Timbuctù in @dusty.folios

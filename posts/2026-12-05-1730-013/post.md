@@ -64,3 +64,7 @@ Un medico greco seguì il suo caso giorno per giorno intorno al 400 a.C. Era pro
   - Reel **`reel-v2.mp4`** (31,2 s): frase 2 "On the fourteenth day […]," perché il testo toglie "after the birth"; aggiornato in Buffer (bozza 6b0fd26b137ce17cbbbf8b1e);
   - slide 5 **`slide-05-v2.jpg`**: "Hand-washing cut deaths about tenfold." (Canva DAHceHJHqO0); aggiornata nel carosello 6b0e8086573fd523b5128cc9 (resta programmato).
 - La frase 3 del Reel ("On the twentieth day she died.") non ha evidenziatore: il testo è a p. 99, fuori dalla scansione.
+
+
+## Nuovo calendario (04/12/2026)
+- Decisione dell'utente: da sabato 05/12 un post al giorno alle 16:00 + il suo Reel alle 21:00. Carosello spostato al **06/12/2026 16:00** e Reel (`reel-v2.mp4`, 6b0fd26b137ce17cbbbf8b1e) al **06/12/2026 21:00** (entrambi restano programmati). Ordine scelto per non avere due post greci di seguito (Esiodo il 04/12, Cicerone il 05/12).

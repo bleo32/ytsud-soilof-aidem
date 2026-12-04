@@ -32,3 +32,14 @@ Questi versi vengono dall’Hitopadesha, il “Buon consiglio”, una raccolta d
 
 - 01/12/2026 (sera): nuova copertina con la scansione `slide-01-cover.jpg` (script `tools/copertine_005_014.py`). Da sostituire alla slide 1 in Buffer.
 - 02/12/2026: copertina sostituita in Buffer (resta programmato).
+
+## Reel (04/12/2026)
+- Video: `reel.mp4` (26,4 s), scheda `tools/reel/cfg_hitopadesha.json`, musica "mito".
+- Buffer: 6b1230e3a1170022f5b727e3 – **bozza** per il 04/12/2026 21:00, da approvare dall'utente.
+- 04/12/2026: su richiesta dell'utente il Reel di oggi è questo (al posto di quello di Esiodo, cancellato da Buffer).
+- Verifica indipendente del 04/12: evidenziatore = frase tradotta, limiti di parole, contesto, contenuti visibili, loop.
+
+Primo commento (da pubblicare a mano subito dopo l'uscita):
+> 📜 Full translation, context and sources: see the Hitopadesha carousel on @dusty.folios
+> —
+> 📜 Traduzione completa, contesto e fonti nel carosello su Hitopadesha in @dusty.folios

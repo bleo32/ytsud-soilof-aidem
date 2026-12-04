@@ -44,3 +44,15 @@ John Gerard chiuse il suo Herball di quasi 1.400 pagine con questa “meraviglia
 - Blocco fonti: riga 🏛 senza l'edizione → "🏛 The Herball, London 1597 – Wellcome Collection, London (via Internet Archive)" → **fatto** (didascalia sopra e Buffer).
 - Le coordinate della copertina `slide-01-cover.jpg` (01/12 sera) non sono registrate in nessuno script.
 - Canva DAHchg8NZ34 aggiornato; in Buffer (bozza 6b0fd26b88d9be09f5d54548) slide 2, 4, 5 sostituite con le `-v2` e didascalia aggiornata.
+
+## Reel (04/12/2026)
+- **Nuovo calendario (04/12/2026, decisione dell'utente: un post al giorno alle 16:00 + il suo Reel alle 21:00):** carosello spostato al 07/12/2026 16:00 (resta programmato, stesso ID Buffer).
+- Video: `reel.mp4` (31,2 s), scheda `tools/reel/cfg_gerard.json`, musica "mito".
+- Buffer: 6b1235dc2171fcbd6b0839a1 – **bozza** per il 07/12/2026 21:00, da approvare dall'utente.
+- Scansione del Reel `reel-scan.jpg`: stessa pagina di `source-scan.jpg` (stesse coordinate), allungata in basso da `source-page.jpg` per non mostrare il bordo netto sotto l'ultima riga.
+- Verifica indipendente del 04/12: evidenziatore = frase tradotta, limiti di parole, contesto, contenuti visibili, loop.
+
+Primo commento (da pubblicare a mano subito dopo l'uscita):
+> 📜 Full translation, context and sources: see the barnacle goose carousel on @dusty.folios
+> —
+> 📜 Traduzione completa, contesto e fonti nel carosello su oche e conchiglie in @dusty.folios

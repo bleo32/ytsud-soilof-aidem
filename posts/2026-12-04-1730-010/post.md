@@ -74,3 +74,7 @@ Esiodo, intorno al 700 a.C.: quando sorgono le Pleiadi si miete, quando tramonta
 ✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
 
 #hesiod #pleiades #ancientgreece #oldbooks #historyfacts
+
+
+## Reel cancellato (04/12/2026)
+- Su richiesta dell'utente il Reel di Esiodo (`reel-v2.mp4`, Buffer 6b0fd26af9cba2d54a8a11f5, previsto il 04/12 alle 21:00) è stato cancellato da Buffer; al suo posto esce il Reel di Hitopadesha (009). Il video resta nella cartella.
