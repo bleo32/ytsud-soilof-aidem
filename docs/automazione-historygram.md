@@ -211,6 +211,8 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
   - **nuovo look dei Reel** (ombra sui testi, sfumatura da y 800, niente sfarfallio del gancio) predefinito nel generatore (`legacy_look` per i vecchi);
   - verifica indipendente: 2 errori bloccanti corretti prima delle bozze (022: frase di p. 30 non visibile e tradotta male → solo intestazione; 023: "il più forte in Campania" → "ai Campi Flegrei"), più correzioni minori (vedi i `post.md`, sezione "Correzioni del 04/12/2026");
   - **lezione:** controllare che il testo della slide 2 sia tutto **nella pagina mostrata** (022) e che un dato d'attualità sia dell'anno giusto (026: il "più della metà" era un sondaggio 2025).
+  - decisioni dell'utente dopo il riepilogo: **slide 2 di Seneca (025) va bene così**; **prima dell'uscita di Agricola (019, 11/12) l'utente chiederà a Claude di verificare se è uscita la certificazione NOAA** sull'estrazione dai fondali (se sì, aggiornare slide 5 e didascalia con nomi di file nuovi);
+  - limite del contesto nel Reel (≤ 11 parole): vale per **tutto il blocco** (riga con autore e data + frase), contato come `words()` del generatore, che non conta "·". Tutti i Reel 017–026 sono entro il limite (8–11). Il conteggio a 12–13 della verifica contava i "·" come parole. Il limite serve a far stare il contesto in 2 battute (11 / 3 parole al secondo + 0,8 s = 4,5 s ≤ 4,8 s).
 
 ## Decisioni aperte
 - Esito del test di visibilità → decidere se continuare con Buffer, pubblicare a mano o passare a un altro strumento.
@@ -223,5 +225,4 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 - Musica per l'India: per ora "mito" (il generatore usa sempre la "mito"); una variante indiana non è mai stata chiesta.
 - **Catena di Reel** con "Link a reel" (a mano dall'app): da valutare quando ci saranno almeno una decina di Reel.
 - Preparare post e Reel dal 19/12 in poi.
-- Limite delle 11 parole del contesto nel Reel: vale per riga (come ora) o per tutta la cornice (etichetta + frase)? Nel secondo caso sforano 017, 019, 020, 025 (12) e 024 (13).
-- Slide 2 di 025 (Seneca) poco leggibile: unica copia libera, a bassa risoluzione.
+
