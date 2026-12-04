@@ -1,6 +1,6 @@
 # Historygram – impostazione della pubblicazione automatica
 
-Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il suo Reel alle 21:00; Reel di 009, 014, 015, 016). Documenti collegati: `claude/guida-di-stile-historygram.md` (regole editoriali, copertina e Reel), `claude/reel-e-copertine-historygram.md` (manuale tecnico di copertine, Reel e musiche), `claude/fonti-historygram.md` (fonti e licenze).
+Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il suo Reel alle 21:00; Reel di 009, 014, 015, 016; bozze 017–026 per il 09–18/12). Documenti collegati: `claude/guida-di-stile-historygram.md` (regole editoriali, copertina e Reel), `claude/reel-e-copertine-historygram.md` (manuale tecnico di copertine, Reel e musiche), `claude/fonti-historygram.md` (fonti e licenze).
 
 ## Account
 - Instagram: **@dusty.folios** (creato come @historygram2026, rinominato il 29/11/2026). Account professionale **Creator**.
@@ -70,7 +70,7 @@ Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il su
 - Alternative valutate: Metricool, Make (scartato), Meta Business Suite e API diretta (sconsigliate). Fase 2 possibile: tool su Samsung S10 Lite con l'API ufficiale (mai automazione dell'app Instagram).
 
 ## Post: registro sintetico (dettagli nei `post.md`)
-| N. | Uscita | Tema · cultura | Buffer ID | Stato al 04/12 mattina |
+| N. | Uscita | Tema · cultura | Buffer ID | Stato al 04/12 |
 |---|---|---|---|---|
 | 001 | 30/11 12:07 | Catone, comprare un podere · Roma | 6b0c9b87ccd88670283146b1 | pubblicato |
 | 002 | 30/11 13:23 | Confucio, "non lo so" · Cina | 6b0ca25829c771e720e04d81 | pubblicato (anticipato) |
@@ -214,7 +214,7 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 
 ## Decisioni aperte
 - Esito del test di visibilità → decidere se continuare con Buffer, pubblicare a mano o passare a un altro strumento.
-- Proposte della verifica del 04/12 (non applicate, da decidere): (1) contrasto delle traduzioni nel Reel, che stanno sulla pergamena ancora chiara (anticipare la sfumatura da y 930 a ~800 o mettere un'ombra dietro il testo; cambierebbe l'aspetto di tutti i Reel); (2) il gancio appare pieno nel fotogramma 0, sparisce per ~0,2 s e torna in dissolvenza: nel loop si vede uno sfarfallio; (3) "Send this to someone who needs it." configurabile per Reel (stona sotto alcune domande); (4) "Rome" nell'etichetta di Cicerone indica la civiltà, non il luogo di scrittura.
+- Proposte della verifica del 04/12: (1) contrasto e (2) sfarfallio del gancio **risolti** dal 04/12 con il nuovo look (Reel 017–026; i Reel già fatti restano come sono); ancora da decidere: (3) "Send this to someone who needs it." configurabile per Reel (stona sotto alcune domande); (4) "Rome" nell'etichetta di Cicerone indica la civiltà, non il luogo di scrittura.
 - Punti minori della verifica del 02/12 non ancora corretti: tagli segnati con "…" invece di […] (005, 007, 015, 016); etichetta di 007 senza luogo; credito della slide 2 di 014 senza licenza; gancio di 009 che dà già la risposta; affermazione su Obama nel 006 con una sola fonte.
 - Passaggio a Buffer **Essentials** (darebbe post illimitati e primo commento automatico).
 - Post 005 e 006 in stato "error" su Buffer: lasciarli o cancellarli.

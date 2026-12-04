@@ -83,13 +83,25 @@ Aggiornato il 04/12/2026 (inquadrature per riga `line_cams`, coordinate dal prof
 ### 2.6 Aspetto (fissato nel generatore)
 - 1080×1920, 30 fps, H.264 CRF 20 (preset veryfast), AAC 192k.
 - Profondità di campo: nitido intorno a y = 720, sfocato sopra e sotto (sfocatura a 1/6 di risoluzione).
-- Vignettatura, luce calda in alto a sinistra, sfumatura scura da y = 930 (testo sotto), velo scuro in alto (etichetta leggibile).
+- Vignettatura, luce calda in alto a sinistra, sfumatura scura da y = 800 (930 nel vecchio aspetto), ombra morbida dietro i testi, velo scuro in alto (etichetta leggibile). Vedi 2.7.
 - Evidenziatore oro (232, 180, 60) al 55%, bordi sfumati (blur 6).
 - **Apertura dinamica**: zoom che parte dal primo fotogramma (fino all'80% dell'altezza iniziale durante il gancio) e **lampo d'oro** sulla prima riga tra 0,15 e 2,2 s.
 - Testi in EB Garamond, crema #F7F0E6 e oro #D6B26E, a x = 80. Gancio 94–100 px da y = 1130; traduzione 56 px da y = 1000; contesto 54 px da y = 1150; domanda 90 px da y = 1080, con "Send this to someone who needs it." 46 px in oro.
 - Zone libere: i 250 px in alto e i 400 px in basso (interfaccia di Instagram). Niente @dusty.folios nel Reel: il nome compare già.
 - Fine: l'evidenziatore svanisce e la telecamera torna all'inquadratura iniziale, così il Reel si ripete senza stacco.
-- Punti segnalati dalla verifica del 04/12, **non ancora cambiati** (da decidere con l'utente): contrasto basso della traduzione sulla pergamena (y ≈ 1000, la sfumatura parte da 930); il gancio è pieno nel fotogramma 0, sparisce per ~0,2 s e torna in dissolvenza (`1 if t<0.01 else ss(0,0.3,t)`), con un piccolo sfarfallio nel loop.
+- Punti segnalati dalla verifica del 04/12 (contrasto della traduzione, sfarfallio del gancio nel loop): **risolti** con il nuovo look (2.7), approvato dall'utente il 04/12.
+
+### 2.7 Nuovo look (predefinito dal 04/12/2026)
+Deciso dall'utente il 04/12 dopo la verifica (contrasto e sfarfallio). Il motore lo applica da solo, senza campi nella scheda:
+- ombra morbida dietro tutti i testi (gancio, traduzioni, contesto, domanda);
+- sfumatura scura che parte da y 800 (prima 930): le traduzioni non stanno più sulla pergamena chiara;
+- il gancio non sparisce e non ritorna nel primo secondo: niente sfarfallio nel loop.
+Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per un Reel vecchio da rifare identico: `"legacy_look": true`.
+
+### 2.8 Rendering in lotti
+- 2 CPU nello spazio di lavoro: al massimo **2 Reel in parallelo** (circa 5–6 minuti per coppia).
+- I processi lasciati in background **si fermano quando finisce il turno di Claude**: lanciare i rendering in primo piano (coppie, timeout 10 minuti) e controllare che esista `rNNN.mp4` (non solo `rNNN-video.mp4`).
+- Controllo visivo con `/home/claude/build/sheets.sh NNN …`: un foglio di fotogrammi (inizio, metà, fine di ogni segmento) per Reel.
 
 ## 3. Musiche (generate da Claude, senza diritti)
 - Strumenti di sintesi in `tools/reel/mhelp.py`: corde pizzicate (Karplus-Strong: lira, koto, guzheng, clavicembalo), fiati (flauto, shakuhachi, dizi, con soffio e vibrato), percussioni (doum/tek del tamburo a cornice, taiko, blocchi di legno, gong), eco.
@@ -121,23 +133,11 @@ Aggiornato il 04/12/2026 (inquadrature per riga `line_cams`, coordinate dal prof
 - **Scritture da destra a sinistra**: la posizione delle parole letta a vista sull'immagine non è affidabile (rischio di vederla specchiata). Ricavare le righe dai segni sicuri, come le rubriche rosse e i separatori, e dal verso di lettura; poi controllare un fotogramma a piena risoluzione. Esempio Saadi: separatori rossi a x 1317–1349 e 763–794 → "نماند قرار" a destra (fine del distico precedente), poi i due mezzi versi della frase finale.
 - **Coordinate a occhio sbagliate anche in sinistra→destra** (04/12, Cicerone: 75 px): usare il profilo d'inchiostro (2.4).
 - **Greco nelle slide di Canva**: il vecchio font del modello non aveva π e μ. Dal 02/12 la pagina 2 del modello usa EB Garamond e il greco esce giusto da Canva. Solo per i design copiati prima di quella data: ricomporre il testo della slide 2 con EB Garamond (riquadro crema sopra il testo di Canva, stessa posizione e dimensione) → `slide-02-v2.jpg`.
-- La verifica indipendente del 02/12 ha trovato 7 errori su 108 controlli; quella del 04/12 1 errore su 4 Reel (frase che non traduceva tutto il gruppo). Il controllo finale si fa sempre con un verificatore separato, che ritaglia i rettangoli della scheda e legge le parole.
+- La verifica indipendente del 02/12 ha trovato 7 errori su 108 controlli; quella del 04/12 1 errore su 4 Reel (frase che non traduceva tutto il gruppo); quella del 04/12 pomeriggio sui post 017–026: 2 bloccanti (022 testo di una pagina non mostrata; 023 dato d'attualità esagerato) e un riquadro che tagliava l'ultima parola tradotta (022). Il controllo finale si fa sempre con un verificatore separato, che ritaglia i rettangoli della scheda e legge le parole.
 - L'utente vuole **tempo per leggere**: meglio 30 s leggibili che 20 s di corsa. Testi brevi e di lunghezza costante tengono i Reel tra 25 e 32 s.
 - I generatori di immagini e video (ChatGPT/Sora) ridisegnano le pagine antiche e inventano il testo: si usano solo come riferimento di stile, mai come materiale pubblicato.
 - Buffer conserva i link: ogni rifacimento va caricato con un nome nuovo.
 - Prima del rendering finale guardare i fotogrammi del gancio: il lampo d'oro deve cadere dentro l'inquadratura `wide` (Cicerone: rifatto due volte per mostrare "Nullum").
-
-### 2.6 Nuovo look (predefinito dal 04/12/2026)
-Deciso dall'utente il 04/12 dopo la verifica (contrasto e sfarfallio). Il motore lo applica da solo, senza campi nella scheda:
-- ombra morbida dietro tutti i testi (gancio, traduzioni, contesto, domanda);
-- sfumatura scura che parte da y 800 (prima 930): le traduzioni non stanno più sulla pergamena chiara;
-- il gancio non sparisce e non ritorna nel primo secondo: niente sfarfallio nel loop.
-Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per un Reel vecchio da rifare identico: `"legacy_look": true`.
-
-### 2.7 Rendering in lotti
-- 2 CPU nello spazio di lavoro: al massimo **2 Reel in parallelo** (circa 5–6 minuti per coppia).
-- I processi lasciati in background **si fermano quando finisce il turno di Claude**: lanciare i rendering in primo piano (coppie, timeout 10 minuti) e controllare che esista `rNNN.mp4` (non solo `rNNN-video.mp4`).
-- Controllo visivo con `/home/claude/build/sheets.sh NNN …`: un foglio di fotogrammi (inizio, metà, fine di ogni segmento) per Reel.
 
 ## 6. Esempi già fatti (per orientarsi)
 | Post | Scheda | Scrittura | Note |

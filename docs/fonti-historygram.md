@@ -1,6 +1,6 @@
 # Historygram – fonti antiche (sintesi)
 
-Aggiornato il 02/12/2026. Documento completo delle fonti (29/11/2026): https://claude.ai/artifact/SzjcqbeMNAs5wzB7PSaLeR. Note pratiche di accesso (siti raggiungibili, API, ricerca del passo): `claude/automazione-historygram.md`, sezione "Fonti delle scansioni".
+Aggiornato il 04/12/2026 (fonti dei post 017–026). Documento completo delle fonti (29/11/2026): https://claude.ai/artifact/SzjcqbeMNAs5wzB7PSaLeR. Note pratiche di accesso (siti raggiungibili, API, ricerca del passo): `claude/automazione-historygram.md`, sezione "Fonti delle scansioni".
 
 ## Decisioni prese
 - 29/11/2026: monetizzazione sì, ora o in futuro → solo scansioni CC0 / pubblico dominio / CC BY. Le fonti solo non commerciali servono per il testo, non per l'immagine.
