@@ -1,0 +1,180 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-11-1600-019/source-page.jpg",
+ "label": "AGRICOLA · GERMANY · 1556",
+ "hook": [
+  "In 1556, mining",
+  "already had",
+  "its critics."
+ ],
+ "hook_size": 100,
+ "wide": [
+  1500,
+  2500,
+  1500
+ ],
+ "mid": [
+  1500,
+  2900,
+  1150
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1530,
+     2398,
+     2580,
+     2480
+    ],
+    [
+     290,
+     2488,
+     392,
+     2570
+    ]
+   ],
+   "travel": 1.0,
+   "line_cams": [
+    [
+     [
+      1800,
+      2590,
+      1150
+     ],
+     [
+      2250,
+      2590,
+      1150
+     ]
+    ],
+    [
+     [
+      620,
+      2680,
+      1150
+     ],
+     [
+      640,
+      2680,
+      1150
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     1455,
+     2750,
+     2580,
+     2834
+    ],
+    [
+     290,
+     2838,
+     1365,
+     2922
+    ]
+   ],
+   "travel": 1.1,
+   "line_cams": [
+    [
+     [
+      1750,
+      2945,
+      1150
+     ],
+     [
+      2250,
+      2945,
+      1150
+     ]
+    ],
+    [
+     [
+      640,
+      3035,
+      1150
+     ],
+     [
+      1050,
+      3035,
+      1150
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     728,
+     2926,
+     2580,
+     3010
+    ],
+    [
+     290,
+     3014,
+     1850,
+     3098
+    ]
+   ],
+   "travel": 1.1,
+   "line_cams": [
+    [
+     [
+      1050,
+      3120,
+      1150
+     ],
+     [
+      2250,
+      3120,
+      1150
+     ]
+    ],
+    [
+     [
+      640,
+      3210,
+      1150
+     ],
+     [
+      1550,
+      3210,
+      1150
+     ]
+    ]
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "text": [
+    "Digging for metals",
+    "lays waste to the fields."
+   ]
+  },
+  {
+   "text": [
+    "With the woods cut down,",
+    "birds and beasts vanish."
+   ]
+  },
+  {
+   "text": [
+    "The washing poisons rivers,",
+    "killing fish or driving them away."
+   ]
+  }
+ ],
+ "context": [
+  "Georgius Agricola · De re metallica · 1556",
+  "He then defended mining."
+ ],
+ "question": [
+  "Do you know",
+  "where your phone's",
+  "metals come from?"
+ ]
+}

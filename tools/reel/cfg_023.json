@@ -1,0 +1,180 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-15-1600-023/source-page.jpg",
+ "label": "PLINY THE YOUNGER · ROME · c. AD 106",
+ "hook": [
+  "Before Vesuvius",
+  "erupted, the earth",
+  "shook for days."
+ ],
+ "hook_size": 100,
+ "wide": [
+  900,
+  520,
+  1100
+ ],
+ "mid": [
+  700,
+  520,
+  900
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     955,
+     252,
+     1295,
+     318
+    ],
+    [
+     115,
+     320,
+     662,
+     386
+    ]
+   ],
+   "travel": 0.9,
+   "line_cams": [
+    [
+     [
+      1050,
+      405,
+      900
+     ],
+     [
+      1200,
+      405,
+      900
+     ]
+    ],
+    [
+     [
+      300,
+      475,
+      900
+     ],
+     [
+      450,
+      475,
+      900
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     664,
+     320,
+     1295,
+     386
+    ],
+    [
+     115,
+     388,
+     1292,
+     454
+    ]
+   ],
+   "travel": 0.9,
+   "line_cams": [
+    [
+     [
+      800,
+      475,
+      900
+     ],
+     [
+      1150,
+      475,
+      900
+     ]
+    ],
+    [
+     [
+      300,
+      540,
+      900
+     ],
+     [
+      1100,
+      540,
+      900
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     115,
+     455,
+     1292,
+     520
+    ],
+    [
+     120,
+     522,
+     382,
+     582
+    ]
+   ],
+   "travel": 0.9,
+   "line_cams": [
+    [
+     [
+      300,
+      610,
+      900
+     ],
+     [
+      1100,
+      610,
+      900
+     ]
+    ],
+    [
+     [
+      300,
+      675,
+      900
+     ],
+     [
+      320,
+      675,
+      900
+     ]
+    ]
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "text": [
+    "For many days,",
+    "the earth had been shaking,"
+   ]
+  },
+  {
+   "text": [
+    "less scary: in Campania",
+    "it shakes villages and towns."
+   ]
+  },
+  {
+   "text": [
+    "That night it grew so strong,",
+    "everything seemed to overturn."
+   ]
+  }
+ ],
+ "context": [
+  "Pliny the Younger · Misenum · AD 79",
+  "Written to Tacitus."
+ ],
+ "question": [
+  "Could you live",
+  "next to a volcano",
+  "for the view?"
+ ]
+}

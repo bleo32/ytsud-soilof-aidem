@@ -1,0 +1,175 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-13-1600-021/source-page.jpg",
+ "label": "JOHN LEVETT · ENGLAND · 1634",
+ "hook": [
+  "In 1634, a beekeeper",
+  "compared drones",
+  "to lawyers."
+ ],
+ "hook_size": 100,
+ "wide": [
+  1950,
+  1100,
+  1400
+ ],
+ "mid": [
+  1600,
+  1150,
+  1100
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     2135,
+     735,
+     2560,
+     815
+    ],
+    [
+     690,
+     828,
+     2565,
+     910
+    ],
+    [
+     690,
+     925,
+     1638,
+     1005
+    ]
+   ],
+   "travel": 1.0,
+   "line_cams": [
+    [
+     [
+      2250,
+      920,
+      1100
+     ],
+     [
+      2400,
+      920,
+      1100
+     ]
+    ],
+    [
+     [
+      1000,
+      1015,
+      1100
+     ],
+     [
+      2400,
+      1015,
+      1100
+     ]
+    ],
+    [
+     [
+      1000,
+      1110,
+      1100
+     ],
+     [
+      1400,
+      1110,
+      1100
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     1638,
+     925,
+     2550,
+     1010
+    ]
+   ],
+   "cam0": [
+    1900,
+    1110,
+    1100
+   ],
+   "cam1": [
+    2300,
+    1110,
+    1100
+   ]
+  },
+  {
+   "lines": [
+    [
+     690,
+     1020,
+     2550,
+     1100
+    ],
+    [
+     690,
+     1112,
+     2420,
+     1195
+    ]
+   ],
+   "travel": 1.0,
+   "line_cams": [
+    [
+     [
+      1000,
+      1205,
+      1100
+     ],
+     [
+      2250,
+      1205,
+      1100
+     ]
+    ],
+    [
+     [
+      1000,
+      1300,
+      1100
+     ],
+     [
+      2150,
+      1300,
+      1100
+     ]
+    ]
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "text": [
+    "Drones help the bees,",
+    "as long as they stay few"
+   ]
+  },
+  {
+   "text": [
+    "(much like our lawyers)."
+   ]
+  },
+  {
+   "text": [
+    "But too many, as often happens,",
+    "devour the bees' wealth."
+   ]
+  }
+ ],
+ "context": [
+  "John Levett · London · 1634",
+  "Published after his death."
+ ],
+ "question": [
+  "Ever worked with someone",
+  "who eats honey",
+  "but never makes it?"
+ ],
+ "q_size": 84
+}

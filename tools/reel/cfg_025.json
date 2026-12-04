@@ -1,0 +1,157 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-17-1600-025/source-page.jpg",
+ "label": "SENECA · ROME · c. AD 63",
+ "hook": [
+  "December madness?",
+  "Seneca complained",
+  "2,000 years ago."
+ ],
+ "hook_size": 100,
+ "wide": [
+  400,
+  430,
+  880
+ ],
+ "mid": [
+  450,
+  420,
+  760
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     56,
+     358,
+     140,
+     453
+    ],
+    [
+     140,
+     358,
+     598,
+     384
+    ]
+   ],
+   "travel": 0.6,
+   "line_cams": [
+    [
+     [
+      260,
+      473,
+      760
+     ],
+     [
+      270,
+      473,
+      760
+     ]
+    ],
+    [
+     [
+      300,
+      473,
+      760
+     ],
+     [
+      420,
+      473,
+      760
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     598,
+     358,
+     862,
+     384
+    ]
+   ],
+   "cam0": [
+    650,
+    473,
+    760
+   ],
+   "cam1": [
+    700,
+    473,
+    760
+   ]
+  },
+  {
+   "lines": [
+    [
+     122,
+     384,
+     862,
+     408
+    ],
+    [
+     128,
+     408,
+     352,
+     431
+    ]
+   ],
+   "travel": 0.9,
+   "line_cams": [
+    [
+     [
+      300,
+      498,
+      760
+     ],
+     [
+      700,
+      498,
+      760
+     ]
+    ],
+    [
+     [
+      300,
+      522,
+      760
+     ],
+     [
+      320,
+      522,
+      760
+     ]
+    ]
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "text": [
+    "It's December:",
+    "the whole city is sweating."
+   ]
+  },
+  {
+   "text": [
+    "Excess has been given",
+    "public licence."
+   ]
+  },
+  {
+   "text": [
+    "Everything is noise,",
+    "as if every day were a holiday."
+   ]
+  }
+ ],
+ "context": [
+  "Seneca · Rome · c. AD 63",
+  "Saturnalia began on 17 December."
+ ],
+ "question": [
+  "Be honest:",
+  "which December purchase",
+  "would you undo?"
+ ]
+}

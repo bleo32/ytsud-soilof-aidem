@@ -1,0 +1,157 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-14-1600-022/source-page.jpg",
+ "label": "HERO · ALEXANDRIA · 1ST CENTURY",
+ "hook": [
+  "Insert coin,",
+  "get water.",
+  "2,000 years ago."
+ ],
+ "hook_size": 100,
+ "wide": [
+  1300,
+  2000,
+  1900
+ ],
+ "mid": [
+  1500,
+  2000,
+  1250
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     165,
+     1632,
+     2405,
+     1718
+    ],
+    [
+     190,
+     1722,
+     800,
+     1790
+    ]
+   ],
+   "travel": 1.1,
+   "line_cams": [
+    [
+     [
+      600,
+      1840,
+      1250
+     ],
+     [
+      2000,
+      1840,
+      1250
+     ]
+    ],
+    [
+     [
+      600,
+      1925,
+      1250
+     ],
+     [
+      650,
+      1925,
+      1250
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     796,
+     1722,
+     1850,
+     1790
+    ]
+   ],
+   "cam0": [
+    1000,
+    1925,
+    1250
+   ],
+   "cam1": [
+    1600,
+    1925,
+    1250
+   ]
+  },
+  {
+   "lines": [
+    [
+     1440,
+     1790,
+     2420,
+     1858
+    ],
+    [
+     1595,
+     1866,
+     2250,
+     1932
+    ]
+   ],
+   "travel": 0.8,
+   "line_cams": [
+    [
+     [
+      1800,
+      1995,
+      1250
+     ],
+     [
+      2050,
+      1995,
+      1250
+     ]
+    ],
+    [
+     [
+      1900,
+      2070,
+      1250
+     ],
+     [
+      2000,
+      2070,
+      1250
+     ]
+    ]
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "text": [
+    "A vessel: drop in a five-drachma coin,",
+    "out comes water,"
+   ]
+  },
+  {
+   "text": [
+    "and it sprinkles",
+    "whoever put the coin in."
+   ]
+  },
+  {
+   "text": [
+    "Take a sacrificial vessel,",
+    "or an offering box."
+   ]
+  }
+ ],
+ "context": [
+  "Hero of Alexandria · 1st century AD",
+  "Italian edition, 1647."
+ ],
+ "question": [
+  "Which job would you",
+  "never hand over",
+  "to a machine?"
+ ]
+}

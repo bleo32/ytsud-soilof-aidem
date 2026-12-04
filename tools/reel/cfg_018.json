@@ -1,0 +1,113 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-10-1600-018/source-page.jpg",
+ "label": "IBN KHALDUN · NORTH AFRICA · 1377",
+ "hook": [
+  "Low taxes,",
+  "more revenue?",
+  "Written in 1377."
+ ],
+ "hook_size": 100,
+ "wide": [
+  1180,
+  1760,
+  1300
+ ],
+ "mid": [
+  1150,
+  1850,
+  1100
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     700,
+     1555,
+     1710,
+     1662
+    ]
+   ],
+   "cam0": [
+    1450,
+    1755,
+    1100
+   ],
+   "cam1": [
+    960,
+    1755,
+    1100
+   ]
+  },
+  {
+   "lines": [
+    [
+     505,
+     1690,
+     1925,
+     1810
+    ]
+   ],
+   "cam0": [
+    1600,
+    1900,
+    1100
+   ],
+   "cam1": [
+    830,
+    1900,
+    1100
+   ]
+  },
+  {
+   "lines": [
+    [
+     876,
+     1812,
+     1925,
+     1922
+    ]
+   ],
+   "cam0": [
+    1600,
+    2015,
+    1100
+   ],
+   "cam1": [
+    1150,
+    2015,
+    1100
+   ]
+  }
+ ],
+ "translation": [
+  {
+   "text": [
+    "On taxes, and why",
+    "revenue shrinks or grows."
+   ]
+  },
+  {
+   "text": [
+    "Early in a dynasty:",
+    "low rates, large total revenue."
+   ]
+  },
+  {
+   "text": [
+    "Late in a dynasty:",
+    "high rates, small total revenue."
+   ]
+  }
+ ],
+ "context": [
+  "Ibn Khaldun · Muqaddimah · 1377",
+  "Arthur Laffer later credited him."
+ ],
+ "question": [
+  "Would you work more",
+  "if you kept",
+  "more of your pay?"
+ ],
+ "rtl": true,
+ "radius": 26
+}
