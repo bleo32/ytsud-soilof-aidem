@@ -1,6 +1,6 @@
 # Historygram – impostazione della pubblicazione automatica
 
-Aggiornato il 02/12/2026 (dopo la verifica indipendente e le correzioni). Documenti collegati: `claude/guida-di-stile-historygram.md` (regole editoriali, copertina e Reel), `claude/reel-e-copertine-historygram.md` (manuale tecnico di copertine, Reel e musiche), `claude/fonti-historygram.md` (fonti e licenze).
+Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il suo Reel alle 21:00; Reel di 009, 014, 015, 016). Documenti collegati: `claude/guida-di-stile-historygram.md` (regole editoriali, copertina e Reel), `claude/reel-e-copertine-historygram.md` (manuale tecnico di copertine, Reel e musiche), `claude/fonti-historygram.md` (fonti e licenze).
 
 ## Account
 - Instagram: **@dusty.folios** (creato come @historygram2026, rinominato il 29/11/2026). Account professionale **Creator**.
@@ -11,22 +11,24 @@ Aggiornato il 02/12/2026 (dopo la verifica indipendente e le correzioni). Docume
   🔎 Then vs now · sources cited
   🤖 Curated with AI · fact-checked
 - Immagine di profilo: il **logo semplificato** disegnato da Claude (vedi "Identità grafica"). La prima immagine (illustrazione ChatGPT) l'utente la conserva.
-- **Buffer**: piano **gratuito**, organizzazione "My organization" (ID 6b0c8dc9f219aa7300bc0da1), canale Instagram "dusty.folios" (ID **6b0c90fb8541f09ecbea1e58**, fuso Europe/Rome). Limite: **10 post programmati alla volta** (le bozze non contano). I post si programmano sempre con data e ora esatte (customScheduled).
+- **Monetizzazione (02/12/2026):** "Al momento non hai accesso alla monetizzazione"; 2 segnalazioni "Presenza consolidata" (Normative sulla monetizzazione per i partner): servono anzianità dell'account e follower sufficienti, soglie non pubblicate. Bloccati i **contenuti brandizzati** (etichetta partnership a pagamento). Standard della community: 0 violazioni. **Non c'entra con la pubblicazione** né con gli errori di Buffer; si sblocca col tempo e i follower.
+- **Buffer**: piano **gratuito**, organizzazione "My organization" (ID 6b0c8dc9f219aa7300bc0da1), canale Instagram "dusty.folios" (ID **6b0c90fb8541f09ecbea1e58**, fuso Europe/Rome). Limite: **10 post programmati alla volta** (le bozze e i post in errore non contano). I post si programmano sempre con data e ora esatte (customScheduled).
 - **GitHub**: account **bleo32**, repository pubblico **bleo32/ytsud-soilof-aidem** ("dusty folios media" al contrario), ramo main. In una sessione nuova va aggiunto con `add_repo` (accesso "push") e clonato prima di poter scrivere. Il MEGA dell'utente resta solo come backup personale.
 
 ## Archivio e registro
 - Link diretti per Buffer: `https://raw.githubusercontent.com/bleo32/ytsud-soilof-aidem/main/<percorso>`. Mai link di esportazione di Canva (scadono).
-- Cartella per post: `posts/AAAA-MM-GG-HHMM-NNN/` (data e ora di uscita + numero) con:
+- Cartella per post: `posts/AAAA-MM-GG-HHMM-NNN/` (data e ora di uscita **previste alla creazione** + numero) con:
   - `slide-01-cover.jpg` = **copertina con la scansione** (slide 1 pubblicata, dal 01/12/2026); `slide-01.jpg` = vecchia slide 1 di Canva, non più pubblicata;
   - `slide-02.jpg … slide-06.jpg` (da Canva);
   - `source-scan.jpg` (ritaglio della scansione), a volte `source-page.jpg` (pagina intera) e `reel-scan.jpg` (ritaglio per il Reel);
   - `reel.mp4` (Reel); le versioni successive hanno un nome nuovo (`reel-v2.mp4`, `reel-v3.mp4`);
-  - `post.md` = **registro del post**: fonti, licenze, didascalie (carosello e Reel), testo del **primo commento** da pubblicare a mano, ID Canva e Buffer, modifiche.
+  - `post.md` = **registro del post**: fonti, licenze, didascalie (carosello e Reel), testo del **primo commento** da pubblicare a mano, ID Canva e Buffer, modifiche, sezione "Pubblicazione" (come e quando è uscito davvero).
 - **Regola dei nomi nuovi:** Buffer conserva il link, non una copia. Ogni file modificato si carica con un nome nuovo (es. `slide-01-cover2.jpg`, `reel-v3.mp4`) oppure con `?v=2` nel link (usato per le slide 6), e poi si aggiorna il post in Buffer.
 - Non si rinominano le cartelle dopo la creazione in Buffer. Se serve: copiare, verificare i link, aggiornare Buffer, solo dopo cancellare la vecchia cartella (fatto per il 001).
-- **Post pubblicati in anticipo** (011, 012): la cartella tiene la data prevista; la data reale è nel `post.md`.
+- **Post pubblicati in anticipo, a mano o spostati** (011, 012, Reel di Saadi, 007, 008, e dal 04/12 013–016 con il nuovo calendario): la cartella tiene la data prevista alla creazione; la data reale è nel `post.md` e nel registro qui sotto.
 - `LICENZE.md` nella radice: una riga per post, eccezioni accettate, fonti scartate.
 - `tools/` nel repository: `copertina.py`, `copertine_005_014.py` e `copertine_2026-12-02.py` (copertine), `tools/reel/` (generatore dei Reel, schede JSON, musiche). Vedi `claude/reel-e-copertine-historygram.md`.
+- `docs/` nel repository: copie di sola lettura dei documenti del progetto (il master è il documento del progetto).
 
 ## Fonti delle scansioni – note pratiche
 - Raggiungibili dallo spazio di lavoro di Claude: archive.org, iiif.wellcomecollection.org, e-rara.ch, loc.gov (API `?fo=json`, a volte "service unavailable": riprovare; immagini IIIF su tile.loc.gov), upload.wikimedia.org, raw.githubusercontent.com. NON raggiungibili: Gallica (403), nbn-resolving, Walters (403), handrit.is; l'API di Wikimedia Commons risponde spesso 429.
@@ -51,16 +53,24 @@ Aggiornato il 02/12/2026 (dopo la verifica indipendente e le correzioni). Docume
 - Versioni precedenti: DAHcVCKbZ68 (3:4, non pubblicabile via Buffer), DAHcVOehBwo (scartata).
 
 ## Strumento di pubblicazione
-- **Buffer gratuito.** Il limite di 10 post programmati è stato **raggiunto il 02/12/2026** (2 caroselli + 1 Reel al giorno con 4–5 giorni di scorta = 12–15 post). Da valutare **Essentials** (circa 5–6 $ al mese per canale): post illimitati e primo commento automatico.
+- **Buffer gratuito.** Al 04/12 mattina i programmati sono **7 su 10** (009, 010, 014, 013, Reel 013, 015, 016) più **4 bozze di Reel** da approvare (009, 014, 015, 016). Con le 4 approvazioni si arriva a 11: **le ultime vanno approvate dopo le 12:00 del 04/12** (quando esce il 009). Da valutare **Essentials** (circa 5–6 $ al mese per canale): post illimitati e primo commento automatico.
 - Cosa Claude può e non può fare in Buffer (verificato):
   - creare post e bozze, cambiare immagini, video e testi di un post esistente: sì;
+  - **cambiare data e ora di un post programmato senza cambiarne lo stato: sì** (`edit_post` con `customScheduled` e `dueAt`, fatto il 04/12 per 013–016);
+  - **spostare un post programmato in bozza: sì** (`saveToDraft`, fatto il 02/12 per 007 e 008);
+  - **cancellare un post: sì** (fatto il 04/12 per il Reel di Esiodo, su richiesta dell'utente);
   - **approvare una bozza (da bozza a programmato): no**, il sistema lo blocca. Le bozze le approva l'utente dall'app (coerente con la regola dei primi 30 giorni);
   - **primo commento automatico: no** sul piano gratuito ("First comment requires a paid plan") → lo pubblica l'utente a mano, testo nel `post.md`;
   - Reel: tipo `reel`, `shouldShareToFeed: true`, `thumbnailOffset` 1200–1500 ms; i file mp4 su GitHub raw funzionano (verificato il 01/12/2026 con Hávamál).
+- **Falsi errori anti-spam (dal 02/12/2026):** 005 (12:00) e 006 (17:30) segnati da Buffer come "Instagram flagged this post as potential spam. Please edit the content and try again." (stato "error", sentAt vuoto, email di Buffer "One of your updates failed to post"), ma **entrambi pubblicati regolarmente su Instagram** all'ora prevista. Il 005 era stato ripubblicato a mano dall'utente credendolo fallito: copia manuale rimossa, resta quella di Buffer.
+  - Regole: (1) dopo ogni uscita **controllare il profilo Instagram**, non l'email di Buffer; (2) **mai "Riprova" / "Pubblica ora"** su un post in errore (doppione); (3) i post in errore restano in Buffer (cancellarli di solito non tocca Instagram, ma non è verificato).
+  - Indicazione ufficiale di Buffer per questo errore (quando il post non esce davvero): non riprovare il post fallito, crearne uno nuovo cambiando didascalia, hashtag, link o immagine.
+- **Test di visibilità (03/12/2026):** il 02/12 alle 18:16 Columella aveva 4 visualizzazioni dopo 6 ore e Saadi 0 dopo 45 minuti (Reel di Hávamál: 131). Per capire se i post "segnalati" via Buffer hanno distribuzione ridotta, **007 e 008 sono stati pubblicati a mano** (14:24 e 17:00 del 03/12; Buffer li mostra come "sent" con ID nuovi, via network; le bozze originali restano e non vanno approvate). Confronto: visualizzazioni a 24 ore di 005 e 006 (via Buffer) contro 007 e 008 (a mano), lette dagli Insights di Instagram. Il Reel di Lindisfarne (03/12 21:00) è uscito da Buffer alle 21:07 **senza errore** (stato "sent").
+- **Pubblicazione a mano dall'app** (quando serve): Claude prepara i file (slide JPG o video mp4) e la didascalia; per i Reel l'audio è già nel video (non aggiungere musica di Instagram), lasciare "condividi nel feed", scegliere la copertina, pubblicare subito il primo commento. Prima si **toglie il post da Buffer** (bozza o cancellazione) per evitare doppioni. Distanziare i post di qualche ora. Per chi guarda il risultato è identico; differenze: testo alternativo da mettere a mano, **statistiche solo negli Insights di Instagram** (non in Buffer).
 - Alternative valutate: Metricool, Make (scartato), Meta Business Suite e API diretta (sconsigliate). Fase 2 possibile: tool su Samsung S10 Lite con l'API ufficiale (mai automazione dell'app Instagram).
 
 ## Post: registro sintetico (dettagli nei `post.md`)
-| N. | Uscita | Tema · cultura | Buffer ID | Stato al 02/12 (dopo le correzioni) |
+| N. | Uscita | Tema · cultura | Buffer ID | Stato al 04/12 mattina |
 |---|---|---|---|---|
 | 001 | 30/11 12:07 | Catone, comprare un podere · Roma | 6b0c9b87ccd88670283146b1 | pubblicato |
 | 002 | 30/11 13:23 | Confucio, "non lo so" · Cina | 6b0ca25829c771e720e04d81 | pubblicato (anticipato) |
@@ -68,49 +78,53 @@ Aggiornato il 02/12/2026 (dopo la verifica indipendente e le correzioni). Docume
 | 012 | 30/11 13:26 | Luqman, leone e tori · mondo arabo | 6b0d10d5f3fb620256a157f2 | pubblicato (anticipato) |
 | 003 | 01/12 12:00 | Regimen Salernitanum, salvia · Salerno | 6b0ca25929c771e720e04e3a | pubblicato con copertina nuova |
 | 004 | 01/12 17:30 | Hávamál 77 · norreno | 6b0ca2593e3c740122eee683 | pubblicato con copertina nuova (`-cover2`, strofa 77) |
-| 005 | 02/12 12:00 | Columella, cane bianco e nero · Roma | 6b0ca25a7409e3e862b78998 | programmato, copertina nuova |
-| 006 | 02/12 17:30 | Saadi, Bani Adam · Persia | 6b0ca25a29c771e720e04e7d | programmato, copertina nuova |
-| 007 | 03/12 12:00 | Cronaca anglosassone 793 · Inghilterra | 6b0d0790f861a56d875be612 | programmato; slide 4 `-v2` e didascalia "first major" |
-| 008 | 03/12 17:30 | Hyakunin isshu 1, Tenji · Giappone | 6b0d0790f3fb6202569e17c6 | programmato; copertina `-cover4` (gancio "A classic Japanese anthology"), slide 2 `-v2` ("c. 1835–36") |
+| 005 | 02/12 12:00 | Columella, cane bianco e nero · Roma | 6b0ca25a7409e3e862b78998 | **pubblicato da Buffer**; in Buffer stato "error" (falso errore spam); copia manuale rimossa |
+| 006 | 02/12 17:30 | Saadi, Bani Adam · Persia | 6b0ca25a29c771e720e04e7d | **pubblicato da Buffer**; in Buffer stato "error" (falso errore spam) |
+| 007 | 03/12 14:24 | Cronaca anglosassone 793 · Inghilterra | 6b0d0790f861a56d875be612 | **pubblicato a mano** (test); la vecchia bozza Buffer resta: non approvarla |
+| 008 | 03/12 17:00 | Hyakunin isshu 1, Tenji · Giappone | 6b0d0790f3fb6202569e17c6 | **pubblicato a mano** (test); la vecchia bozza Buffer resta: non approvarla |
 | 009 | 04/12 12:00 | Hitopadesha, lo sciocco · India | 6b0d0791fdca5b489436c68d | programmato, copertina nuova |
-| 010 | 04/12 17:30 | Esiodo, Pleiadi · Grecia | 6b0d07913e3c7401221bc8c5 | programmato; copertina `-cover2` "Long before apps", slide 2 `-v2` (greco), didascalia aggiornata |
-| 014 | 05/12 12:00 | Cicerone, De officiis 2.77 · Roma | 6b0e82f2dc7b624937aee911 | programmato, copertina nuova |
-| 013 | 05/12 17:30 | Ippocrate / Semmelweis · Grecia | 6b0e8086573fd523b5128cc9 | programmato; slide 2 `-v2` (greco), slide 5 `-v2` ("about tenfold") |
-| 015 | 06/12 12:00 | Gerard, oche dalle conchiglie · Inghilterra | 6b0fd26b88d9be09f5d54548 | **bozza da approvare**; slide 2, 4, 5 `-v2` |
-| 016 | 06/12 17:30 | Leone Africano, libri di Timbuctù · Mali | 6b0fd26c841a104dfb2d4eeb | **bozza da approvare**; copertina `-cover3` (senza righe offensive, etichetta 1526) (dubbio residuo: slide 2) |
+| 010 | 04/12 17:30 | Esiodo, Pleiadi · Grecia | 6b0d07913e3c7401221bc8c5 | programmato; copertina `-cover2`, slide 2 `-v2` (greco) |
+| 014 | **05/12 16:00** | Cicerone, De officiis 2.77 · Roma | 6b0e82f2dc7b624937aee911 | programmato (spostato dal 05/12 12:00) |
+| 013 | **06/12 16:00** | Ippocrate / Semmelweis · Grecia | 6b0e8086573fd523b5128cc9 | programmato (spostato dal 05/12 17:30) |
+| 015 | **07/12 16:00** | Gerard, oche dalle conchiglie · Inghilterra | 6b0fd26b88d9be09f5d54548 | programmato (spostato dal 06/12 12:00) |
+| 016 | **08/12 16:00** | Leone Africano, libri di Timbuctù · Mali | 6b0fd26c841a104dfb2d4eeb | programmato (spostato dal 06/12 17:30) |
 
-### Reel (uno al giorno, 21:00)
+### Reel (uno al giorno, 21:00; dal 05/12 sempre sul post del giorno)
 | Giorno | Reel | Durata | Buffer ID | Stato |
 |---|---|---|---|---|
 | 01/12 | Hávamál 77 (`reel-v2.mp4`) | 21,6 s | 6b0edd881724cfd3a9d66023 | pubblicato alle 21:02 |
-| 02/12 | Saadi (`reel-v4.mp4`) | 31,2 s | 6b0f3fddc2cc749a77a071ab | programmato |
-| 03/12 | Draghi su Lindisfarne (`reel-v4.mp4`) | 31,2 s | 6b0eecfedadbfb8ee9229b0d | programmato |
-| 04/12 | Esiodo, Pleiadi (`reel-v2.mp4`) | 28,8 s | 6b0fd26af9cba2d54a8a11f5 | **bozza da approvare** |
-| 05/12 | Ippocrate / Semmelweis (`reel-v2.mp4`) | 31,2 s | 6b0fd26b137ce17cbbbf8b1e | **bozza da approvare** |
+| 02/12 | Saadi (`reel-v4.mp4`) | 31,2 s | (cancellato da Buffer) | **pubblicato a mano dall'utente alle 19:57** |
+| 03/12 | Draghi su Lindisfarne (`reel-v4.mp4`) | 31,2 s | 6b0eecfedadbfb8ee9229b0d | pubblicato da Buffer alle 21:07, senza errore |
+| 04/12 | **Hitopadesha** (`reel.mp4`) | 26,4 s | 6b1230e3a1170022f5b727e3 | **bozza da approvare** (sostituisce Esiodo, cancellato su richiesta dell'utente) |
+| 05/12 | **Cicerone** (`reel-v2.mp4`) | 31,2 s | 6b123715bc85def9b1a4fbd1 | bozza da approvare |
+| 06/12 | Ippocrate / Semmelweis (`reel-v2.mp4`) | 31,2 s | 6b0fd26b137ce17cbbbf8b1e | programmato (spostato dal 05/12) |
+| 07/12 | **Gerard** (`reel.mp4`) | 31,2 s | 6b1235dc2171fcbd6b0839a1 | bozza da approvare |
+| 08/12 | **Leone Africano** (`reel.mp4`) | 31,2 s | 6b1235ddbc85def9b1a499b4 | bozza da approvare |
 
-- 01/12 sera: il Reel di Saadi v2 (6b0edff492546ad156a1723b) è uscito per errore alle 22:44; l'utente lo ha cancellato da Instagram e ha duplicato il post. In Buffer restano **due bozze duplicate senza data** dello stesso Reel (6b0f483e9e0adb4dceb98bea, 6b0f46c1b6fe6d9f77ccf47a): da cancellare (le cancella l'utente).
-- **Limite raggiunto:** con 10 post programmati, le bozze 015, 016 e i Reel del 4 e 5/12 si possono approvare solo quando escono i post del 2/12 (un posto libero per ogni post uscito).
-- Rotazione rispettata: nessuna cultura o tema consecutivo nei caroselli.
+- 04/12: Reel di Esiodo (6b0fd26af9cba2d54a8a11f5) cancellato da Buffer su richiesta dell'utente; il video `reel-v2.mp4` resta nella cartella 010 (riutilizzabile).
+- 01/12 sera: il Reel di Saadi v2 (6b0edff492546ad156a1723b) è uscito per errore alle 22:44; l'utente lo ha cancellato da Instagram e ha duplicato il post. Le due bozze duplicate senza data (6b0f483e9e0adb4dceb98bea, 6b0f46c1b6fe6d9f77ccf47a) erano da cancellare (le cancella l'utente; da verificare se fatto).
+- **Scorta:** caroselli e Reel pronti fino all'08/12 sera; dal 09/12 non c'è niente (serve un post + Reel al giorno).
+- Rotazione rispettata: nessuna cultura consecutiva nei caroselli (per questo il 05/12 esce Cicerone e il 06/12 Ippocrate, dopo Esiodo del 04/12).
 
 ### Lancio della pagina con 4 post (30/11/2026)
 - L'utente ha pubblicato in anticipo 002, 011 e 012 oltre al 001, per non avere un profilo con un solo post. Erasmo e Luqman non vanno riproposti. I "primi 30 giorni" partono dal 30/11/2026.
 - Regola: l'anticipo di un post è una scelta dell'utente; Claude non anticipa di sua iniziativa, ma aggiorna `post.md`, questo documento e la scorta.
 
 ## Flusso
-1. **Redattore** (Claude): sceglie lo stralcio, scrive carosello e didascalie secondo la guida di stile, prepara le slide 2–6 in Canva, la copertina con `tools/copertina.py` e, per il post più forte del giorno, il **Reel** con `tools/reel/reel_engine.py`; carica tutto su GitHub.
+1. **Redattore** (Claude): sceglie lo stralcio, scrive carosello e didascalie secondo la guida di stile, prepara le slide 2–6 in Canva, la copertina con `tools/copertina.py` e il **Reel dello stesso post** con `tools/reel/reel_engine.py`; carica tutto su GitHub.
 2. **Verifica**: agenti di controllo (sotto), compreso il controllo che la riga evidenziata in copertina e nel Reel sia il passo tradotto.
-3. **Buffer**: carosello e Reel come bozze già datate (primi 30 giorni), con i link raw di GitHub.
+3. **Buffer**: carosello (16:00) e Reel (21:00) come bozze già datate (primi 30 giorni), con i link raw di GitHub.
 4. **Utente**: approva le bozze dall'app; pubblica a mano il **primo commento** sotto ogni Reel (testo nel `post.md`), e se vuole lo fissa in alto.
-5. Instagram: pubblicazione all'orario previsto.
+5. Instagram: pubblicazione all'orario previsto. Controllo sul profilo (non sull'email di Buffer).
 
 ## Frequenza, orari e anticipo
-- **2 caroselli al giorno alle 12:00 e alle 17:30 + 1 Reel alle 21:00** (Roma). Obiettivo di 3–4 caroselli al giorno rimandato.
-- Scorta: **4–5 giorni di post pronti**; ogni giorno si preparano i post del giorno che chiude la finestra.
+- **Dal 05/12/2026 (decisione dell'utente del 04/12): 1 carosello al giorno alle 16:00 + il Reel dello stesso post alle 21:00** (Roma). Fino al 04/12: 2 caroselli (12:00 e 17:30) + 1 Reel alle 21:00. Obiettivo di 3–4 caroselli al giorno rimandato.
+- Scorta: **4–5 giorni di post pronti**; ogni giorno si prepara il post (con Reel) del giorno che chiude la finestra.
 
 ## Agenti di verifica
 Tre ruoli, in contesti separati; i verificatori vedono solo il post finito.
 1. **Redattore**: stralcio, carosello, fonti.
-2. **Verificatore dei fatti**: ogni affermazione cercata nella fonte digitalizzata con link (verificata / non verificata / errata); controlla che la slide 2 corrisponda alla scansione e che **la riga evidenziata in copertina e nel Reel sia il passo tradotto**.
+2. **Verificatore dei fatti**: ogni affermazione cercata nella fonte digitalizzata con link (verificata / non verificata / errata); controlla che la slide 2 corrisponda alla scansione e che **la riga evidenziata in copertina e nel Reel sia il passo tradotto** (ritagliando i rettangoli della scheda JSON e leggendo le parole).
 3. **Revisore delle regole**: checklist (ok / dubbio / violazione).
 
 ### Checklist del revisore
@@ -120,21 +134,22 @@ Tre ruoli, in contesti separati; i verificatori vedono solo il post finito.
 - Immagine: licenza libera verificata e fonte citata; niente biblioteche statali italiane; la slide 2 contiene la scansione reale.
 - Formato e link: JPG 4:5, Reel 9:16; link raw di GitHub.
 - Nudità: sempre dubbio; mai nei post sponsorizzati.
-- Contenuti sensibili nei testi antichi (anche nelle righe vicine visibili nella scansione): violazione, o dubbio se esclusi con il ritaglio (es. 016).
+- Contenuti sensibili nei testi antichi (anche nelle righe vicine visibili nella scansione o nel Reel): violazione, o dubbio se esclusi con il ritaglio (es. 016).
 - Stile: rispetta la guida di stile.
 
 ## Regola di validazione
-- **Dal 30/11 al 29/12/2026: tutti i post e i Reel si creano in bozza** in Buffer, anche con verdetto positivo, e **li programma solo l'utente** (approvandoli dall'app). Claude può modificare un post già programmato (immagini, video, testo) senza cambiarne lo stato. Gli scartati restano scartati.
+- **Dal 30/11 al 29/12/2026: tutti i post e i Reel si creano in bozza** in Buffer, anche con verdetto positivo, e **li programma solo l'utente** (approvandoli dall'app). Claude può modificare un post già programmato (immagini, video, testo, data e ora) senza cambiarne lo stato, e spostarlo in bozza quando l'utente decide di pubblicarlo a mano. Gli scartati restano scartati.
 - Dopo: in coda se tutto è verificato e ok; bozza se c'è un "non verificata" o un "dubbio"; scartato (cartella `scartati/`, con il motivo) se c'è un "errata" o una "violazione". Nel dubbio, sempre bozza.
 
 ## Meccanismo di apprendimento
 Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del progetto. Guida di stile letta a ogni esecuzione; `post.md` come registro; revisione settimanale (attività pianificata) che propone modifiche; le modifiche entrano solo con l'approvazione dell'utente.
 
 ## Da verificare
-- Cosa fa Buffer con una bozza datata non approvata all'ora di uscita (atteso: resta ferma).
 - Cosa succede approvando una bozza quando i programmati sono già 10 (atteso: errore).
 - Se l'attività pianificata riesce a fare da sola tutto il flusso (Canva, copertina, Reel, GitHub, Buffer).
-- Verificati: le bozze non contano nel limite (30/11); carosello 4:5 e Reel via Buffer su account Creator (30/11 e 01/12); primo commento solo a pagamento (01/12); Claude non può approvare le bozze (01/12).
+- Esito del test di visibilità (005/006 via Buffer vs 007/008 a mano, a 24 ore).
+- Se cancellare in Buffer un post in stato "error" ma uscito su Instagram tocca il post su Instagram.
+- Verificati: le bozze non contano nel limite (30/11); carosello 4:5 e Reel via Buffer su account Creator (30/11 e 01/12); primo commento solo a pagamento (01/12); Claude non può approvare le bozze (01/12); l'errore "potential spam" di Buffer non significa che il post non sia uscito (02/12, 005 e 006); i post in errore non contano tra i programmati (02/12); Claude può spostare un programmato in bozza (02/12); un Reel da Buffer (Lindisfarne, 03/12) è uscito senza falso errore; Claude può cambiare data e ora di un programmato senza toccarne lo stato (04/12).
 
 ## Decisioni prese
 - 29/11: guida di stile v1, firma "Traduzione: Dusty Folios", profilo Creator, stile leggero, orari 12:00 e 17:30, scorta 4–5 giorni, Buffer gratuito, GitHub come archivio, modello Canva 4:5 v3.
@@ -155,14 +170,25 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
   - guida di stile v1.5 (pulizia delle regole contraddittorie);
   - proposte approvate: 013 didascalia del Reel riscritta, […] nella frase 2 del Reel (`reel-v2.mp4`), "about tenfold" nella slide 5; 015 slide 2 con "when it is perfectly formed", "a famous English herbal", "their nests were never seen in Britain", riga 🏛 con l'edizione; 008 gancio e didascalia senza superlativo (`-cover4`), "c. 1835–36" nel credito;
   - 016: etichetta "1526" (data del testo), gancio con "c. 1510" (anno della visita) → `-cover3`;
-  - generatore dei Reel: `words()` non conta più la punteggiatura isolata (es. la virgola dopo "[…],"), che aggiungeva una battuta.
+  - generatore dei Reel: `words()` non conta più la punteggiatura isolata (es. la virgola dopo "[…],"), che aggiungeva una battuta;
+  - 005: falso errore spam in Buffer; l'utente ha tolto la copia manuale e tiene quella di Buffer;
+  - Reel di Saadi: tolto da Buffer e pubblicato a mano dall'utente alle 19:57;
+  - test di visibilità: 007 e 008 pubblicati a mano il 03/12 (Claude li ha spostati in bozza su Buffer).
+- 03/12: l'utente ha approvato 015, 016 e i Reel del 4 e 5/12.
+- 04/12 (richieste dell'utente):
+  - il Reel di oggi è su **Hitopadesha** (009); il Reel di Esiodo delle 21:00 è stato **cancellato** da Buffer;
+  - **da sabato 05/12: un post al giorno alle 16:00 e il suo Reel alle 21:00**. Calendario rifatto: 05/12 Cicerone, 06/12 Ippocrate, 07/12 Gerard, 08/12 Leone Africano (ordine scelto da Claude per la rotazione: niente due post greci di seguito);
+  - creati i Reel mancanti (009, 014, 015, 016), tutti in bozza; verifica indipendente: 1 errore nel Reel di Cicerone (frase 2 senza "in principibus et"), corretto in `reel-v2.mp4` prima della bozza;
+  - generatore: inquadrature per riga facoltative (`line_cams`, `travel`) per i gruppi che vanno a capo su righe lontane.
 
 ## Decisioni aperte
-- 016: la slide 2 lascia leggibile "molte schiave & schiavi" (tema sensibile, non termine offensivo): decisione dell'utente.
-- Punti minori della verifica non ancora corretti: tagli segnati con "…" invece di […] (005, 007, 015, 016); etichetta di 007 senza luogo; credito della slide 2 di 014 senza licenza; gancio di 009 che dà già la risposta; affermazione su Obama nel 006 con una sola fonte.
-- Passaggio a Buffer **Essentials** (limite di 10 raggiunto; darebbe anche il primo commento automatico).
+- Esito del test di visibilità → decidere se continuare con Buffer, pubblicare a mano o passare a un altro strumento.
+- Proposte della verifica del 04/12 (non applicate, da decidere): (1) contrasto delle traduzioni nel Reel, che stanno sulla pergamena ancora chiara (anticipare la sfumatura da y 930 a ~800 o mettere un'ombra dietro il testo; cambierebbe l'aspetto di tutti i Reel); (2) il gancio appare pieno nel fotogramma 0, sparisce per ~0,2 s e torna in dissolvenza: nel loop si vede uno sfarfallio; (3) "Send this to someone who needs it." configurabile per Reel (stona sotto alcune domande); (4) "Rome" nell'etichetta di Cicerone indica la civiltà, non il luogo di scrittura.
+- Punti minori della verifica del 02/12 non ancora corretti: tagli segnati con "…" invece di […] (005, 007, 015, 016); etichetta di 007 senza luogo; credito della slide 2 di 014 senza licenza; gancio di 009 che dà già la risposta; affermazione su Obama nel 006 con una sola fonte.
+- Passaggio a Buffer **Essentials** (darebbe post illimitati e primo commento automatico).
+- Post 005 e 006 in stato "error" su Buffer: lasciarli o cancellarli.
 - Creazione delle attività pianificate (giornaliera e revisione settimanale).
-- Durata dei Reel: confronto tra Hávamál (21,6 s) e i Reel da 29–31 s dopo 5–6 Reel per tipo (tempo medio di visione e percentuale vista in Buffer).
+- Durata dei Reel: confronto tra Reel corti (Hávamál 21,6 s, Hitopadesha 26,4 s) e quelli da 29–31 s dopo 5–6 Reel per tipo (tempo medio di visione e percentuale vista: Buffer per i Reel pubblicati da Buffer, Insights di Instagram per quelli a mano).
+- Musica per l'India: per ora "mito" (il generatore usa sempre la "mito"); una variante indiana non è mai stata chiesta.
 - **Catena di Reel** con "Link a reel" (a mano dall'app): da valutare quando ci saranno almeno una decina di Reel.
-- Cancellazione delle due bozze duplicate del Reel di Saadi (utente).
-- Approvazione di 015, 016 e dei Reel del 4 e 5/12 (utente, quando si libera spazio).
+- Preparare post e Reel dal 09/12 in poi.
