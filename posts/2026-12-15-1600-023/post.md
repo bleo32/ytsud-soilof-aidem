@@ -31,7 +31,7 @@ Quella notte le scosse furono così forti che Plinio e la madre uscirono nel cor
 ⚖️ Public Domain Mark 1.0
 ✍️ Traduzione: Dusty Folios
 
-#vesuvius #pompeii #campiflegrei #oldbooks #historyfacts
+#vesuvius #pompeii #plinytheyounger #campiflegrei #volcanoes
 
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
@@ -58,9 +58,14 @@ Plinio il Giovane era a Miseno: in Campania le scosse non erano una novità, fin
 ⚖️ Public Domain Mark 1.0
 ✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
 
-#vesuvius #pompeii #campiflegrei #oldbooks #historyfacts
+#vesuvius #pompeii #earthquakes #romanhistory #naples
 
 Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Vesuvius carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Vesuvio in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #vesuvius #pompeii #plinytheyounger #campiflegrei #volcanoes
+- Reel: #vesuvius #pompeii #earthquakes #romanhistory #naples

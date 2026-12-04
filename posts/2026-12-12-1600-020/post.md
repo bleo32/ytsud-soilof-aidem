@@ -33,7 +33,7 @@ La cioccolata da bere era arrivata in Spagna dal Messico ed era diventata una mo
 ⚖️ Public domain (1636 printing)
 ✍️ Traduzione: Dusty Folios
 
-#chocolate #cacao #spanishhistory #oldbooks #historyfacts
+#chocolate #cacao #leonpinelo #historyoffood #spanishhistory
 
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
@@ -60,9 +60,14 @@ La cioccolata da bere era arrivata dal Messico e aveva conquistato Madrid. Medic
 ⚖️ Public domain (1636 printing)
 ✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
 
-#chocolate #cacao #spanishhistory #oldbooks #historyfacts
+#chocolate #cacao #chocolatehistory #foodhistory #rarebooks
 
 Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the chocolate carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su cioccolato in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #chocolate #cacao #leonpinelo #historyoffood #spanishhistory
+- Reel: #chocolate #cacao #chocolatehistory #foodhistory #rarebooks

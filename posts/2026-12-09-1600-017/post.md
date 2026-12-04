@@ -32,7 +32,7 @@ Bernardino Ramazzini studiò come ogni mestiere facesse ammalare, dai minatori a
 ⚖️ Public Domain Mark 1.0
 ✍️ Traduzione: Dusty Folios
 
-#ramazzini #historyofmedicine #deskjob #oldbooks #historyfacts
+#ramazzini #occupationalhealth #historyofmedicine #deskjob #italianhistory
 
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today we know
@@ -59,9 +59,14 @@ Bernardino Ramazzini, il professore che studiò le malattie di ogni mestiere, de
 ⚖️ Public Domain Mark 1.0
 ✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
 
-#ramazzini #historyofmedicine #deskjob #oldbooks #historyfacts
+#ramazzini #officelife #ergonomics #medicalhistory #rarebooks
 
 Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Ramazzini carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Ramazzini in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #ramazzini #occupationalhealth #historyofmedicine #deskjob #italianhistory
+- Reel: #ramazzini #officelife #ergonomics #medicalhistory #rarebooks

@@ -29,7 +29,7 @@ La moneta cadeva su un piattello, inclinava una leva e apriva una valvola; quand
 ⚖️ Public domain (1647 printing)
 ✍️ Traduzione: Dusty Folios
 
-#heroofalexandria #ancienttech #automation #oldbooks #historyfacts
+#heroofalexandria #vendingmachine #ancienttech #automation #historyofscience
 
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
@@ -56,9 +56,14 @@ Erone di Alessandria progettò un distributore d'acqua a moneta per i templi, co
 ⚖️ Public domain (1647 printing)
 ✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
 
-#heroofalexandria #ancienttech #automation #oldbooks #historyfacts
+#heroofalexandria #vendingmachine #ancientinventions #engineering #robotics
 
 Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Hero's coin machine carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su macchina a moneta di Erone in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #heroofalexandria #vendingmachine #ancienttech #automation #historyofscience
+- Reel: #heroofalexandria #vendingmachine #ancientinventions #engineering #robotics

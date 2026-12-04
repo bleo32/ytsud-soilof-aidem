@@ -26,7 +26,7 @@ John Gerard chiuse il suo Herball di quasi 1.400 pagine con questa “meraviglia
 ⚖️ Public Domain Mark 1.0
 ✍️ Modern English: Dusty Folios
 
-#barnaclegoose #naturalhistory #herbal #oldbooks #historyfacts
+#barnaclegoose #gerardsherbal #naturalhistory #elizabethan #rarebooks
 
 ## Slide
 1. Copertina `slide-01-cover.jpg` (riga evidenziata: "the shel gapeth open … onely by the bill")
@@ -56,3 +56,8 @@ Primo commento (da pubblicare a mano subito dopo l'uscita):
 > 📜 Full translation, context and sources: see the barnacle goose carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su oche e conchiglie in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #barnaclegoose #gerardsherbal #naturalhistory #elizabethan #rarebooks
+- Reel: #barnaclegoose #gerardsherbal #ornithology #folklore #weirdhistory

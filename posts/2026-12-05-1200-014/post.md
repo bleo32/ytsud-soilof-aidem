@@ -28,7 +28,7 @@ Lo scrisse nel 44 a.C., in un libro di consigli per il figlio. Questa copia fu s
 ⚖️ No known restrictions – free to use and reuse (Library of Congress)
 ✍️ Traduzione: Dusty Folios
 
-#cicero #ancientrome #latin #oldbooks #historyfacts
+#cicero #deofficiis #romanhistory #latinliterature #bookhistory
 
 ## Modifiche
 
@@ -46,3 +46,8 @@ Primo commento (da pubblicare a mano subito dopo l'uscita):
 > 📜 Full translation, context and sources: see the Cicero carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Cicerone in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #cicero #deofficiis #romanhistory #latinliterature #bookhistory
+- Reel: #cicero #deofficiis #ancientrome #classics #philosophy

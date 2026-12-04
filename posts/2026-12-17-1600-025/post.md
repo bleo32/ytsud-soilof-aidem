@@ -33,7 +33,7 @@ Nella stessa lettera dà a Lucilio uno strano consiglio per le feste: passare qu
 ⚖️ Public Domain Mark 1.0
 ✍️ Traduzione: Dusty Folios
 
-#seneca #saturnalia #ancientrome #oldbooks #historyfacts
+#seneca #saturnalia #ancientrome #stoicism #december
 
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
@@ -60,9 +60,14 @@ In questo giorno, nell'antica Roma, cominciavano i Saturnali: regali, banchetti 
 ⚖️ Public Domain Mark 1.0
 ✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
 
-#seneca #saturnalia #ancientrome #oldbooks #historyfacts
+#seneca #saturnalia #stoicism #holidayseason #ancientwisdom
 
 Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Seneca and the Saturnalia carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Seneca e i Saturnali in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #seneca #saturnalia #ancientrome #stoicism #december
+- Reel: #seneca #saturnalia #stoicism #holidayseason #ancientwisdom

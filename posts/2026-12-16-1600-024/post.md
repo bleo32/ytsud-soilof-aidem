@@ -30,7 +30,7 @@ Ari il Saggio racconta anche che, all'arrivo dei norreni, sull'isola vivevano mo
 ⚖️ Public domain (1891 printing)
 ✍️ Traduzione: Dusty Folios
 
-#iceland #vikings #forests #oldbooks #historyfacts
+#islendingabok #iceland #vikings #forests #deforestation
 
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
@@ -57,9 +57,14 @@ Oggi i boschi coprono circa il 2% dell'isola, e gli islandesi li stanno ripianta
 ⚖️ Public domain (1891 printing)
 ✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
 
-#iceland #vikings #forests #oldbooks #historyfacts
+#islendingabok #iceland #reforestation #oldnorse #medievalhistory
 
 Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Iceland's lost forests carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su foreste perdute d'Islanda in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #islendingabok #iceland #vikings #forests #deforestation
+- Reel: #islendingabok #iceland #reforestation #oldnorse #medievalhistory

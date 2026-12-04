@@ -43,3 +43,8 @@ Primo commento (da pubblicare a mano subito dopo l'uscita):
 > 📜 Full translation, context and sources: see the Hitopadesha carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Hitopadesha in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Reel: #hitopadesha #sanskrit #ancientindia #fables #ancientwisdom
+- Il carosello era già uscito il 04/12 alle 12:00 con i vecchi hashtag (lasciati così).

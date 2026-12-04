@@ -28,7 +28,7 @@ Più di 2.000 anni dopo, Ignaz Semmelweis scoprì cosa diffondeva la febbre nei 
 ⚖️ Public Domain Mark 1.0
 ✍️ Traduzione: Dusty Folios
 
-#hippocrates #historyofmedicine #semmelweis #oldbooks #historyfacts
+#hippocrates #semmelweis #historyofmedicine #ancientgreece #handwashing
 
 ## Modifiche
 
@@ -48,7 +48,7 @@ Un medico greco seguì il suo caso giorno per giorno intorno al 400 a.C. Era pro
 ⚖️ Public Domain Mark 1.0
 ✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
 
-#hippocrates #historyofmedicine #semmelweis #oldbooks #historyfacts
+#hippocrates #semmelweis #medicalhistory #greekmedicine #historyofscience
 
 ### Primo commento (da pubblicare a mano)
 📜 Full translation, context and sources: see the Semmelweis carousel on @dusty.folios
@@ -68,3 +68,8 @@ Un medico greco seguì il suo caso giorno per giorno intorno al 400 a.C. Era pro
 
 ## Nuovo calendario (04/12/2026)
 - Decisione dell'utente: da sabato 05/12 un post al giorno alle 16:00 + il suo Reel alle 21:00. Carosello spostato al **06/12/2026 16:00** e Reel (`reel-v2.mp4`, 6b0fd26b137ce17cbbbf8b1e) al **06/12/2026 21:00** (entrambi restano programmati). Ordine scelto per non avere due post greci di seguito (Esiodo il 04/12, Cicerone il 05/12).
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #hippocrates #semmelweis #historyofmedicine #ancientgreece #handwashing
+- Reel: #hippocrates #semmelweis #medicalhistory #greekmedicine #historyofscience

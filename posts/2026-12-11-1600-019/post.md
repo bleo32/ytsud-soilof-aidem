@@ -28,7 +28,7 @@ Agricola riportò per intero i loro argomenti prima di difendere le miniere come
 ⚖️ Public domain (Biodiversity Heritage Library)
 ✍️ Traduzione: Dusty Folios
 
-#agricola #mining #environment #oldbooks #historyfacts
+#agricola #deremetallica #mining #environment #renaissance
 
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
@@ -55,9 +55,14 @@ Agricola li citò per intero: campi rovinati, boschi abbattuti, fiumi avvelenati
 ⚖️ Public domain (Biodiversity Heritage Library)
 ✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
 
-#agricola #mining #environment #oldbooks #historyfacts
+#agricola #deremetallica #deepseamining #historyofscience #earlyprintedbooks
 
 Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Agricola mining carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Agricola e le miniere in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #agricola #deremetallica #mining #environment #renaissance
+- Reel: #agricola #deremetallica #deepseamining #historyofscience #earlyprintedbooks

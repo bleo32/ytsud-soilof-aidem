@@ -32,7 +32,7 @@ Thomas Tusser scrisse i suoi consigli in rima perché i contadini li ricordasser
 ⚖️ Public domain (1878 printing)
 ✍️ Modern English: Dusty Folios
 
-#christmas #tudorhistory #proverbs #oldbooks #historyfacts
+#christmas #thomastusser #tudorhistory #proverbs #farminghistory
 
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. then & now
@@ -59,9 +59,14 @@ Thomas Tusser mise in rima i consigli per i contadini, e un verso sul Natale non
 ⚖️ Public domain (1878 printing)
 ✍️ Modern English: Dusty Folios · 🎵 Music: Dusty Folios
 
-#christmas #tudorhistory #proverbs #oldbooks #historyfacts
+#christmas #thomastusser #christmastraditions #tudorengland #oldbooks
 
 Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Tusser carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Tusser in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #christmas #thomastusser #tudorhistory #proverbs #farminghistory
+- Reel: #christmas #thomastusser #christmastraditions #tudorengland #oldbooks

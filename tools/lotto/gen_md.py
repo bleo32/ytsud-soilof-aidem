@@ -40,7 +40,7 @@ NOTES = {
 def caption(p):
     return '\n'.join([p['cap_en'],'—',p['cap_it'],'',*p['src_lines'],p['sign'],'',p['tags']])
 def rcaption(p):
-    return '\n'.join([p['rcap_en'],'Send this to someone who needs it.','—',p['rcap_it'],'',*p['src_lines'],p['sign']+' · 🎵 Music: Dusty Folios','',p['tags']])
+    return '\n'.join([p['rcap_en'],'Send this to someone who needs it.','—',p['rcap_it'],'',*p['src_lines'],p['sign']+' · 🎵 Music: Dusty Folios','',p.get('reel_tags',p['tags'])])
 def folder(p): return [x for x in os.listdir(ROOT) if x.startswith(p['date']+'-1600-'+p['num'])][0]
 
 FIXES = {

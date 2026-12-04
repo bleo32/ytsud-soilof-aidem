@@ -25,7 +25,7 @@ Le Opere e i giorni di Esiodo, scritte intorno al 700 a.C., trasformano il cielo
 ⚖️ Public Domain Mark 1.0
 ✍️ Traduzione: Dusty Folios
 
-#hesiod #pleiades #ancientgreece #oldbooks #historyfacts
+#hesiod #pleiades #ancientgreece #nightsky #rarebooks
 
 ## Modifiche
 - 30/11/2026: su richiesta dell'utente, domanda finale (slide 6) resa più "viscerale" per spingere i commenti: "When did you last really look at the night sky?" (prima: "Can you find the Pleiades in the night sky?"). Link della slide 6 in Buffer con `?v=2`.
@@ -78,3 +78,8 @@ Esiodo, intorno al 700 a.C.: quando sorgono le Pleiadi si miete, quando tramonta
 
 ## Reel cancellato (04/12/2026)
 - Su richiesta dell'utente il Reel di Esiodo (`reel-v2.mp4`, Buffer 6b0fd26af9cba2d54a8a11f5, previsto il 04/12 alle 21:00) è stato cancellato da Buffer; al suo posto esce il Reel di Hitopadesha (009). Il video resta nella cartella.
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #hesiod #pleiades #ancientgreece #nightsky #rarebooks
+- Il Reel di Esiodo era stato cancellato da Buffer: le sue didascalie sopra restano con i vecchi hashtag.

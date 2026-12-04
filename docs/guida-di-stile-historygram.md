@@ -1,6 +1,6 @@
 # Historygram – guida di stile
 
-Versione 1.6 · approvata dall'utente il 04/12/2026 · manuale tecnico di copertine, Reel e musiche: `claude/reel-e-copertine-historygram.md`
+Versione 1.7 · approvata dall'utente il 04/12/2026 · manuale tecnico di copertine, Reel e musiche: `claude/reel-e-copertine-historygram.md`
 Questa guida viene letta dal redattore a ogni esecuzione e dal revisore delle regole (voce "Stile" della checklist). Si modifica solo con l'approvazione dell'utente (vedi "Registro delle modifiche" in fondo).
 
 ---
@@ -40,9 +40,27 @@ Ordine (deciso il 29/11/2026): **prima inglese, poi italiano**, perché il pubbl
 2. 2-3 frasi che aggiungono un dettaglio non presente nelle slide.
 3. Separatore `—` e la versione italiana degli stessi contenuti.
 4. Blocco fonti (formato al punto 6).
-5. 3-5 hashtag specifici.
+5. 5 hashtag mirati, scelti con le regole della sezione 3b.
 
 Emoji: nessuna nelle slide. Nella didascalia al massimo 2, **oltre ai simboli fissi del blocco fonti** (📜 🏛 ⚖️ ✍️ e, nei Reel, 🎵), che non contano.
+
+## 3b. Hashtag (deciso il 04/12/2026)
+
+L'utente ha chiesto di cambiare gli hashtag dopo i falsi errori "potential spam" di Buffer (005, 006, 009). Instagram dal dicembre 2025 accetta **al massimo 5 hashtag** per post e consiglia pochi hashtag mirati invece di tanti generici; gli hashtag servono soprattutto a classificare il post, la ricerca legge anche didascalia e bio.
+
+- **Quanti:** 5 per carosello e 5 per Reel (mai più di 5, mai meno di 3), tutti in fondo alla didascalia.
+- **Composizione del set**, nell'ordine:
+  1. **2 specifici** del post: autore, opera o soggetto (#hesiod #pleiades, #ibnkhaldun #muqaddimah);
+  2. **1 di cultura o epoca** (#ancientgreece, #tudorhistory, #islamichistory);
+  3. **1 di tema o di attualità** (#nightsky, #deepseamining, #handwashing);
+  4. **1 di comunità** dalla lista a rotazione: #rarebooks, #bookhistory, #manuscripts, #earlyprintedbooks, #historyofscience, #ancientwisdom, #medievalhistory, #weirdhistory, #historyhumor, #oldbooks, #historyfacts.
+- **Niente hashtag fissi:** nessun hashtag in tutti i post; #oldbooks e #historyfacts (prima sempre presenti) sono solo nella lista a rotazione.
+- **Carosello e Reel dello stesso giorno** condividono al massimo 3 hashtag (di solito i 2 specifici); gli altri cambiano.
+- **Il tag di comunità non si ripete due giorni di fila** e lo stesso set non si ripete mai.
+- **Vietati** i generici e da "spam": #explore, #explorepage, #reels, #viral, #fyp, #instagood, #trending, #history, #books, #follow, #likeforlike.
+- Hashtag in inglese, minuscolo, senza accenti (#islendingabok); niente hashtag politici o religiosi di schieramento.
+- **Controllo automatico:** `python3 tools/lotto/check_hashtags.py` (repository) verifica numero, vietati, tag fissi, sovrapposizione carosello/Reel e tag di comunità in giorni consecutivi. I testi del lotto hanno i campi `tags` (carosello) e `reel_tags` (Reel) in `posts_data.py`.
+- Effetto sui falsi errori di Buffer: è un'ipotesi da verificare; si confrontano gli errori dal 05/12 in poi.
 
 ## 4. Regole di traduzione
 
@@ -151,7 +169,7 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 > ⚖️ [licenza dell'immagine scelta]
 > ✍️ Traduzione: Dusty Folios
 >
-> #ancientrome #latin #cato #historyfacts #oldbooks
+> #cato #deagricultura #ancientrome #realestate #rarebooks
 
 ## 11. Copertina del carosello (slide 1) – deciso il 01/12/2026
 
@@ -193,7 +211,7 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
   - Giappone e Cina sono ancora tracce fisse da 19,2 s: prima del primo Reel giapponese o cinese vanno portate nel generatore (vedi il manuale tecnico, sezione 3).
   - Scartate dall'utente: lo-fi (anche con melodia; il fruscio da vinile era sgradevole) ed "epico nordico".
 - **Primo commento (deciso il 01/12/2026):** nel Reel resta "Send this to someone who needs it."; il rimando al carosello va nel primo commento, che **l'utente pubblica a mano** dopo ogni Reel (il commento automatico di Buffer richiede il piano a pagamento). Claude prepara il testo insieme al Reel: "📜 Full translation, context and sources: see the <tema> carousel on @dusty.folios / — / 📜 Traduzione completa, contesto e fonti nel carosello su <tema> in @dusty.folios". Da rivalutare il piano Essentials di Buffer quando il limite dei 10 post programmati diventa un problema.
-- **Didascalia del Reel:** come quella del carosello (EN poi IT, fonti, 3-5 hashtag), con "Send this to someone who needs it." e "🎵 Music: Dusty Folios" nel blocco fonti.
+- **Didascalia del Reel:** come quella del carosello (EN poi IT, fonti, 5 hashtag diversi da quelli del carosello secondo la sezione 3b), con "Send this to someone who needs it." e "🎵 Music: Dusty Folios" nel blocco fonti.
 - Script e tracce: `tools/reel/` nel repository GitHub. File del post: `posts/<cartella del post>/reel.mp4` (nuove versioni con nome nuovo, es. `reel-v2.mp4`).
 
 ---
@@ -209,3 +227,4 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 | 1.4 | 01/12/2026 (sera) | Sezione 12: durata dei Reel calcolata dal testo (a battute intere, 25–32 s, lunghezze massime dei testi), apertura dinamica (zoom immediato e lampo d'oro), test della durata, primo commento con il rimando al carosello pubblicato a mano dall'utente | sì, 01/12/2026 |
 | 1.5 | 02/12/2026 | Pulizia dopo la verifica indipendente: emoji del blocco fonti escluse dal conteggio; link solo nel post.md; formato del blocco fonti con edizione e biblioteca; "Modern English" e "🎵 Music"; etichette della slide 5; regola dei tagli con […]; data del testo nell'etichetta di copertina e Reel; controllo delle righe vicine | sì, 02/12/2026 |
 | 1.6 | 04/12/2026 | Consolidamento dopo il lotto 017–026: slide 2 solo con testo visibile nella pagina e trascrizione fedele; nessuna aggiunta né taglio nascosto nella traduzione; domanda senza a capo forzati; etichetta "Modern English" anche nella slide 3; regole per i fatti d'attualità (agente dedicato, anno giusto, niente esagerazioni, previsioni, ricontrollo il giorno prima); criterio "almeno metà con attualità" del lotto 09–18/12; Reel sul post del giorno (16:00 + 21:00); limite del contesto chiarito (tutto il blocco, conteggio come `words()`); nuovo look dei Reel; evidenziatore fino all'ultima parola tradotta | sì, 04/12/2026 (richiesta dell'utente di consolidare le scelte già prese) |
+| 1.7 | 04/12/2026 | Nuova sezione 3b: hashtag (max 5, composizione 2 specifici + epoca + tema + comunità a rotazione, niente tag fissi, carosello e Reel con set diversi, vietati i generici, controllo con `check_hashtags.py`); aggiornati punto 5 della didascalia, esempio di Catone e didascalia del Reel | sì, 04/12/2026 (richiesta dell'utente: "cambiamo gli hashtag, scegli tu il modo migliore") |

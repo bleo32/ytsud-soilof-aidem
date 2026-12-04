@@ -32,7 +32,7 @@ Ibn Khaldun lo scrisse mentre viveva in un castello isolato nell'attuale Algeria
 ⚖️ Public domain (1858 printing)
 ✍️ Traduzione: Dusty Folios
 
-#ibnkhaldun #muqaddimah #economics #oldbooks #historyfacts
+#ibnkhaldun #muqaddimah #economics #taxes #islamichistory
 
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
@@ -59,9 +59,14 @@ Ibn Khaldun notò che le dinastie nuove tassavano poco e incassavano molto, quel
 ⚖️ Public domain (1858 printing)
 ✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
 
-#ibnkhaldun #muqaddimah #economics #oldbooks #historyfacts
+#ibnkhaldun #muqaddimah #laffercurve #northafrica #economichistory
 
 Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Ibn Khaldun carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Ibn Khaldun in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #ibnkhaldun #muqaddimah #economics #taxes #islamichistory
+- Reel: #ibnkhaldun #muqaddimah #laffercurve #northafrica #economichistory

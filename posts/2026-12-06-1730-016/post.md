@@ -26,7 +26,7 @@ Leone l’Africano lo vide con i suoi occhi: un re che stipendiava giudici e dot
 ⚖️ Public Domain Mark 1.0
 ✍️ Traduzione: Dusty Folios
 
-#timbuktu #leoafricanus #manuscripts #africanhistory #oldbooks
+#timbuktu #leoafricanus #manuscripts #africanhistory #mali
 
 ## Slide
 1. Copertina `slide-01-cover.jpg` (superata il 02/12 da `slide-01-cover2.jpg`, vedi in fondo) (riga evidenziata: "& il Re grandemente honora … delle mercatantie")
@@ -51,3 +51,8 @@ Primo commento (da pubblicare a mano subito dopo l'uscita):
 > 📜 Full translation, context and sources: see the Timbuktu carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Timbuctù in @dusty.folios
+
+## Hashtag (aggiornati il 04/12/2026)
+Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
+- Carosello: #timbuktu #leoafricanus #manuscripts #africanhistory #mali
+- Reel: #timbuktu #leoafricanus #booktrade #westafrica #bookhistory
