@@ -39,12 +39,12 @@ La cioccolata da bere era arrivata in Spagna dal Messico ed era diventata una mo
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Which treat would you never give up, even for a day?"
 File pubblicati: `slide-01-cover2.jpg`, `slide-02.jpg`, `slide-03.jpg`, `slide-04-v2.jpg`, `slide-05.jpg`, `slide-06.jpg`
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b1271aacdf2d3a0413bf078
 
 ## Reel
 
 - Video: `reel.mp4`, scheda `tools/reel/cfg_020.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b1271ab57351355013b162f
 
 Didascalia Reel:
 

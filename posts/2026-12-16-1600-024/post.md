@@ -36,12 +36,12 @@ Ari il Saggio racconta anche che, all'arrivo dei norreni, sull'isola vivevano mo
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Would you plant a tree only your grandchildren will see grown?"
 File pubblicati: `slide-01-cover2.jpg`, `slide-02.jpg`, `slide-03.jpg`, `slide-04.jpg`, `slide-05-v2.jpg`, `slide-06.jpg`
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b1271eb57351355013b2d61
 
 ## Reel
 
 - Video: `reel.mp4`, scheda `tools/reel/cfg_024.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b1271ecd3e9383dde5bb019
 
 Didascalia Reel:
 

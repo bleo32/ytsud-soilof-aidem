@@ -39,12 +39,12 @@ Il libro è una chiacchierata tra due vicini che allevano api, piena di consigli
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today we know
 6. "Ever worked with someone who eats the honey but never makes it?"
 File pubblicati: `slide-01-cover.jpg`, `slide-02-v2.jpg`, `slide-03-v2.jpg`, `slide-04.jpg`, `slide-05.jpg`, `slide-06.jpg`
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b1271ab8bc82fb2c6169fb4
 
 ## Reel
 
 - Video: `reel.mp4`, scheda `tools/reel/cfg_021.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b1271acd6295805229aff61
 
 Didascalia Reel:
 

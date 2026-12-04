@@ -38,12 +38,12 @@ Thomas Tusser scrisse i suoi consigli in rima perché i contadini li ricordasser
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. then & now
 6. "Which Christmas tradition would you never cut, even on a budget?"
 File pubblicati: `slide-01-cover.jpg`, `slide-02.jpg`, `slide-03.jpg`, `slide-04.jpg`, `slide-05-v2.jpg`, `slide-06.jpg`
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b1271edbfab66921bd42f92
 
 ## Reel
 
 - Video: `reel.mp4`, scheda `tools/reel/cfg_026.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b1271eecdf2d3a0413c12e9
 
 Didascalia Reel:
 

@@ -35,12 +35,12 @@ La moneta cadeva su un piattello, inclinava una leva e apriva una valvola; quand
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Which job would you never hand over to a machine?"
 File pubblicati: `slide-01-cover.jpg`, `slide-02-v2.jpg`, `slide-03-v2.jpg`, `slide-04.jpg`, `slide-05.jpg`, `slide-06.jpg`
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b1271accdf2d3a0413bf0c9
 
 ## Reel
 
 - Video: `reel-v2.mp4`, scheda `tools/reel/cfg_022.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b1271adbfab66921bd41678
 
 Didascalia Reel:
 

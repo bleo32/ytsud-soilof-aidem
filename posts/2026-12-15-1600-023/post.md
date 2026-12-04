@@ -37,12 +37,12 @@ Quella notte le scosse furono così forti che Plinio e la madre uscirono nel cor
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Could you live next to a volcano for the view?"
 File pubblicati: `slide-01-cover2.jpg`, `slide-02.jpg`, `slide-03.jpg`, `slide-04-v2.jpg`, `slide-05-v2.jpg`, `slide-06.jpg`
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b1271eabfab66921bd42f25
 
 ## Reel
 
 - Video: `reel.mp4`, scheda `tools/reel/cfg_023.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b1271eb8bc82fb2c616bc85
 
 Didascalia Reel:
 

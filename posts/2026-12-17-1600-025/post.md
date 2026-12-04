@@ -39,17 +39,17 @@ Nella stessa lettera dà a Lucilio uno strano consiglio per le feste: passare qu
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Be honest: which December purchase would you undo?"
 File pubblicati: `slide-01-cover.jpg`, `slide-02.jpg`, `slide-03-v2.jpg`, `slide-04.jpg`, `slide-05.jpg`, `slide-06.jpg`
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b1271ecbfab66921bd42f6b
 
 ## Reel
 
 - Video: `reel-v2.mp4`, scheda `tools/reel/cfg_025.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b1271edd3e9383dde5bb048
 
 Didascalia Reel:
 
 December madness? Seneca complained about it 2,000 years ago.
-Today the Saturnalia began in ancient Rome: gifts, feasts and a city that never stopped.
+On this day the Saturnalia began in ancient Rome: gifts, feasts and a city that never stopped.
 Send this to someone who needs it.
 —
 La follia di dicembre? Seneca se ne lamentava 2.000 anni fa.

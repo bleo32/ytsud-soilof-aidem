@@ -88,6 +88,16 @@ Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il su
 | 013 | **06/12 16:00** | Ippocrate / Semmelweis · Grecia | 6b0e8086573fd523b5128cc9 | programmato (spostato dal 05/12 17:30) |
 | 015 | **07/12 16:00** | Gerard, oche dalle conchiglie · Inghilterra | 6b0fd26b88d9be09f5d54548 | programmato (spostato dal 06/12 12:00) |
 | 016 | **08/12 16:00** | Leone Africano, libri di Timbuctù · Mali | 6b0fd26c841a104dfb2d4eeb | programmato (spostato dal 06/12 17:30) |
+| 017 | 09/12 16:00 | Ramazzini, stare seduti · Italia | 6b12715457351355013b0352 | **bozza da approvare** |
+| 018 | 10/12 16:00 | Ibn Khaldun, tasse e gettito · Nord Africa | 6b12717abfab66921bd408d2 | **bozza da approvare** |
+| 019 | 11/12 16:00 | Agricola, i critici delle miniere · Germania | 6b12717bbfab66921bd40913 | **bozza da approvare** |
+| 020 | 12/12 16:00 | León Pinelo, cioccolato e digiuno · Spagna/Americhe | 6b1271aacdf2d3a0413bf078 | **bozza da approvare** |
+| 021 | 13/12 16:00 | Levett, fuchi e avvocati · Inghilterra | 6b1271ab8bc82fb2c6169fb4 | **bozza da approvare** |
+| 022 | 14/12 16:00 | Erone, distributore a moneta · Alessandria | 6b1271accdf2d3a0413bf0c9 | **bozza da approvare** |
+| 023 | 15/12 16:00 | Plinio, scosse prima del Vesuvio · Roma | 6b1271eabfab66921bd42f25 | **bozza da approvare** |
+| 024 | 16/12 16:00 | Íslendingabók, boschi perduti · Islanda | 6b1271eb57351355013b2d61 | **bozza da approvare** |
+| 025 | 17/12 16:00 | Seneca, dicembre e Saturnali · Roma | 6b1271ecbfab66921bd42f6b | **bozza da approvare** |
+| 026 | 18/12 16:00 | Tusser, Natale una volta l'anno · Inghilterra | 6b1271edbfab66921bd42f92 | **bozza da approvare** |
 
 ### Reel (uno al giorno, 21:00; dal 05/12 sempre sul post del giorno)
 | Giorno | Reel | Durata | Buffer ID | Stato |
@@ -101,9 +111,24 @@ Aggiornato il 04/12/2026 (nuovo calendario: un post al giorno alle 16:00 + il su
 | 07/12 | **Gerard** (`reel.mp4`) | 31,2 s | 6b1235dc2171fcbd6b0839a1 | bozza da approvare |
 | 08/12 | **Leone Africano** (`reel.mp4`) | 31,2 s | 6b1235ddbc85def9b1a499b4 | bozza da approvare |
 
+Reel 09–18/12 (tutti alle 21:00, nuovo look):
+| Giorno | Reel | Buffer ID | Stato |
+|---|---|---|---|
+| 09/12 | Ramazzini (`reel.mp4`) | 6b12715cd3e9383dde5b7a7d | **bozza da approvare** |
+| 10/12 | Ibn Khaldun (`reel.mp4`) | 6b12717bd3e9383dde5b844c | **bozza da approvare** |
+| 11/12 | Agricola (`reel.mp4`) | 6b12717ccdf2d3a0413be5d8 | **bozza da approvare** |
+| 12/12 | León Pinelo (`reel.mp4`) | 6b1271ab57351355013b162f | **bozza da approvare** |
+| 13/12 | Levett (`reel.mp4`) | 6b1271acd6295805229aff61 | **bozza da approvare** |
+| 14/12 | Erone (`reel-v2.mp4`) | 6b1271adbfab66921bd41678 | **bozza da approvare** |
+| 15/12 | Plinio (`reel.mp4`) | 6b1271eb8bc82fb2c616bc85 | **bozza da approvare** |
+| 16/12 | Íslendingabók (`reel.mp4`) | 6b1271ecd3e9383dde5bb019 | **bozza da approvare** |
+| 17/12 | Seneca (`reel-v2.mp4`) | 6b1271edd3e9383dde5bb048 | **bozza da approvare** |
+| 18/12 | Tusser (`reel.mp4`) | 6b1271eecdf2d3a0413c12e9 | **bozza da approvare** |
+
 - 04/12: Reel di Esiodo (6b0fd26af9cba2d54a8a11f5) cancellato da Buffer su richiesta dell'utente; il video `reel-v2.mp4` resta nella cartella 010 (riutilizzabile).
 - 01/12 sera: il Reel di Saadi v2 (6b0edff492546ad156a1723b) è uscito per errore alle 22:44; l'utente lo ha cancellato da Instagram e ha duplicato il post. Le due bozze duplicate senza data (6b0f483e9e0adb4dceb98bea, 6b0f46c1b6fe6d9f77ccf47a) erano da cancellare (le cancella l'utente; da verificare se fatto).
-- **Scorta:** caroselli e Reel pronti fino all'08/12 sera; dal 09/12 non c'è niente (serve un post + Reel al giorno).
+- **Scorta:** caroselli e Reel pronti fino al **18/12 sera** (017–026 in bozza dal 04/12); dal 19/12 non c'è niente.
+- **Da ricontrollare il giorno prima dell'uscita:** 018 (proposta di dazi USA), 019 (certificazione NOAA attesa a metà dicembre: se arriva, aggiornare slide 5 e didascalia), 020 (nessun nuovo rinvio dell'EUDR).
 - Rotazione rispettata: nessuna cultura consecutiva nei caroselli (per questo il 05/12 esce Cicerone e il 06/12 Ippocrate, dopo Esiodo del 04/12).
 
 ### Lancio della pagina con 4 post (30/11/2026)
@@ -181,6 +206,12 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
   - creati i Reel mancanti (009, 014, 015, 016), tutti in bozza; verifica indipendente: 1 errore nel Reel di Cicerone (frase 2 senza "in principibus et"), corretto in `reel-v2.mp4` prima della bozza;
   - generatore: inquadrature per riga facoltative (`line_cams`, `travel`) per i gruppi che vanno a capo su righe lontane.
 
+- 04/12 (pomeriggio), richiesta dell'utente "prepara 10 bozze di post e il relativo reel" (09–18/12, almeno metà con un legame forte con l'attualità, verifica dell'attualità con un agente prima di creare il materiale, Reel con contrasto e sfarfallio corretti):
+  - 10 post 017–026 con Reel, tutti in **bozza** su Buffer (20 bozze); 7 su 10 hanno un legame forte con l'attualità (018 dazi, 019 fondali, 020 EUDR, 021 FAO impollinatori, 022 robot, 023 Campi Flegrei, 025 Cyber Monday);
+  - **nuovo look dei Reel** (ombra sui testi, sfumatura da y 800, niente sfarfallio del gancio) predefinito nel generatore (`legacy_look` per i vecchi);
+  - verifica indipendente: 2 errori bloccanti corretti prima delle bozze (022: frase di p. 30 non visibile e tradotta male → solo intestazione; 023: "il più forte in Campania" → "ai Campi Flegrei"), più correzioni minori (vedi i `post.md`, sezione "Correzioni del 04/12/2026");
+  - **lezione:** controllare che il testo della slide 2 sia tutto **nella pagina mostrata** (022) e che un dato d'attualità sia dell'anno giusto (026: il "più della metà" era un sondaggio 2025).
+
 ## Decisioni aperte
 - Esito del test di visibilità → decidere se continuare con Buffer, pubblicare a mano o passare a un altro strumento.
 - Proposte della verifica del 04/12 (non applicate, da decidere): (1) contrasto delle traduzioni nel Reel, che stanno sulla pergamena ancora chiara (anticipare la sfumatura da y 930 a ~800 o mettere un'ombra dietro il testo; cambierebbe l'aspetto di tutti i Reel); (2) il gancio appare pieno nel fotogramma 0, sparisce per ~0,2 s e torna in dissolvenza: nel loop si vede uno sfarfallio; (3) "Send this to someone who needs it." configurabile per Reel (stona sotto alcune domande); (4) "Rome" nell'etichetta di Cicerone indica la civiltà, non il luogo di scrittura.
@@ -191,4 +222,6 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 - Durata dei Reel: confronto tra Reel corti (Hávamál 21,6 s, Hitopadesha 26,4 s) e quelli da 29–31 s dopo 5–6 Reel per tipo (tempo medio di visione e percentuale vista: Buffer per i Reel pubblicati da Buffer, Insights di Instagram per quelli a mano).
 - Musica per l'India: per ora "mito" (il generatore usa sempre la "mito"); una variante indiana non è mai stata chiesta.
 - **Catena di Reel** con "Link a reel" (a mano dall'app): da valutare quando ci saranno almeno una decina di Reel.
-- Preparare post e Reel dal 09/12 in poi.
+- Preparare post e Reel dal 19/12 in poi.
+- Limite delle 11 parole del contesto nel Reel: vale per riga (come ora) o per tutta la cornice (etichetta + frase)? Nel secondo caso sforano 017, 019, 020, 025 (12) e 024 (13).
+- Slide 2 di 025 (Seneca) poco leggibile: unica copia libera, a bassa risoluzione.

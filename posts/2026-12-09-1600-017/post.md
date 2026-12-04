@@ -38,12 +38,12 @@ Bernardino Ramazzini studiò come ogni mestiere facesse ammalare, dai minatori a
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today we know
 6. "Be honest: how many hours have you sat today?"
 File pubblicati: `slide-01-cover.jpg`, `slide-02.jpg`, `slide-03-v2.jpg`, `slide-04.jpg`, `slide-05.jpg`, `slide-06.jpg`
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b12715457351355013b0352
 
 ## Reel
 
 - Video: `reel.mp4`, scheda `tools/reel/cfg_017.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b12715cd3e9383dde5b7a7d
 
 Didascalia Reel:
 

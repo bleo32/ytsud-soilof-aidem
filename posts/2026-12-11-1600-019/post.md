@@ -34,12 +34,12 @@ Agricola riportò per intero i loro argomenti prima di difendere le miniere come
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Do you know where your phone's metals come from?"
 File pubblicati: `slide-01-cover.jpg`, `slide-02.jpg`, `slide-03.jpg`, `slide-04.jpg`, `slide-05.jpg`, `slide-06.jpg`
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b12717bbfab66921bd40913
 
 ## Reel
 
 - Video: `reel.mp4`, scheda `tools/reel/cfg_019.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b12717ccdf2d3a0413be5d8
 
 Didascalia Reel:
 

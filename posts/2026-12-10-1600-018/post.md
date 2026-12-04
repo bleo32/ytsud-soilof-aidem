@@ -38,12 +38,12 @@ Ibn Khaldun lo scrisse mentre viveva in un castello isolato nell'attuale Algeria
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Would you work more hours if you kept more of your pay?"
 File pubblicati: `slide-01-cover.jpg`, `slide-02.jpg`, `slide-03.jpg`, `slide-04.jpg`, `slide-05.jpg`, `slide-06.jpg`
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b12717abfab66921bd408d2
 
 ## Reel
 
 - Video: `reel.mp4`, scheda `tools/reel/cfg_018.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b12717bd3e9383dde5b844c
 
 Didascalia Reel:
 
