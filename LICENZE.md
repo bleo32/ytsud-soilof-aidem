@@ -41,6 +41,8 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 024 | 16/12/2026 16:00 | Íslendingabók, Reykjavík 1891 – archive.org `slendingabkersk00smgoog` n19 | University of Wisconsin-Madison | NOT_IN_COPYRIGHT (IA); scansione Google, che chiede per cortesia uso non commerciale (nessun vincolo legale) |
 | 025 | 17/12/2026 16:00 | Seneca, Lucubrationes, Basilea 1515 – archive.org `ARes15415` n210 | Biblioteca de la Universidad de Sevilla | Public Domain Mark 1.0 |
 | 026 | 18/12/2026 16:00 | Tusser, Five Hundred Pointes, Londra 1878 – archive.org `fivehundredpoint08tussuoft` n57 | University of Toronto | NOT_IN_COPYRIGHT (IA) |
+| 027 | 19/12/2026 16:00 | Giovenale, Satyrographi opus, Venezia (Bindoni & Pasini) 1548 – archive.org `gri_33125009483427` n87 | Getty Research Institute | NOT_IN_COPYRIGHT (IA), nessuna licenza esplicita – eccezione del 30/11/2026 |
+| 028 | 20/12/2026 16:00 | Giraldi Cambrensis Opera VI (Itinerarium Kambriae), ed. Dimock, Londra 1868, p. 118 – archive.org `giraldicambrensi06gira` n201 | PIMS – University of Toronto | Nessuna licenza indicata – eccezione del 30/11/2026 |
 
 ## Fonti scartate per licenza
 - Duke University, Regimen sanitatis 1500 (`regimensanitatis00arna`): licenza non indicata e politica del sito "uso non commerciale" → scartata.

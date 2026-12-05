@@ -21,10 +21,10 @@
 ## Didascalia carosello
 
 In ancient Rome, a poet joked that going out to dinner without a will was careless.
-Juvenal was only half joking: Roman law let passers-by sue the occupant of any building from which something was thrown or poured onto the street. The best you could hope for, he says, was a basin emptied on your head.
+Juvenal was only half joking: Roman law let anyone hit sue the occupant of the building from which something was thrown or poured onto the street. The best you could hope for, he says, was a basin emptied on your head.
 —
 Nell'antica Roma, un poeta scherzava: uscire a cena senza aver fatto testamento era da incoscienti.
-Giovenale scherzava solo a metà: il diritto romano permetteva ai passanti di fare causa a chi abitava l'edificio da cui era stato gettato o versato qualcosa in strada. Il meglio che potevi sperare, dice, era un catino svuotato in testa.
+Giovenale scherzava solo a metà: il diritto romano permetteva a chi veniva colpito di fare causa a chi abitava l'edificio da cui era stato gettato o versato qualcosa in strada. Il meglio che potevi sperare, dice, era un catino svuotato in testa.
 
 📜 Juvenal, Satires (early 2nd century AD), 3.272–277
 🏛 Iunii Iuvenalis Aquinatis satyrographi opus, Venice: F. Bindoni & M. Pasini 1548 – Getty Research Institute (via Internet Archive)
@@ -67,3 +67,8 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Juvenal carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Giovenale in @dusty.folios
+
+## Correzioni dopo la verifica indipendente
+- Slide 3 → `slide-03-v2.jpg`: "careless" al posto di "lazy" (ignavus).
+- Slide 5 → `slide-05-v2.jpg`: "Almost two thousand years later" (le Satire sono del 100–127 d.C. circa).
+- Didascalia EN/IT: "anyone hit" / "chi veniva colpito" (Digesto 9.3.1).

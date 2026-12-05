@@ -21,10 +21,10 @@
 
 ## Didascalia carosello
 
-A writer in 1191 explained why some great and religious men ate beaver tail on fast days.
+A writer around 1191 explained why some great and religious men ate beaver tail on fast days.
 Gerald of Wales tells the same story in his book on Ireland too. He records the custom, then raises a doubt: if the beaver is not a fish, how can its tail be?
 —
-Uno scrittore nel 1191 spiegò perché alcuni grandi uomini e religiosi mangiavano coda di castoro nei giorni di digiuno.
+Uno scrittore, intorno al 1191, spiegò perché alcuni grandi uomini e religiosi mangiavano coda di castoro nei giorni di digiuno.
 Gerald of Wales racconta la stessa storia anche nel suo libro sull'Irlanda. Riporta l'usanza, poi solleva un dubbio: se il castoro non è un pesce, come può esserlo la sua coda?
 
 📜 Gerald of Wales, Itinerarium Kambriae (c. 1191), II.3
@@ -68,3 +68,6 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the beaver tails carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su code di castoro in @dusty.folios
+
+## Correzioni dopo la verifica indipendente
+- Didascalia EN/IT: "around 1191" / "intorno al 1191" (prima redazione probabilmente del 1191, Dimock).
