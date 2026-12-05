@@ -140,8 +140,8 @@ Aggiornato il 04/12/2026, consolidato su richiesta dell'utente: calendario (un p
 | 02/12 | Saadi (`reel-v4.mp4`) | 31,2 s | (cancellato da Buffer) | **pubblicato a mano dall'utente alle 19:57** |
 | 03/12 | Draghi su Lindisfarne (`reel-v4.mp4`) | 31,2 s | 6b0eecfedadbfb8ee9229b0d | pubblicato da Buffer alle 21:07, senza errore |
 | 04/12 | **Hitopadesha** (`reel.mp4`) | 26,4 s | 6b1230e3a1170022f5b727e3 | pubblicato da Buffer alle 21:04, senza errore (sostituisce Esiodo, cancellato su richiesta dell'utente) |
-| 05/12 | **Cicerone** (`reel-v2.mp4`) | 31,2 s | 6b123715bc85def9b1a4fbd1 | programmato (approvato dall'utente) |
-| 06/12 | Ippocrate / Semmelweis (`reel-v2.mp4`) | 31,2 s | 6b0fd26b137ce17cbbbf8b1e | programmato (spostato dal 05/12) |
+| 05/12 | **Cicerone v2 di prova** (`reel-prova-v2.mp4`) | 14,4 s | 6b133d8f7dfe7571aa04aa9c | **bozza da approvare** (scelta dall'utente il 05/12); il Reel originale (`reel-v2.mp4`, 6b123715bc85def9b1a4fbd1) è stato spostato in bozza da Claude: non approvarlo |
+| 06/12 | **Ippocrate v2 di prova** (`reel-prova-v2.mp4`) | 19,2 s | 6b133d8feaa13026b61610e8 | **bozza da approvare** (scelta dall'utente il 05/12); il Reel originale (`reel-v2.mp4`, 6b0fd26b137ce17cbbbf8b1e) è stato spostato in bozza da Claude: non approvarlo |
 | 07/12 | **Gerard** (`reel.mp4`) | 31,2 s | 6b1235dc2171fcbd6b0839a1 | bozza da approvare |
 | 08/12 | **Leone Africano** (`reel.mp4`) | 31,2 s | 6b1235ddbc85def9b1a499b4 | bozza da approvare |
 
