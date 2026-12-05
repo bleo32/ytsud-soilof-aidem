@@ -36,7 +36,7 @@ Giovenale scherzava solo a metà: il diritto romano permetteva a chi veniva colp
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. then & now
 6. "What's the dumbest danger you've survived on a night out?"
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b147f8bb4760ec00e18d6d6
 
 ## Reel (v2 breve)
 
@@ -45,7 +45,7 @@ Giovenale scherzava solo a metà: il diritto romano permetteva a chi veniva colp
 - Frase: […] there are as many deaths as open, watchful windows as you pass that night.
 - Colpo di scena: So pray, carrying this pitiful wish: that they be content to empty their wide basins. (frase del libro, evidenziata)
 - Domanda: What's the dumbest danger you've survived on a night out? / Invito: Send this to someone who walks home late.
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b147f8c1835e1e9e9e949eb
 
 Didascalia Reel:
 

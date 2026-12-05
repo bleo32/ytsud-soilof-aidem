@@ -37,7 +37,7 @@ Gerald of Wales racconta la stessa storia anche nel suo libro sull'Irlanda. Ripo
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today we know
 6. "What rule have you bent with a very clever excuse?"
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b147f8c8f3fff7d728d5ab9
 
 ## Reel (v2 breve)
 
@@ -46,7 +46,7 @@ Gerald of Wales racconta la stessa storia anche nel suo libro sull'Irlanda. Ripo
 - Frase: […] even great and religious men eat these tails as fish in times of fasting […].
 - Colpo di scena: Gerald had doubts: the tail is still beaver.
 - Domanda: What rule have you bent with a very clever excuse? / Invito: Send this to a loophole expert.
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b147f8d1835e1e9e9e94a2c
 
 Didascalia Reel:
 
