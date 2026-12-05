@@ -1,6 +1,6 @@
 # Historygram – manuale tecnico di copertine, Reel e musiche
 
-Aggiornato il 04/12/2026 (inquadrature per riga `line_cams`, coordinate dal profilo d'inchiostro, scansioni allungate; **nuovo look predefinito** per contrasto e sfarfallio, Reel 017–026). Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
+Aggiornato il 05/12/2026: **generatore dei Reel v2** (`reel_v2.py`, formato breve da 14,4 s, sezione 2bis), in uso per tutti i Reel dal 05/12. Prima (04/12): inquadrature per riga `line_cams`, coordinate dal profilo d'inchiostro, scansioni allungate, nuovo look. Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
 
 ## 0. Preparazione in una sessione nuova
 1. Aggiungere il repository: `add_repo` bleo32/ytsud-soilof-aidem (accesso "push"), poi `git clone --depth 1 https://github.com/bleo32/ytsud-soilof-aidem /home/claude/ytsud-soilof-aidem` (timeout lungo: il repository pesa).
@@ -23,7 +23,29 @@ Aggiornato il 04/12/2026 (inquadrature per riga `line_cams`, coordinate dal prof
 - Uscita: `posts/<cartella>/slide-01-cover.jpg` (JPG qualità 88). Ogni rifacimento con un nome nuovo (`-cover2`), poi si aggiorna la slide 1 del post in Buffer (edit_post con tutte e 6 le immagini).
 - **Come trovare le coordinate**: vedi sezione 2.4 (profilo d'inchiostro). La lettura a occhio su un'immagine con griglia sbaglia anche di 70 px.
 
-## 2. Reel: il generatore
+## 2bis. Reel v2 (formato in uso dal 05/12/2026)
+- Script: `tools/reel/reel_v2.py` (usa `reel_engine.py` per font, musica e funzioni di base, che resta invariato per i Reel vecchi).
+  `cd /home/claude/ytsud-soilof-aidem/tools/reel && python3 reel_v2.py cfg_v2_<nome>.json /home/claude/out/<nome>` → `<nome>.mp4` (finale), `<nome>.wav`, `<nome>-video.mp4`. Circa 5–6 minuti per una coppia di Reel in parallelo (al massimo 2, in primo piano).
+- **Scaletta** (100 BPM, 1 battuta = 2,4 s): gancio 1 battuta → un blocco di 2 battute per ogni frase (`blocks`) → colpo di scena 1 battuta (`twist_bars` per cambiarla) → domanda + invito 2 battute. Breve = 1 frase, **14,4 s**; media = 2 frasi, 19,2 s.
+- **Scheda `cfg_v2_<nome>.json`**:
+
+| Campo | Cosa contiene |
+|---|---|
+| `scan`, `label`, `wide`, `mid`, `groups`, `rtl`, `radius` | copiati dalla scheda vecchia (stesse coordinate, stessi gruppi di righe) |
+| `hook`, `hook_size` | gancio su 2–3 righe, 100 px |
+| `blocks` | lista di frasi: `text` = righe (80 px) e `group` = indice del gruppo da evidenziare, **una lista di gruppi** se la frase occupa più gruppi (es. `[1, 2]`, righe percorse in fila) oppure `null` (nessun evidenziatore, es. "On the twentieth day she died.") |
+| `twist` | colpo di scena in oro, 72 px |
+| `twist_group`, `twist_bars` | facoltativi: se il colpo di scena è una frase del libro, gruppo da evidenziare e 2 battute (Levett) |
+| `question`, `cta` | domanda della slide 6 (84 px) e invito mirato in oro (50 px), es. "Send this to a book lover." |
+
+- **Comportamento** (fissato nel codice): il testo della frase compare **parola per parola** mentre l'evidenziatore scorre (2,2 parole al secondo se non c'è evidenziatore); lampo d'oro sulla prima riga durante il gancio; l'evidenziatore si spegne quando arriva una frase con `group: null`; alla fine la domanda sfuma e il gancio ricompare (0,45 s), così il Reel riparte senza stacco; la telecamera torna su `wide`.
+- **Controlli prima del rendering**: ogni riga ≤ 920 px (misurata con `font(size, 500)` e `textlength`); la frase deve essere presa parola per parola dalla traduzione verificata (tagli con […]).
+- **Controlli dopo il rendering**: foglio di fotogrammi (`/home/claude/sheet.py video.mp4 out.png t1,t2,…`, script di lavoro da riscrivere in una sessione nuova) a 0,6 / 2,7–6,3 (ogni 0,6 s) / 7,6 / 10,2 / 12,4 / 14,2 s: l'evidenziatore deve restare dentro l'inquadratura fino all'ultima parola della riga. Con `h` 900–950 si vedono solo ~510–535 px di scansione in larghezza: sulle righe lunghe servono `line_cams` che scorrono fino alla fine della riga.
+- Montaggio audio e video con `-t <durata>` e **senza `-shortest`** (perdeva 4 fotogrammi).
+- Schede pronte: `cfg_v2_cicero.json` (breve), `cfg_v2_hippocrates.json` (media, frase senza evidenziatore), `cfg_v2_gerard.json` e `cfg_v2_leo.json` (gruppi `[1, 2]`), `cfg_v2_018.json` (arabo, `rtl`), `cfg_v2_021.json` (`twist_group`, 16,8 s), `cfg_v2_017.json` … `cfg_v2_026.json`.
+- Errori risolti durante lo sviluppo: la riga successiva traspariva (ora si disegnano solo le parole visibili); memoria esaurita con due rendering (ora una sola immagine in memoria per blocco); domanda e gancio sovrapposti nel loop (ora dissolvenze in sequenza).
+
+## 2. Reel: il generatore (formato vecchio, 01–04/12)
 - Script: `tools/reel/reel_engine.py`. Uso, dalla cartella che contiene anche `mhelp.py` (gli strumenti musicali), cioè `tools/reel/` o una sua copia di lavoro:
   `cd /home/claude/ytsud-soilof-aidem/tools/reel && python3 reel_engine.py cfg_<nome>.json /home/claude/reel/<nome>`
   Produce `<nome>.wav` (musica), `<nome>-video.mp4` (video muto) e `<nome>.mp4` (finale). Stampa la scaletta con i tempi. Ci vogliono circa 4–5 minuti per un Reel da 30 s (8–9 minuti se ne girano due insieme).
@@ -121,16 +143,17 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
 - Scartate dall'utente: lo-fi senza melodia, lo-fi con melodia, "epico nordico" (tamburi di guerra). Il fruscio da vinile del lo-fi era sgradevole ("graffiato").
 
 ## 4. Pubblicazione del Reel
-1. Copiare il video in `posts/<cartella del post>/reel.mp4` (rifacimenti: `reel-v2.mp4`, …), commit e push, e controllare che il link raw risponda 200.
-2. Buffer: `create_post` con `metadata.instagram.type = "reel"`, `shouldShareToFeed: true`, asset video con `thumbnailOffset` 1200–1500 ms (fotogramma con il gancio), `customScheduled` alle **21:00** Roma dello **stesso giorno del carosello (16:00)**, **`saveToDraft: true`** (primi 30 giorni). Claude non può trasformare la bozza in programmato: lo fa l'utente.
-3. Didascalia del Reel: come quella del carosello (EN poi IT), con "Send this to someone who needs it." e "🎵 Music: Dusty Folios" nel blocco fonti.
+1. Copiare il video in `posts/<cartella del post>/reel-v2-breve.mp4` (Reel v2; rifacimenti con un nome nuovo, es. `reel-v2-breve2.mp4`), commit e push, e controllare che il link raw risponda 200.
+2. Buffer: `create_post` con `metadata.instagram.type = "reel"`, `shouldShareToFeed: true`, asset video con `thumbnailOffset` **1000 ms** per i Reel v2 (1200–1500 per i vecchi; fotogramma con il gancio) e un titolo breve, `customScheduled` alle **21:00** Roma dello **stesso giorno del carosello (16:00)**, **`saveToDraft: true`** (primi 30 giorni). Claude non può trasformare la bozza in programmato: lo fa l'utente.
+3. Didascalia del Reel: come quella del carosello (EN poi IT), con **l'invito mirato dello stesso Reel** (campo `cta`) al posto di "Send this to someone who needs it." e "🎵 Music: Dusty Folios" nel blocco fonti.
 4. Nel `post.md`: didascalia del Reel, ID Buffer e **testo del primo commento**, che l'utente pubblica a mano subito dopo l'uscita (il piano gratuito non permette il commento automatico):
    > 📜 Full translation, context and sources: see the <tema> carousel on @dusty.folios
    > —
    > 📜 Traduzione completa, contesto e fonti nel carosello su <tema> in @dusty.folios
 5. Per sostituire il video di un post esistente: `edit_post` con il nuovo asset video (link con nome nuovo).
 
-## 5. Lezioni imparate (01–04/12/2026)
+## 5. Lezioni imparate (01–05/12/2026)
+- **05/12, Reel v2:** il colpo di scena non deve attribuire al caso singolo una causa solo probabile (Ippocrate/Semmelweis); non deve esagerare la fonte ("quoted them in full" → "laid out their case", Agricola); se è una frase del libro tagliata, il taglio va segnato con […] (Levett).
 - **Controllare sempre che la riga evidenziata sia il passo tradotto.** Hávamál 76 e 77 iniziano con le stesse parole: la prima copertina evidenziava la 76.
 - **Scritture da destra a sinistra**: la posizione delle parole letta a vista sull'immagine non è affidabile (rischio di vederla specchiata). Ricavare le righe dai segni sicuri, come le rubriche rosse e i separatori, e dal verso di lettura; poi controllare un fotogramma a piena risoluzione. Esempio Saadi: separatori rossi a x 1317–1349 e 763–794 → "نماند قرار" a destra (fine del distico precedente), poi i due mezzi versi della frase finale.
 - **Coordinate a occhio sbagliate anche in sinistra→destra** (04/12, Cicerone: 75 px): usare il profilo d'inchiostro (2.4).
