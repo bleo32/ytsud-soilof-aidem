@@ -140,25 +140,26 @@ Aggiornato il 04/12/2026, consolidato su richiesta dell'utente: calendario (un p
 | 02/12 | Saadi (`reel-v4.mp4`) | 31,2 s | (cancellato da Buffer) | **pubblicato a mano dall'utente alle 19:57** |
 | 03/12 | Draghi su Lindisfarne (`reel-v4.mp4`) | 31,2 s | 6b0eecfedadbfb8ee9229b0d | pubblicato da Buffer alle 21:07, senza errore |
 | 04/12 | **Hitopadesha** (`reel.mp4`) | 26,4 s | 6b1230e3a1170022f5b727e3 | pubblicato da Buffer alle 21:04, senza errore (sostituisce Esiodo, cancellato su richiesta dell'utente) |
-| 05/12 | **Cicerone v2 di prova** (`reel-prova-v2.mp4`) | 14,4 s | 6b133d8f7dfe7571aa04aa9c | **bozza da approvare** (scelta dall'utente il 05/12); il Reel originale (`reel-v2.mp4`, 6b123715bc85def9b1a4fbd1) è stato spostato in bozza da Claude: non approvarlo |
-| 06/12 | **Ippocrate v2 di prova** (`reel-prova-v2.mp4`) | 19,2 s | 6b133d8feaa13026b61610e8 | **bozza da approvare** (scelta dall'utente il 05/12); il Reel originale (`reel-v2.mp4`, 6b0fd26b137ce17cbbbf8b1e) è stato spostato in bozza da Claude: non approvarlo |
-| 07/12 | **Gerard** (`reel.mp4`) | 31,2 s | 6b1235dc2171fcbd6b0839a1 | bozza da approvare |
-| 08/12 | **Leone Africano** (`reel.mp4`) | 31,2 s | 6b1235ddbc85def9b1a499b4 | bozza da approvare |
+| 05/12 | **Cicerone v2** (`reel-prova-v2.mp4`) | 14,4 s | 6b133d8f7dfe7571aa04aa9c | programmato (approvato dall'utente il 05/12); il Reel originale lungo non è più in Buffer |
+| 06/12 | **Ippocrate v2** (`reel-prova-v2.mp4`) | 19,2 s | 6b133d8feaa13026b61610e8 | programmato (approvato dall'utente il 05/12); il Reel originale lungo non è più in Buffer |
+| 07/12 | **Gerard v2** (`reel-v2-breve.mp4`) | 14,4 s | 6b1235dc2171fcbd6b0839a1 | bozza da approvare |
+| 08/12 | **Leone Africano v2** (`reel-v2-breve.mp4`) | 14,4 s | 6b1235ddbc85def9b1a499b4 | bozza da approvare |
 
-Reel 09–18/12 (tutti alle 21:00, nuovo look):
+Reel 09–18/12 (tutti alle 21:00, **formato v2 breve dal 05/12**: `reel-v2-breve.mp4`, 14,4 s; Levett 16,8 s):
 | Giorno | Reel | Buffer ID | Stato |
 |---|---|---|---|
-| 09/12 | Ramazzini (`reel.mp4`) | 6b12715cd3e9383dde5b7a7d | **bozza da approvare** |
-| 10/12 | Ibn Khaldun (`reel.mp4`) | 6b12717bd3e9383dde5b844c | **bozza da approvare** |
-| 11/12 | Agricola (`reel.mp4`) | 6b12717ccdf2d3a0413be5d8 | **bozza da approvare** |
-| 12/12 | León Pinelo (`reel.mp4`) | 6b1271ab57351355013b162f | **bozza da approvare** |
-| 13/12 | Levett (`reel.mp4`) | 6b1271acd6295805229aff61 | **bozza da approvare** |
-| 14/12 | Erone (`reel-v2.mp4`) | 6b1271adbfab66921bd41678 | **bozza da approvare** |
-| 15/12 | Plinio (`reel.mp4`) | 6b1271eb8bc82fb2c616bc85 | **bozza da approvare** |
-| 16/12 | Íslendingabók (`reel.mp4`) | 6b1271ecd3e9383dde5bb019 | **bozza da approvare** |
-| 17/12 | Seneca (`reel-v2.mp4`) | 6b1271edd3e9383dde5bb048 | **bozza da approvare** |
-| 18/12 | Tusser (`reel.mp4`) | 6b1271eecdf2d3a0413c12e9 | **bozza da approvare** |
+| 09/12 | Ramazzini (`reel-v2-breve.mp4`) | 6b12715cd3e9383dde5b7a7d | **bozza da approvare** |
+| 10/12 | Ibn Khaldun (`reel-v2-breve.mp4`) | 6b12717bd3e9383dde5b844c | **bozza da approvare** |
+| 11/12 | Agricola (`reel-v2-breve.mp4`) | 6b12717ccdf2d3a0413be5d8 | **bozza da approvare** |
+| 12/12 | León Pinelo (`reel-v2-breve.mp4`) | 6b1271ab57351355013b162f | **bozza da approvare** |
+| 13/12 | Levett (`reel-v2-breve.mp4`) | 6b1271acd6295805229aff61 | **bozza da approvare** |
+| 14/12 | Erone (`reel-v2-breve.mp4`) | 6b1271adbfab66921bd41678 | **bozza da approvare** |
+| 15/12 | Plinio (`reel-v2-breve.mp4`) | 6b1271eb8bc82fb2c616bc85 | **bozza da approvare** |
+| 16/12 | Íslendingabók (`reel-v2-breve.mp4`) | 6b1271ecd3e9383dde5bb019 | **bozza da approvare** |
+| 17/12 | Seneca (`reel-v2-breve.mp4`) | 6b1271edd3e9383dde5bb048 | **bozza da approvare** |
+| 18/12 | Tusser (`reel-v2-breve.mp4`) | 6b1271eecdf2d3a0413c12e9 | **bozza da approvare** |
 
+- **05/12: Reel v2 adottato** (approvato dall'utente dopo le due prove): tutti i Reel in coda dal 07/12 al 18/12 convertiti alla versione breve (gancio, una frase evidenziata, colpo di scena, domanda + invito mirato). In Buffer cambiati solo video (`reel-v2-breve.mp4`, nome nuovo) e riga dell'invito della didascalia; stato (bozza), data, ora e hashtag invariati. I Reel lunghi originali di Cicerone e Ippocrate erano già stati cancellati dall'utente insieme ai post in errore. Dettagli: `claude/strategia-reel-historygram.md`, sezione 10.
 - 04/12 sera: **Reel v2 di prova** (richiesta dell'utente, copie, non sostituzioni): Cicerone 6b133d8f7dfe7571aa04aa9c (05/12 21:00) e Ippocrate 6b133d8feaa13026b61610e8 (06/12 21:00), in **bozza** con l'etichetta "prova Reel v2". I Reel attuali degli stessi giorni restano programmati: **non approvare la prova senza aver prima spostato in bozza il Reel attuale**, altrimenti escono entrambi. Dettagli in `claude/strategia-reel-historygram.md`, sezione 9.
 - 04/12: Reel di Esiodo (6b0fd26af9cba2d54a8a11f5) cancellato da Buffer su richiesta dell'utente; il video `reel-v2.mp4` resta nella cartella 010 (riutilizzabile).
 - 01/12 sera: il Reel di Saadi v2 (6b0edff492546ad156a1723b) è uscito per errore alle 22:44; l'utente lo ha cancellato da Instagram e ha duplicato il post. Le due bozze duplicate senza data (6b0f483e9e0adb4dceb98bea, 6b0f46c1b6fe6d9f77ccf47a) erano da cancellare (le cancella l'utente; da verificare se fatto).

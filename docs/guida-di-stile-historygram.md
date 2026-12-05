@@ -1,6 +1,6 @@
 # Historygram – guida di stile
 
-Versione 1.7 · approvata dall'utente il 04/12/2026 · manuale tecnico di copertine, Reel e musiche: `claude/reel-e-copertine-historygram.md`
+Versione 1.8 · approvata dall'utente il 05/12/2026 · manuale tecnico di copertine, Reel e musiche: `claude/reel-e-copertine-historygram.md`
 Questa guida viene letta dal redattore a ogni esecuzione e dal revisore delle regole (voce "Stile" della checklist). Si modifica solo con l'approvazione dell'utente (vedi "Registro delle modifiche" in fondo).
 
 ---
@@ -181,38 +181,31 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 - **Righe vicine:** il revisore controlla anche le righe leggibili intorno al passo, in copertina, nella slide 2 e nel Reel: niente termini offensivi visibili (errore del 02/12: copertina di Timbuctù).
 - Script: `tools/copertina.py` (repository GitHub). Nome file: `slide-01-cover.jpg`; ogni nuova versione con un nome nuovo (es. `-cover2`), perché Buffer conserva i link.
 
-## 12. Reel – deciso il 01/12/2026
+## 12. Reel – formato "v2 breve" (deciso il 05/12/2026)
 
-- **Uno al giorno, sempre sul post del giorno** (dal 05/12/2026: carosello alle 16:00, il suo Reel alle 21:00, Roma). Fino al 04/12 il Reel andava sul post più forte dei due della giornata.
-- **Formato:** 9:16, 1080×1920, a tempo di musica a **100 BPM** (1 battuta = 2,4 s); si ripete senza stacchi.
-- **Durata variabile, calcolata dal testo** (deciso il 01/12/2026): ogni parte dura le battute intere necessarie per leggerla. Gancio e traduzione: 2,5 parole/s + 0,8 s; contesto e domanda: 3 parole/s (+0,8 s / +1,0 s). Obiettivo 25–32 s. Lunghezze massime: gancio ≤ 10 parole, ogni frase della traduzione ≤ 10 parole (max 3 frasi), contesto ≤ 11 parole **in tutto il blocco** (riga con autore e data + frase), domanda ≤ 11 parole. Si contano come fa il generatore (`words()`): "[…]" e i segni senza lettere o cifre ("·", "—") non sono parole. Motivo del limite del contesto: 11 parole / 3 al secondo + 0,8 s = 4,5 s, cioè 2 battute (4,8 s); con 13 parole servirebbe una battuta in più.
-- **Apertura dinamica:** la telecamera si muove dal primo fotogramma e un lampo d'oro anticipa la riga da tradurre già sul gancio (i primi 1–2 secondi decidono se si resta).
-- **Test della durata:** Reel corti (Hávamál 21,6 s; Hitopadesha e Íslendingabók 26,4 s) contro quelli da 28,8–31,2 s: dopo 5–6 Reel per tipo si confrontano tempo medio di visione e percentuale vista, e si decide la durata.
-- **Aspetto (nuovo look, deciso il 04/12/2026):** ombra morbida dietro tutti i testi, sfumatura scura che parte più in alto (y 800) perché le traduzioni non stiano sulla pergamena chiara, gancio fermo nel primo secondo (niente sfarfallio quando il Reel ricomincia). Vale per tutti i Reel dal 017; i Reel già fatti restano come sono.
-- **Evidenziatore:** deve coprire **tutte e sole** le parole tradotte nella frase che compare, fino all'ultima (errore del 04/12, post 022: il riquadro tagliava "vaso.").
-- Generatore unico: `tools/reel/reel_engine.py` + una scheda JSON per Reel (testi, righe da evidenziare, posizioni della telecamera). Musica costruita sulla stessa scaletta.
-- **Stile** (scelto dall'utente tra 3 riferimenti): pagina vera, mai ridisegnata; profondità di campo (riga a fuoco, sopra e sotto sfocato); luce calda; evidenziatore arrotondato che scorre nel verso di lettura della lingua (da destra a sinistra per persiano, arabo, ebraico).
+- **Uno al giorno, sempre sul post del giorno** (carosello alle 16:00, il suo Reel alle 21:00, Roma).
+- **Formato:** 9:16, 1080×1920, a tempo di musica a **100 BPM** (1 battuta = 2,4 s); si ripete senza stacchi (il gancio ricompare alla fine).
+- **Durata: 14,4 s** (6 battute). Motivo: i Reel lunghi (25–31 s) venivano guardati in media 5–6 s; un Reel corto viene visto più spesso fino alla fine. Analisi completa: `claude/strategia-reel-historygram.md`.
 - **Scaletta:**
 
-| Parte | Battute (variabili) | Contenuto |
+| Parte | Battute | Contenuto |
 |---|---|---|
-| Gancio | di solito 2 | Gancio sulla pagina, zoom lento e lampo d'oro sulla riga |
-| Zoom | 1 | Avvicinamento alla riga |
-| Traduzione | di solito 2 per frase | Evidenziatore sulla riga + la frase corrispondente |
-| Contesto | di solito 2 | Autore, luogo, data, un fatto verificato |
-| Domanda | almeno 2 | Domanda della slide 6 + "Send this to someone who needs it." |
+| Gancio | 1 | Una promessa o un contrasto in ≤ 10 parole, grande (100 px); lampo d'oro sulla riga che verrà tradotta |
+| Frase | 2 | **Una sola frase** della traduzione verificata (≤ ~15 parole, tagli con […]), che compare parola per parola mentre l'evidenziatore scorre sulla pagina |
+| Colpo di scena | 1 (2 se è una frase del libro) | Un fatto verificato che cambia il senso, in oro (≤ ~10 parole) |
+| Domanda | 2 | Domanda della slide 6 + **invito mirato** ("Send this to a book lover.", "Send this to an engineer.": a chi lo manderesti?) |
 
-- **Tempo di lettura della traduzione:** nel Reel solo un **estratto di max ~25 parole** (tagli segnati con […]); la traduzione completa resta nel carosello. Ogni frase ha il suo blocco di battute calcolato con la regola sopra (2,5 parole al secondo + 0,8 s); la musica si allunga da sola.
-- **Testo** solo nella zona centrale: liberi i 250 px in alto e i 400 px in basso (interfaccia di Instagram).
-- **Musica** generata da Claude, senza diritti, sempre a tempo con le transizioni (colpo di tamburo a ogni cambio di scena). Approvate dall'utente:
-  - **"mito"** (lira, clavicembalo, flauto, tamburo a cornice; Re minore – Do – Si♭ – La): base per Mediterraneo, Europa, nordico, mondo arabo e persiano.
-  - **Giappone:** koto, shakuhachi, scala "in", taiko e hyoshigi.
-  - **Cina:** guzheng con glissando alle transizioni, dizi, pentatonica, muyu e gong.
-  - Giappone e Cina sono ancora tracce fisse da 19,2 s: prima del primo Reel giapponese o cinese vanno portate nel generatore (vedi il manuale tecnico, sezione 3).
-  - Scartate dall'utente: lo-fi (anche con melodia; il fruscio da vinile era sgradevole) ed "epico nordico".
-- **Primo commento (deciso il 01/12/2026):** nel Reel resta "Send this to someone who needs it."; il rimando al carosello va nel primo commento, che **l'utente pubblica a mano** dopo ogni Reel (il commento automatico di Buffer richiede il piano a pagamento). Claude prepara il testo insieme al Reel: "📜 Full translation, context and sources: see the <tema> carousel on @dusty.folios / — / 📜 Traduzione completa, contesto e fonti nel carosello su <tema> in @dusty.folios". Da rivalutare il piano Essentials di Buffer quando il limite dei 10 post programmati diventa un problema.
-- **Didascalia del Reel:** come quella del carosello (EN poi IT, fonti, 5 hashtag diversi da quelli del carosello secondo la sezione 3b), con "Send this to someone who needs it." e "🎵 Music: Dusty Folios" nel blocco fonti.
-- Script e tracce: `tools/reel/` nel repository GitHub. File del post: `posts/<cartella del post>/reel.mp4` (nuove versioni con nome nuovo, es. `reel-v2.mp4`).
+- **Variante media** (19,2 s, due frasi): solo se la storia ha bisogno di due momenti (prova di Ippocrate, 06/12).
+- **Righe:** ogni riga ≤ 920 px di larghezza; testo solo nella zona centrale (liberi i 250 px in alto e i 400 px in basso).
+- **Evidenziatore:** copre tutte e sole le parole della frase che compare, fino all'ultima; con l'inquadratura stretta (~510–535 px di scansione visibili) la telecamera scorre fino alla fine della riga. Nel verso di lettura della lingua (da destra a sinistra per persiano, arabo, ebraico).
+- **Colpo di scena:** non deve attribuire al caso singolo una causa solo probabile (lezione di Ippocrate/Semmelweis).
+- **Stile:** pagina vera, mai ridisegnata; profondità di campo; luce calda; ombra morbida dietro i testi; sfumatura scura da y 800.
+- **Generatore:** `tools/reel/reel_v2.py` + una scheda `cfg_v2_<nome>.json` (gancio, frase con il gruppo di righe, colpo di scena, domanda, invito). `reel_engine.py` resta per i Reel vecchi. Montaggio audio e video senza `-shortest`.
+- **Musica** generata da Claude, senza diritti, a tempo con le transizioni. Approvate dall'utente: **"mito"** (lira, clavicembalo, flauto, tamburo a cornice) per Mediterraneo, Europa, nordico, mondo arabo e persiano; **Giappone** (koto, shakuhachi, taiko) e **Cina** (guzheng, dizi, gong), ancora da portare nel generatore prima del primo Reel giapponese o cinese. Scartate: lo-fi ed "epico nordico".
+- **Primo commento:** il rimando al carosello va nel primo commento, che **l'utente pubblica a mano** dopo ogni Reel: "📜 Full translation, context and sources: see the <tema> carousel on @dusty.folios / — / 📜 Traduzione completa, contesto e fonti nel carosello su <tema> in @dusty.folios".
+- **Didascalia del Reel:** come quella del carosello (EN poi IT, fonti, 5 hashtag diversi da quelli del carosello secondo la sezione 3b), con l'**invito mirato dello stesso Reel** al posto di "Send this to someone who needs it." e "🎵 Music: Dusty Folios" nel blocco fonti.
+- File del post: `posts/<cartella del post>/reel-v2-breve.mp4` (ogni nuova versione con nome nuovo).
+- Formato precedente (01–04/12, 21,6–31,2 s, una scena per frase della traduzione, contesto con autore e data): descritto nella versione 1.7 di questa guida.
 
 ---
 
@@ -228,3 +221,4 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 | 1.5 | 02/12/2026 | Pulizia dopo la verifica indipendente: emoji del blocco fonti escluse dal conteggio; link solo nel post.md; formato del blocco fonti con edizione e biblioteca; "Modern English" e "🎵 Music"; etichette della slide 5; regola dei tagli con […]; data del testo nell'etichetta di copertina e Reel; controllo delle righe vicine | sì, 02/12/2026 |
 | 1.6 | 04/12/2026 | Consolidamento dopo il lotto 017–026: slide 2 solo con testo visibile nella pagina e trascrizione fedele; nessuna aggiunta né taglio nascosto nella traduzione; domanda senza a capo forzati; etichetta "Modern English" anche nella slide 3; regole per i fatti d'attualità (agente dedicato, anno giusto, niente esagerazioni, previsioni, ricontrollo il giorno prima); criterio "almeno metà con attualità" del lotto 09–18/12; Reel sul post del giorno (16:00 + 21:00); limite del contesto chiarito (tutto il blocco, conteggio come `words()`); nuovo look dei Reel; evidenziatore fino all'ultima parola tradotta | sì, 04/12/2026 (richiesta dell'utente di consolidare le scelte già prese) |
 | 1.7 | 04/12/2026 | Nuova sezione 3b: hashtag (max 5, composizione 2 specifici + epoca + tema + comunità a rotazione, niente tag fissi, carosello e Reel con set diversi, vietati i generici, controllo con `check_hashtags.py`); aggiornati punto 5 della didascalia, esempio di Catone e didascalia del Reel | sì, 04/12/2026 (richiesta dell'utente: "cambiamo gli hashtag, scegli tu il modo migliore") |
+| 1.8 | 05/12/2026 | Sezione 12 riscritta: Reel "v2 breve" (14,4 s: gancio, una frase evidenziata, colpo di scena, domanda + invito mirato), variante media 19,2 s, generatore `reel_v2.py`, invito mirato anche in didascalia | sì, 05/12/2026 ("Approvati i V2 […] aggiornandoli alla versione breve") |

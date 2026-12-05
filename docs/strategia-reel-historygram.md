@@ -149,3 +149,14 @@ Tempi: il Reel di Cicerone esce domani (05/12) alle 21:00. Se la proposta è app
 - **05/12 mattina: l'utente ha confermato le due prove.** Claude ha spostato in bozza i Reel originali (Cicerone 6b123715bc85def9b1a4fbd1, Ippocrate 6b0fd26b137ce17cbbbf8b1e; data e ora conservate). Le prove restano bozze finché l'utente non le approva dall'app (Claude non può approvare). Primo confronto con i Reel vecchi: statistiche da Buffer il giorno dopo l'uscita (tenuta = tempo medio / durata).
 - Note del verificatore da decidere: apostrofi tipografici ovunque; domanda di Cicerone con due "would" (è la domanda approvata della slide 6); se il v2 viene adottato, aggiornare la guida di stile, sezione 12.
 
+## 10. Adozione del Reel v2 breve (05/12/2026)
+
+- **Decisione dell'utente (05/12):** "Approvati i V2 […] modificando tutti i Reel programmati aggiornandoli alla versione breve e cancella la versione lunga".
+- Convertiti i 12 Reel dal 07/12 al 18/12 nel formato breve: 6 battute = **14,4 s** (gancio 1, frase 2, colpo di scena 1, domanda + invito 2). Unica eccezione **Levett 16,8 s**: il colpo di scena è la frase del libro stesso ("But too many, as often happens, devour the bees’ wealth."), evidenziata sulla pagina, e serve 1 battuta in più per leggerla.
+- La frase sullo schermo è sempre presa parola per parola dalla traduzione già verificata. Dove la frase occupa due gruppi di righe della pagina, l'evidenziatore li percorre in fila (nuova funzione del generatore: `group` può essere una lista, es. `[1, 2]`; `twist_group` evidenzia anche il colpo di scena).
+- Scelte rispetto alla tabella 5.2: Ibn Khaldun e Plinio, proposti nella versione media, sono stati ridotti a una sola frase (Ibn Khaldun: "Early in a dynasty: low rates, large total revenue."; Plinio: "That night it grew so strong, everything seemed to overturn."). León Pinelo usa il colpo di scena di riserva "Chocolate was a craze in Spain.". Tusser: invito accorciato in "Send this to a Christmas overspender." (la riga era troppo larga).
+- Verifica indipendente: nessun errore bloccante; corretti prima del caricamento (1) Levett: colpo di scena con "(like the lawyers of the Commonwealth) […]", prima il taglio non era segnato; (2) Agricola: "He laid out their case" al posto di "He quoted them in full" (riassume i critici, non li cita alla lettera; corretta anche la didascalia del Reel); (3) Íslendingabók: "will see fully grown?" nella domanda del Reel; (4) apostrofo tipografico in "phone’s".
+- File: `posts/<cartella>/reel-v2-breve.mp4`; schede `tools/reel/cfg_v2_<nome>.json`.
+- Buffer: cambiati solo video (anteprima a 1 s) e riga dell'invito; i Reel restano **bozze da approvare**, con data, ora e hashtag invariati.
+- Da fare: dopo ogni uscita, leggere da Buffer il tempo medio di visione e confrontare la tenuta (tempo medio / durata) con i Reel vecchi (17–23 %).
+

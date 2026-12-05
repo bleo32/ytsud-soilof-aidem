@@ -1,0 +1,153 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-06-1200-015/reel-scan.jpg",
+ "label": "GERARD · LONDON · 1597",
+ "wide": [
+  1050,
+  1032,
+  1076
+ ],
+ "mid": [
+  760,
+  1060,
+  900
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1092,
+     922,
+     1422,
+     962
+    ],
+    [
+     94,
+     962,
+     458,
+     1000
+    ]
+   ],
+   "travel": 1.0,
+   "line_cams": [
+    [
+     [
+      1220,
+      1057,
+      850
+     ],
+     [
+      1290,
+      1057,
+      850
+     ]
+    ],
+    [
+     [
+      280,
+      1096,
+      850
+     ],
+     [
+      300,
+      1096,
+      850
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     1246,
+     962,
+     1422,
+     1000
+    ],
+    [
+     94,
+     1000,
+     556,
+     1039
+    ]
+   ],
+   "travel": 1.0,
+   "line_cams": [
+    [
+     [
+      1290,
+      1096,
+      850
+     ],
+     [
+      1320,
+      1096,
+      850
+     ]
+    ],
+    [
+     [
+      290,
+      1135,
+      850
+     ],
+     [
+      350,
+      1135,
+      850
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     462,
+     1039,
+     860,
+     1077
+    ]
+   ],
+   "cam0": [
+    600,
+    1173,
+    850
+   ],
+   "cam1": [
+    720,
+    1173,
+    850
+   ]
+  }
+ ],
+ "radius": 14,
+ "hook": [
+  "1597: a herbalist",
+  "swore geese hatch",
+  "from seashells."
+ ],
+ "blocks": [
+  {
+   "text": [
+    "[…] next come the bird’s legs,",
+    "hanging out […]",
+    "and it hangs on",
+    "only by its beak."
+   ],
+   "group": [
+    1,
+    2
+   ]
+  }
+ ],
+ "twist": [
+  "He swore he’d seen",
+  "the shells himself."
+ ],
+ "cta": "Send this to someone who still believes a myth.",
+ "question": [
+  "What “fact” did you",
+  "believe for years that",
+  "turned out false?"
+ ],
+ "hook_size": 100
+}

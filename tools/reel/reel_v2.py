@@ -25,7 +25,7 @@ def plan(cfg):
         nonlocal t; T.append(dict(kind=kind, t0=t, t1=t + nb * BAR, bars=nb, **k)); t += nb * BAR
     seg('title', 1)
     for i, b in enumerate(cfg['blocks']): seg('tr', 2, i=i)
-    seg('ctx', 1)
+    seg('ctx', cfg.get('twist_bars', 1))
     seg('q', 2)
     return T, t
 
@@ -56,8 +56,21 @@ def stack(lines, y0, sz, wt=500, cl=CREAM, lh=1.2):
 def render(cfg, T, dur, out):
     src = Image.open(cfg['scan']).convert('RGB'); sw0, sh0 = src.size
     scan = Image.new('RGB', (sw0, sh0 + 700), (40, 24, 16)); scan.paste(src, (0, 0)); SW, SH = scan.size
-    groups = cfg['groups']; rtl = cfg.get('rtl', False)
+    rtl = cfg.get('rtl', False); groups = list(cfg['groups'])
     tt = T[0]; trs = [s for s in T if s['kind'] == 'tr']; c = next(s for s in T if s['kind'] == 'ctx'); q = T[-1]
+    def merge(gl):  # una frase su più gruppi della pagina: righe in fila, ognuna con la sua inquadratura
+        if gl is None or isinstance(gl, int): return gl
+        lines, cams = [], []
+        for gi in gl:
+            g = groups[gi]; lines += g['lines']
+            if 'line_cams' in g: cams += g['line_cams']
+            else:
+                n = len(g['lines']); a, b = g['cam0'], g['cam1']
+                for k in range(n): cams.append([[x + (y - x) * k / n for x, y in zip(a, b)], [x + (y - x) * (k + 1) / n for x, y in zip(a, b)]])
+        groups.append(dict(lines=lines, line_cams=cams, travel=max(groups[gi].get('travel', 0.6) for gi in gl))); return len(groups) - 1
+    blocks = [dict(b, group=merge(b.get('group'))) for b in cfg['blocks']]
+    tg = merge(cfg.get('twist_group'))  # colpo di scena che è una frase tradotta: evidenziata anche lei
+    items = [(b['group'], s) for b, s in zip(blocks, trs)] + ([(tg, c)] if tg is not None else [])
     masks = {}
     def gmask(gi):
         if gi not in masks:
@@ -69,8 +82,7 @@ def render(cfg, T, dur, out):
         return masks[gi]
     # passate dell'evidenziatore: dentro il blocco, dal suo inizio, per il 70% del blocco al massimo
     sweeps = []
-    for b, s in zip(cfg['blocks'], trs):
-        gi = b.get('group')
+    for gi, s in items:
         if gi is None: sweeps.append(None); continue
         g = groups[gi]; L = [r[2] - r[0] for r in g['lines']]; tot = sum(L)
         gap = g.get('travel', 0.7) if 'line_cams' in g else 0.0
@@ -80,15 +92,15 @@ def render(cfg, T, dur, out):
         sweeps.append(sw)
     # telecamera: parte larga, va sulla prima riga durante il gancio, segue le righe, torna larga alla fine (loop)
     wide = cfg['wide']; keys = [(0, *wide)]
-    for b, s, sw in zip(cfg['blocks'], trs, sweeps):
-        gi = b.get('group')
+    for (gi, s), sw in zip(items, sweeps):
         if gi is None: keys.append((s['t0'] + 0.8, *cfg['mid'])); continue
         g = groups[gi]
         if 'line_cams' in g:
             keys.append((s['t0'], *g['line_cams'][0][0]))
             for (st, en), (c0, c1) in zip(sw, g['line_cams']): keys.append((st, *c0)); keys.append((en, *c1))
         else: keys.append((s['t0'], *g['cam0'])); keys.append((sw[-1][1], *g['cam1']))
-    keys.append((c['t0'] + 0.6, *cfg['mid'])); keys.append((q['t0'] + 0.6, cfg['mid'][0] + 40, cfg['mid'][1] - 10, cfg['mid'][2]))
+    if tg is None: keys.append((c['t0'] + 0.6, *cfg['mid']))
+    keys.append((q['t0'] + 0.6, cfg['mid'][0] + 40, cfg['mid'][1] - 10, cfg['mid'][2]))
     keys.append((dur, *wide)); keys.sort(key=lambda k: k[0])
     def cam(t):
         for (t0, *a), (t1, *b) in zip(keys, keys[1:]):
@@ -124,19 +136,19 @@ def render(cfg, T, dur, out):
     LOOP = 0.45  # ultimi decimi: torna il gancio, così il Reel riparte senza stacco
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
-    first_g = next((b['group'] for b in cfg['blocks'] if b.get('group') is not None), 0)
+    first_g = next((b['group'] for b in blocks if b['group'] is not None), 0)
     for nf in range(int(round(dur * FPS))):
         t = nf / FPS; cx, cy, h = cam(t); w = h * W / H
         x0 = min(max(cx - w / 2, 0), SW - w); y0 = min(max(cy - h / 2, 0), SH - h); box = (x0, y0, x0 + w, y0 + h)
         fr = scan.resize((W, H), Image.BICUBIC, box=box); xs = x0 + (np.arange(W) + 0.5) * w / W
         hl = np.zeros((H, W), np.float32); fo = 1 - ss(dur - 0.9, dur - 0.2, t)
-        for bi, (b, sw) in enumerate(zip(cfg['blocks'], sweeps)):
+        for bi, ((gi, _s), sw) in enumerate(zip(items, sweeps)):
             if sw is None: continue
-            g = groups[b['group']]
-            nxt = trs[bi + 1] if bi + 1 < len(trs) and cfg['blocks'][bi + 1].get('group') is None else None
+            g = groups[gi]
+            nxt = trs[bi + 1] if bi + 1 < len(trs) and blocks[bi + 1]['group'] is None else None
             off = 1 - ss(nxt['t0'] - 0.1, nxt['t0'] + 0.3, t) if nxt else 1.0  # frase dopo senza riga sulla pagina: si spegne
             if off <= 0.001: continue
-            for r, m, (a, bb) in zip(g['lines'], gmask(b['group']), sw):
+            for r, m, (a, bb) in zip(g['lines'], gmask(gi), sw):
                 pr = lin(a, bb, t)
                 if pr <= 0: continue
                 mc = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).resize((W, H), Image.BILINEAR, box=box), dtype=np.float32) / 255

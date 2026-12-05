@@ -67,3 +67,12 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
 - Carosello: #heroofalexandria #vendingmachine #ancienttech #automation #historyofscience
 - Reel: #heroofalexandria #vendingmachine #ancientinventions #engineering #robotics
+
+## Reel v2 breve (05/12/2026)
+- Decisione dell'utente del 05/12: tutti i Reel in coda passano al formato v2 breve (guida di stile, sezione 12).
+- File: `reel-v2-breve.mp4` (14,4 s), scheda `tools/reel/cfg_v2_022.json`, generatore `tools/reel/reel_v2.py`.
+- Gancio: "Insert coin, get water. 2,000 years ago."
+- Frase (dalla traduzione verificata): "A vessel: drop in a five-drachma coin, out comes water […]."
+- Colpo di scena: "Designed by Hero of Alexandria, 1st century AD."
+- Domanda: "Which job would you never hand over to a machine?" · invito: "Send this to an engineer."
+- Buffer 6b1271adbfab66921bd41678: sostituiti il video e la riga dell'invito della didascalia ("Send this to an engineer." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.

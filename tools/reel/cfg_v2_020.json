@@ -1,0 +1,151 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-12-1600-020/source-page.jpg",
+ "label": "LEÓN PINELO · MADRID · 1636",
+ "wide": [
+  1300,
+  2300,
+  1700
+ ],
+ "mid": [
+  1300,
+  2500,
+  1250
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     670,
+     2120,
+     1945,
+     2285
+    ]
+   ],
+   "cam0": [
+    1100,
+    2370,
+    1250
+   ],
+   "cam1": [
+    1500,
+    2370,
+    1250
+   ]
+  },
+  {
+   "lines": [
+    [
+     675,
+     2288,
+     1950,
+     2420
+    ],
+    [
+     820,
+     2425,
+     1755,
+     2530
+    ]
+   ],
+   "travel": 0.8,
+   "line_cams": [
+    [
+     [
+      1100,
+      2520,
+      1250
+     ],
+     [
+      1500,
+      2520,
+      1250
+     ]
+    ],
+    [
+     [
+      1150,
+      2640,
+      1250
+     ],
+     [
+      1400,
+      2640,
+      1250
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     680,
+     2528,
+     1950,
+     2642
+    ],
+    [
+     730,
+     2645,
+     1925,
+     2750
+    ]
+   ],
+   "travel": 0.8,
+   "line_cams": [
+    [
+     [
+      1100,
+      2750,
+      1250
+     ],
+     [
+      1500,
+      2750,
+      1250
+     ]
+    ],
+    [
+     [
+      1100,
+      2860,
+      1250
+     ],
+     [
+      1500,
+      2860,
+      1250
+     ]
+    ]
+   ]
+  }
+ ],
+ "hook": [
+  "Does chocolate",
+  "break the fast?",
+  "A 1636 book asks."
+ ],
+ "blocks": [
+  {
+   "text": [
+    "A moral question:",
+    "does chocolate break",
+    "the Church fast?"
+   ],
+   "group": [
+    0,
+    1
+   ]
+  }
+ ],
+ "twist": [
+  "Chocolate was",
+  "a craze in Spain."
+ ],
+ "cta": "Send this to a chocolate addict.",
+ "question": [
+  "Which treat would you",
+  "never give up,",
+  "even for a day?"
+ ],
+ "hook_size": 100
+}

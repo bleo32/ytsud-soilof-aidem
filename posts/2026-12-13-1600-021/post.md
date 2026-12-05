@@ -71,3 +71,12 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
 - Carosello: #beekeeping #honeybees #pollinators #17thcentury #bookhistory
 - Reel: #beekeeping #honeybees #savethebees #historyhumor #oldbooks
+
+## Reel v2 breve (05/12/2026)
+- Decisione dell'utente del 05/12: tutti i Reel in coda passano al formato v2 breve (guida di stile, sezione 12).
+- File: `reel-v2-breve.mp4` (16,8 s), scheda `tools/reel/cfg_v2_021.json`, generatore `tools/reel/reel_v2.py`.
+- Gancio: "In 1634, a beekeeper compared drones to lawyers."
+- Frase (dalla traduzione verificata): "Drones help the bees, as long as they stay few (much like our lawyers)."
+- Colpo di scena (frase del libro, evidenziata): "But too many, as often happens, devour the bees’ wealth (like the lawyers of the Commonwealth) […]" (dopo la verifica: prima mancava il "[…]" e la battuta sugli avvocati)
+- Domanda: "Ever worked with someone who eats honey but never makes it?" · invito: "Send this to a lawyer friend."
+- Buffer 6b1271acd6295805229aff61: sostituiti il video e la riga dell'invito della didascalia ("Send this to a lawyer friend." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.

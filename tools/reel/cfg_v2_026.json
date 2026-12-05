@@ -1,0 +1,129 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-18-1600-026/source-page.jpg",
+ "label": "THOMAS TUSSER · ENGLAND · 1573",
+ "wide": [
+  1000,
+  1660,
+  1250
+ ],
+ "mid": [
+  1000,
+  1750,
+  1000
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     522,
+     1488,
+     1494,
+     1552
+    ]
+   ],
+   "cam0": [
+    800,
+    1655,
+    1000
+   ],
+   "cam1": [
+    1200,
+    1655,
+    1000
+   ]
+  },
+  {
+   "lines": [
+    [
+     576,
+     1556,
+     1462,
+     1616
+    ]
+   ],
+   "cam0": [
+    800,
+    1720,
+    1000
+   ],
+   "cam1": [
+    1200,
+    1720,
+    1000
+   ]
+  },
+  {
+   "lines": [
+    [
+     524,
+     1674,
+     1504,
+     1740
+    ],
+    [
+     578,
+     1744,
+     1390,
+     1800
+    ]
+   ],
+   "travel": 0.8,
+   "line_cams": [
+    [
+     [
+      800,
+      1840,
+      1000
+     ],
+     [
+      1200,
+      1840,
+      1000
+     ]
+    ],
+    [
+     [
+      800,
+      1905,
+      1000
+     ],
+     [
+      1100,
+      1905,
+      1000
+     ]
+    ]
+   ]
+  }
+ ],
+ "hook": [
+  "In 1573, a farming",
+  "manual already",
+  "said it:"
+ ],
+ "blocks": [
+  {
+   "text": [
+    "At Christmas, play",
+    "and make good cheer,",
+    "for Christmas comes",
+    "but once a year."
+   ],
+   "group": [
+    0,
+    1
+   ]
+  }
+ ],
+ "twist": [
+  "Thomas Tusser wrote all",
+  "his farming advice in rhyme."
+ ],
+ "cta": "Send this to a Christmas overspender.",
+ "question": [
+  "Which Christmas tradition",
+  "would you never cut,",
+  "even on a budget?"
+ ],
+ "hook_size": 100
+}

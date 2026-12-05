@@ -69,3 +69,12 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
 - Carosello: #vesuvius #pompeii #plinytheyounger #campiflegrei #volcanoes
 - Reel: #vesuvius #pompeii #earthquakes #romanhistory #naples
+
+## Reel v2 breve (05/12/2026)
+- Decisione dell'utente del 05/12: tutti i Reel in coda passano al formato v2 breve (guida di stile, sezione 12).
+- File: `reel-v2-breve.mp4` (14,4 s), scheda `tools/reel/cfg_v2_023.json`, generatore `tools/reel/reel_v2.py`.
+- Gancio: "Before Vesuvius erupted, the earth shook for days."
+- Frase (dalla traduzione verificata): "That night it grew so strong, everything seemed to overturn."
+- Colpo di scena: "Pliny was 17, watching from Misenum."
+- Domanda: "Could you live next to a volcano for the view?" · invito: "Send this to someone who lives near a volcano."
+- Buffer 6b1271eb8bc82fb2c616bc85: sostituiti il video e la riga dell'invito della didascalia ("Send this to someone who lives near a volcano." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.

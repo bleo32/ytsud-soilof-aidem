@@ -1,0 +1,152 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-06-1730-016/reel-scan.jpg",
+ "label": "LEO AFRICANUS · TIMBUKTU · 1526",
+ "wide": [
+  560,
+  503,
+  1100
+ ],
+ "mid": [
+  1100,
+  560,
+  1000
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     230,
+     338,
+     1410,
+     398
+    ]
+   ],
+   "cam0": [
+    450,
+    503,
+    1000
+   ],
+   "cam1": [
+    1200,
+    503,
+    1000
+   ]
+  },
+  {
+   "lines": [
+    [
+     1427,
+     338,
+     2128,
+     398
+    ],
+    [
+     20,
+     400,
+     968,
+     462
+    ]
+   ],
+   "travel": 1.2,
+   "line_cams": [
+    [
+     [
+      1650,
+      503,
+      1000
+     ],
+     [
+      1900,
+      503,
+      1000
+     ]
+    ],
+    [
+     [
+      300,
+      566,
+      1000
+     ],
+     [
+      700,
+      566,
+      1000
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     970,
+     400,
+     2128,
+     462
+    ],
+    [
+     16,
+     464,
+     444,
+     522
+    ]
+   ],
+   "travel": 1.2,
+   "line_cams": [
+    [
+     [
+      1180,
+      566,
+      1000
+     ],
+     [
+      1900,
+      566,
+      1000
+     ]
+    ],
+    [
+     [
+      280,
+      628,
+      1000
+     ],
+     [
+      300,
+      628,
+      1000
+     ]
+    ]
+   ]
+  }
+ ],
+ "hook": [
+  "Timbuktu, c. 1510:",
+  "the best business",
+  "was… books."
+ ],
+ "blocks": [
+  {
+   "text": [
+    "Many handwritten books",
+    "are also sold […]:",
+    "they make more profit than",
+    "all the other goods."
+   ],
+   "group": [
+    1,
+    2
+   ]
+  }
+ ],
+ "twist": [
+  "He saw Timbuktu’s",
+  "book trade himself."
+ ],
+ "cta": "Send this to a book lover.",
+ "question": [
+  "Would you risk",
+  "your life to save",
+  "a book?"
+ ],
+ "hook_size": 100
+}

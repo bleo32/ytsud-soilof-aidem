@@ -133,8 +133,8 @@ P.append(dict(
    translation=[["Digging for metals", "lays waste to the fields."], ["With the woods cut down,", "birds and beasts vanish."], ["The washing poisons rivers,", "killing fish or driving them away."]],
    context=["Georgius Agricola · De re metallica · 1556", "He then defended mining."],
    question=["Do you know", "where your phone's", "metals come from?"]),
- rcap_en="In 1556, mining already had its critics.\nAgricola quoted them in full: ruined fields, felled forests, poisoned rivers. Then he defended mining.",
- rcap_it="Nel 1556 le miniere avevano già i loro critici.\nAgricola li citò per intero: campi rovinati, boschi abbattuti, fiumi avvelenati. Poi difese le miniere.",
+ rcap_en="In 1556, mining already had its critics.\nAgricola laid out their case at length: ruined fields, felled forests, poisoned rivers. Then he defended mining.",
+ rcap_it="Nel 1556 le miniere avevano già i loro critici.\nAgricola espose a lungo le loro ragioni: campi rovinati, boschi abbattuti, fiumi avvelenati. Poi difese le miniere.",
 ))
 
 P.append(dict(

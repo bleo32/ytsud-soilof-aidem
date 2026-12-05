@@ -70,3 +70,12 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
 - Carosello: #ibnkhaldun #muqaddimah #economics #taxes #islamichistory
 - Reel: #ibnkhaldun #muqaddimah #laffercurve #northafrica #economichistory
+
+## Reel v2 breve (05/12/2026)
+- Decisione dell'utente del 05/12: tutti i Reel in coda passano al formato v2 breve (guida di stile, sezione 12).
+- File: `reel-v2-breve.mp4` (14,4 s), scheda `tools/reel/cfg_v2_018.json`, generatore `tools/reel/reel_v2.py`.
+- Gancio: "Low taxes, more revenue? Written in 1377."
+- Frase (dalla traduzione verificata): "Early in a dynasty: low rates, large total revenue."
+- Colpo di scena: "Arthur Laffer later credited him."
+- Domanda: "Would you work more if you kept more of your pay?" · invito: "Send this to your economics friend."
+- Buffer 6b12717bd3e9383dde5b844c: sostituiti il video e la riga dell'invito della didascalia ("Send this to your economics friend." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.

@@ -44,11 +44,11 @@ File pubblicati: `slide-01-cover.jpg`, `slide-02.jpg`, `slide-03.jpg`, `slide-04
 Didascalia Reel:
 
 In 1556, mining already had its critics.
-Agricola quoted them in full: ruined fields, felled forests, poisoned rivers. Then he defended mining.
+Agricola laid out their case at length: ruined fields, felled forests, poisoned rivers. Then he defended mining.
 Send this to someone who needs it.
 —
 Nel 1556 le miniere avevano già i loro critici.
-Agricola li citò per intero: campi rovinati, boschi abbattuti, fiumi avvelenati. Poi difese le miniere.
+Agricola espose a lungo le loro ragioni: campi rovinati, boschi abbattuti, fiumi avvelenati. Poi difese le miniere.
 
 📜 Georgius Agricola, De re metallica (1556), book 1
 🏛 De re metallica libri XII, Basel: Froben & Episcopius 1556, p. 5 – Smithsonian Libraries (via Internet Archive)
@@ -66,3 +66,12 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
 - Carosello: #agricola #deremetallica #mining #environment #renaissance
 - Reel: #agricola #deremetallica #deepseamining #historyofscience #earlyprintedbooks
+
+## Reel v2 breve (05/12/2026)
+- Decisione dell'utente del 05/12: tutti i Reel in coda passano al formato v2 breve (guida di stile, sezione 12).
+- File: `reel-v2-breve.mp4` (14,4 s), scheda `tools/reel/cfg_v2_019.json`, generatore `tools/reel/reel_v2.py`.
+- Gancio: "In 1556, mining already had its critics."
+- Frase (dalla traduzione verificata): "The washing poisons rivers, killing fish or driving them away."
+- Colpo di scena: "He laid out their case, then defended mining." (dopo la verifica: Agricola riassume le tesi dei critici, non le cita alla lettera)
+- Domanda: "Do you know where your phone's metals come from?" · invito: "Send this to someone with a new phone."
+- Buffer 6b12717ccdf2d3a0413be5d8: sostituiti il video e la riga dell'invito della didascalia ("Send this to someone with a new phone." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.

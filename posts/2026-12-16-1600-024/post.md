@@ -68,3 +68,12 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
 - Carosello: #islendingabok #iceland #vikings #forests #deforestation
 - Reel: #islendingabok #iceland #reforestation #oldnorse #medievalhistory
+
+## Reel v2 breve (05/12/2026)
+- Decisione dell'utente del 05/12: tutti i Reel in coda passano al formato v2 breve (guida di stile, sezione 12).
+- File: `reel-v2-breve.mp4` (14,4 s), scheda `tools/reel/cfg_v2_024.json`, generatore `tools/reel/reel_v2.py`.
+- Gancio: "Iceland was once covered in trees."
+- Frase (dalla traduzione verificata): "At that time Iceland was wooded from mountain to shore."
+- Colpo di scena: "Today forests cover about 2% of it."
+- Domanda: "Would you plant a tree only your grandchildren will see fully grown?" (nel Reel aggiunto "fully" dopo la verifica; la slide 6 resta com'è) · invito: "Send this to someone who’s been to Iceland."
+- Buffer 6b1271ecd3e9383dde5bb019: sostituiti il video e la riga dell'invito della didascalia ("Send this to someone who’s been to Iceland." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.

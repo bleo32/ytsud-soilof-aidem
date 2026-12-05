@@ -70,3 +70,12 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
 - Carosello: #christmas #thomastusser #tudorhistory #proverbs #farminghistory
 - Reel: #christmas #thomastusser #christmastraditions #tudorengland #oldbooks
+
+## Reel v2 breve (05/12/2026)
+- Decisione dell'utente del 05/12: tutti i Reel in coda passano al formato v2 breve (guida di stile, sezione 12).
+- File: `reel-v2-breve.mp4` (14,4 s), scheda `tools/reel/cfg_v2_026.json`, generatore `tools/reel/reel_v2.py`.
+- Gancio: "In 1573, a farming manual already said it:"
+- Frase (dalla traduzione verificata): "At Christmas, play and make good cheer, for Christmas comes but once a year."
+- Colpo di scena: "Thomas Tusser wrote all his farming advice in rhyme."
+- Domanda: "Which Christmas tradition would you never cut, even on a budget?" · invito: "Send this to a Christmas overspender."
+- Buffer 6b1271eecdf2d3a0413c12e9: sostituiti il video e la riga dell'invito della didascalia ("Send this to a Christmas overspender." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.

@@ -1,0 +1,127 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-16-1600-024/source-page.jpg",
+ "label": "ARI THE WISE · ICELAND · c. 1130",
+ "wide": [
+  1650,
+  700,
+  1300
+ ],
+ "mid": [
+  1150,
+  700,
+  1100
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1745,
+     425,
+     2000,
+     507
+    ],
+    [
+     148,
+     530,
+     2000,
+     618
+    ]
+   ],
+   "travel": 1.0,
+   "line_cams": [
+    [
+     [
+      1850,
+      615,
+      1100
+     ],
+     [
+      1900,
+      615,
+      1100
+     ]
+    ],
+    [
+     [
+      450,
+      720,
+      1100
+     ],
+     [
+      1700,
+      720,
+      1100
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     148,
+     638,
+     2000,
+     724
+    ],
+    [
+     147,
+     745,
+     590,
+     830
+    ]
+   ],
+   "travel": 1.0,
+   "line_cams": [
+    [
+     [
+      450,
+      830,
+      1100
+     ],
+     [
+      1700,
+      830,
+      1100
+     ]
+    ],
+    [
+     [
+      450,
+      935,
+      1100
+     ],
+     [
+      500,
+      935,
+      1100
+     ]
+    ]
+   ]
+  }
+ ],
+ "hook": [
+  "Iceland was once",
+  "covered in trees."
+ ],
+ "blocks": [
+  {
+   "text": [
+    "At that time Iceland",
+    "was wooded",
+    "from mountain to shore."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "Today forests cover",
+  "about 2% of it."
+ ],
+ "cta": "Send this to someone who’s been to Iceland.",
+ "question": [
+  "Would you plant a tree",
+  "only your grandchildren",
+  "will see fully grown?"
+ ],
+ "hook_size": 100
+}

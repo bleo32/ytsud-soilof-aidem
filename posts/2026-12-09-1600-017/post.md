@@ -70,3 +70,12 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per carosello e Reel. Aggiornati anche in Buffer.
 - Carosello: #ramazzini #occupationalhealth #historyofmedicine #deskjob #italianhistory
 - Reel: #ramazzini #officelife #ergonomics #medicalhistory #rarebooks
+
+## Reel v2 breve (05/12/2026)
+- Decisione dell'utente del 05/12: tutti i Reel in coda passano al formato v2 breve (guida di stile, sezione 12).
+- File: `reel-v2-breve.mp4` (14,4 s), scheda `tools/reel/cfg_v2_017.json`, generatore `tools/reel/reel_v2.py`.
+- Gancio: "1700: a doctor’s warning about sitting all day."
+- Frase (dalla traduzione verificata): "Scholars: […] busy minds and brains, idle bodies, suffer almost every ill of a sitting life […]."
+- Colpo di scena: "Standing all day, he added, is no better."
+- Domanda: "Be honest: how many hours have you sat today?" · invito: "Send this to someone glued to a desk."
+- Buffer 6b12715cd3e9383dde5b7a7d: sostituiti il video e la riga dell'invito della didascalia ("Send this to someone glued to a desk." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.
