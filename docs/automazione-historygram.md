@@ -19,7 +19,7 @@ Aggiornato il 05/12/2026 (punto della situazione chiesto dall'utente, sezione qu
 2. **Ogni mattina, Claude (su richiesta):** leggere le statistiche dei Reel v2 e calcolare la tenuta; dopo 6–8 Reel decidere se la durata resta 14,4 s.
 3. **Prima delle uscite:** ricontrollo dei fatti d'attualità di 018 (dazi, 09/12), 019 (certificazione NOAA, il 10/12 su richiesta dell'utente) e 020 (EUDR, 11/12).
 4. **Entro il 14/12 circa:** preparare i post dal 19/12 in poi (nuovo lotto con Reel v2 dall'inizio).
-5. Decisioni aperte (sezione in fondo): Buffer Essentials, attività pianificate, musica giapponese e cinese nel generatore, slide 6 dell'Íslendingabók ("grown" → "fully grown"?).
+5. Decisioni aperte (sezione in fondo): Buffer Essentials, attività pianificate, musica giapponese e cinese nel generatore.
 
 ## Account
 - Instagram: **@dusty.folios** (creato come @historygram2026, rinominato il 29/11/2026). Account professionale **Creator**.
@@ -242,7 +242,7 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 ## Da verificare
 - Cosa succede approvando una bozza quando i programmati sono già 10 (atteso: errore).
 - Se l'attività pianificata riesce a fare da sola tutto il flusso (Canva, copertina, Reel, GitHub, Buffer).
-- Se cancellare in Buffer un post in stato "error" ma uscito su Instagram tocca il post su Instagram: il 05/12 l'utente ha cancellato 005, 006, 009 e 010; le copie "via network" restano in Buffer (indizio che su Instagram ci sono ancora). Da confermare sul profilo.
+- Se cancellare in Buffer un post in stato "error" ma uscito su Instagram tocca il post su Instagram: il 05/12 l'utente ha cancellato 005, 006, 009 e 010; le copie "via network" restano in Buffer (indizio che su Instagram ci sono ancora). Da confermare sul profilo (non ancora controllato).
 - Verificati: i processi lasciati in background nello spazio di lavoro **si fermano a fine turno** (04/12: 4 Reel da rifare); le bozze create con `customScheduled` + `saveToDraft` conservano data e ora (04/12); le bozze non contano nel limite (30/11); carosello 4:5 e Reel via Buffer su account Creator (30/11 e 01/12); primo commento solo a pagamento (01/12); Claude non può approvare le bozze (01/12); l'errore "potential spam" di Buffer non significa che il post non sia uscito (02/12, 005 e 006); i post in errore non contano tra i programmati (02/12); Claude può spostare un programmato in bozza (02/12); un Reel da Buffer (Lindisfarne, 03/12) è uscito senza falso errore; il falso errore non riduce la visibilità dei caroselli (test 005/006 contro 007/008, 04/12); Claude può cambiare data e ora di un programmato senza toccarne lo stato (04/12).
 
 ## Decisioni prese
@@ -283,10 +283,10 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
   - decisioni dell'utente dopo il riepilogo: **slide 2 di Seneca (025) va bene così**; **prima dell'uscita di Agricola (019, 11/12) l'utente chiederà a Claude di verificare se è uscita la certificazione NOAA** sull'estrazione dai fondali (se sì, aggiornare slide 5 e didascalia con nomi di file nuovi);
   - limite del contesto nel Reel (≤ 11 parole): vale per **tutto il blocco** (riga con autore e data + frase), contato come `words()` del generatore, che non conta "·". Tutti i Reel 017–026 sono entro il limite (8–11). Il conteggio a 12–13 della verifica contava i "·" come parole. Il limite serve a far stare il contesto in 2 battute (11 / 3 parole al secondo + 0,8 s = 4,5 s ≤ 4,8 s).
 
+- 05/12 (sera), decisioni dell'utente dopo il punto della situazione: (1) i post in errore li ha cancellati da Buffer perché ingombravano la vista della coda (nota: i post in errore non contano nel limite dei 10 programmati, verificato il 02/12); (2) la slide 6 dell'Íslendingabók (024) resta con "will see grown?", diversa dalla domanda del Reel ("will see fully grown?").
 - 05/12 (richiesta dell'utente "Approvati i V2 […] aggiornandoli alla versione breve e cancella la versione lunga"): **Reel v2 breve adottato** per tutti i Reel dal 07/12 (14,4 s; Levett 16,8 s); guida di stile v1.8, sezione 12; dettagli in `claude/strategia-reel-historygram.md`, sezione 10. Le prove di Cicerone (breve) e Ippocrate (media) del 05 e 06/12 sono programmate; i loro Reel lunghi originali sono stati cancellati dall'utente.
 
 ## Decisioni aperte
-- Slide 6 dell'Íslendingabók (024): la domanda dice "will see grown?"; nel Reel è diventata "will see fully grown?" dopo la verifica. Allineare anche la slide 6 (nuova esportazione da Canva, nome nuovo)?
 - Test di visibilità **chiuso il 04/12**: si continua con Buffer (vedi "Strumento di pubblicazione"). Tempo di visione dei Reel (5–6 s su ~31 s): in prova il Reel v2 breve dal 05/12.
 - Proposte della verifica del 04/12: (1) contrasto e (2) sfarfallio del gancio **risolti** dal 04/12 con il nuovo look (Reel 017–026; i Reel già fatti restano come sono); (3) invito "Send this to…" ora mirato per ogni Reel (Reel v2, 05/12); ancora da decidere: (4) "Rome" nell'etichetta di Cicerone indica la civiltà, non il luogo di scrittura.
 - Punti minori della verifica del 02/12 non ancora corretti: tagli segnati con "…" invece di […] (005, 007, 015, 016); etichetta di 007 senza luogo; credito della slide 2 di 014 senza licenza; gancio di 009 che dà già la risposta; affermazione su Obama nel 006 con una sola fonte.
