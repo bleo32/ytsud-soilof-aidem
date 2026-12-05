@@ -54,7 +54,7 @@ P.append(dict(
  hook=["Beaver tail", "on a fast day?", "Written c. 1191."],
  box=(545, 550, 2165, 2575), gs=700,
  hl=[(780, 1160, 1235, 1222), (1413, 1232, 1925, 1292), (568, 1295, 1778, 1362)],
- s2crop=(560, 880, 1930, 1758),
+ s2crop=(470, 860, 2015, 1850),
  s2text="Unde et in Germania, arctoisque regionibus, ubi abundant beveres, caudis hujusmodi, piscium ut aiunt naturam tam sapore quam colore sortitis, viri etiam magni et religiosi jejuniorum tempore pro pisce vescuntur.",
  s2credit="Gerald of Wales, Itinerarium Kambriae, ed. J. F. Dimock, London 1868 · University of Toronto · Public domain",
  s2arrow='TRANSLATION →',
