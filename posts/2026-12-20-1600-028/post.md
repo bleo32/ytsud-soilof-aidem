@@ -1,0 +1,70 @@
+# Post 028 – beaver tails
+
+- Uscita prevista: carosello 20/12/2026 16:00, Reel 20/12/2026 21:00 (Europe/Rome)
+- Stato: bozze Buffer da approvare (regola fino al 29/12/2026)
+- Design Canva: DAHc5bGZicI (cartella dusty.folios)
+- Origine: spunto dell'utente nelle Ideas di Buffer, verificato il 05/12/2026 (vedi `claude/spunti-reel-historygram.md`)
+
+## Fonti
+- Immagine: Giraldi Cambrensis Opera, vol. VI (Itinerarium Kambriae), ed. Dimock, Londra 1868, p. 118 – https://archive.org/details/giraldicambrensi06gira/page/n201/mode/1up (immagine n201) – PIMS – University of Toronto – **Nessuna licenza indicata – eccezione del 30/11/2026 (stampa del 1868)**
+- 📜 Gerald of Wales, Itinerarium Kambriae (c. 1191), II.3
+- 🏛 Giraldi Cambrensis Opera, vol. VI, ed. J. F. Dimock, London: Longmans, Green, Reader & Dyer 1868, p. 118 – University of Toronto (via Internet Archive)
+- ⚖️ Public domain (1868 printing)
+- Slide 5: Il castoro è un roditore (mammifero); la coda piatta e squamosa serve da timone e da riserva di grasso. Fonti: enciclopedie e schede zoologiche (da confermare dal verificatore). Affidabilità 5/5.
+- Traduzione: Dusty Folios.
+
+## Note per il revisore
+- Lo stesso passo, quasi uguale, è nella Topographia Hibernica (nota 1 della p. 118: ed. Dimock vol. V, p. 59).
+- Il colpo di scena del Reel riassume la frase successiva del libro ("Videtur tamen, quod juris in toto quoad totum, hoc in parte quoad partem…").
+- "religiosi" = religiosi (membri di ordini): mai "monks".
+- Spunto dell'utente ("i castori erano pesci") corretto: si mangiava solo la coda, nei digiuni.
+
+## Didascalia carosello
+
+A writer in 1191 explained why some great and religious men ate beaver tail on fast days.
+Gerald of Wales tells the same story in his book on Ireland too. He records the custom, then raises a doubt: if the beaver is not a fish, how can its tail be?
+—
+Uno scrittore nel 1191 spiegò perché alcuni grandi uomini e religiosi mangiavano coda di castoro nei giorni di digiuno.
+Gerald of Wales racconta la stessa storia anche nel suo libro sull'Irlanda. Riporta l'usanza, poi solleva un dubbio: se il castoro non è un pesce, come può esserlo la sua coda?
+
+📜 Gerald of Wales, Itinerarium Kambriae (c. 1191), II.3
+🏛 Giraldi Cambrensis Opera, vol. VI, ed. J. F. Dimock, London: Longmans, Green, Reader & Dyer 1868, p. 118 – University of Toronto (via Internet Archive)
+⚖️ Public domain (1868 printing)
+✍️ Traduzione: Dusty Folios
+
+#geraldofwales #beavers #medievalwales #lent #medievalhistory
+
+## Slide
+1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today we know
+6. "What rule have you bent with a very clever excuse?"
+- Buffer carosello: (da creare)
+
+## Reel (v2 breve)
+
+- Video: `reel-v2-breve.mp4`, scheda `tools/reel/cfg_v2_028.json`
+- Gancio: Beaver tail on a fast day? Written c. 1191.
+- Frase: […] even great and religious men eat these tails as fish in times of fasting […].
+- Colpo di scena: Gerald had doubts: the tail is still beaver.
+- Domanda: What rule have you bent with a very clever excuse? / Invito: Send this to a loophole expert.
+- Buffer Reel: (da creare)
+
+Didascalia Reel:
+
+Beaver tail on a fast day? Written c. 1191.
+In Germany and the north, Gerald of Wales reports, even great and religious men ate it as fish, because it tasted like fish. Gerald was not so sure.
+Send this to a loophole expert.
+—
+Coda di castoro nei giorni di digiuno? Scritto intorno al 1191.
+In Germania e nel nord, racconta Gerald of Wales, persino grandi uomini e religiosi la mangiavano come pesce, perché ne aveva il sapore. Gerald non ne era così convinto.
+
+📜 Gerald of Wales, Itinerarium Kambriae (c. 1191), II.3
+🏛 Giraldi Cambrensis Opera, vol. VI, ed. J. F. Dimock, London: Longmans, Green, Reader & Dyer 1868, p. 118 – University of Toronto (via Internet Archive)
+⚖️ Public domain (1868 printing)
+✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+
+#geraldofwales #beavers #wildlife #fasting #bookhistory
+
+Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
+> 📜 Full translation, context and sources: see the beaver tails carousel on @dusty.folios
+> —
+> 📜 Traduzione completa, contesto e fonti nel carosello su code di castoro in @dusty.folios
