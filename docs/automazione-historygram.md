@@ -5,7 +5,7 @@ Aggiornato il 05/12/2026 (punto della situazione chiesto dall'utente, sezione qu
 ## Punto della situazione (05/12/2026)
 
 **Dove siamo**
-- Pagina @dusty.folios attiva dal 30/11/2026: **20 post pubblicati** in 6 giorni (12 caroselli 001–012 e 4 Reel: Hávamál, Saadi, Lindisfarne, Hitopadesha; dal 05/12 un carosello alle 16:00 e il suo Reel alle 21:00).
+- Pagina @dusty.folios attiva dal 30/11/2026: **16 post pubblicati** in 6 giorni (12 caroselli 001–012 e 4 Reel: Hávamál, Saadi, Lindisfarne, Hitopadesha; dal 05/12 un carosello alle 16:00 e il suo Reel alle 21:00).
 - **Scorta pronta fino al 18/12 sera** (14 caroselli + 14 Reel). Dal 19/12 non c'è niente: è il prossimo lavoro grosso.
 - Buffer (letto il 05/12): **10 programmati su 10** (carosello + Reel dal 05 al 09/12) e **18 bozze** (dal 10 al 18/12). Il limite è pieno: le bozze si possono approvare solo man mano che i post escono (ogni giorno si liberano 2 posti). I post in errore li ha cancellati l'utente il 05/12.
 
