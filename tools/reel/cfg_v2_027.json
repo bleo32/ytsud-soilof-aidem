@@ -1,0 +1,131 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-19-1600-027/source-page.jpg",
+ "label": "JUVENAL · ROME · 2ND CENTURY",
+ "wide": [
+  1280,
+  900,
+  1400
+ ],
+ "mid": [
+  1250,
+  950,
+  1100
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1100,
+     759,
+     1446,
+     797
+    ],
+    [
+     900,
+     797,
+     1556,
+     835
+    ]
+   ],
+   "travel": 0.9,
+   "line_cams": [
+    [
+     [
+      1230,
+      899,
+      900
+     ],
+     [
+      1320,
+      899,
+      900
+     ]
+    ],
+    [
+     [
+      1155,
+      937,
+      900
+     ],
+     [
+      1303,
+      937,
+      900
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     900,
+     834,
+     1531,
+     871
+    ],
+    [
+     902,
+     871,
+     1520,
+     909
+    ]
+   ],
+   "travel": 0.9,
+   "line_cams": [
+    [
+     [
+      1155,
+      973,
+      900
+     ],
+     [
+      1278,
+      973,
+      900
+     ]
+    ],
+    [
+     [
+      1158,
+      1011,
+      900
+     ],
+     [
+      1267,
+      1011,
+      900
+     ]
+    ]
+   ]
+  }
+ ],
+ "hook": [
+  "Ancient Rome:",
+  "never go out to dinner",
+  "without a will."
+ ],
+ "hook_size": 100,
+ "blocks": [
+  {
+   "text": [
+    "[…] there are as many deaths",
+    "as open, watchful windows",
+    "as you pass that night."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "So pray, carrying this pitiful",
+  "wish: that they be content",
+  "to empty their wide basins."
+ ],
+ "cta": "Send this to someone who walks home late.",
+ "question": [
+  "What's the dumbest",
+  "danger you've survived",
+  "on a night out?"
+ ],
+ "twist_group": 1,
+ "twist_bars": 2
+}

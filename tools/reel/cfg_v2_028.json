@@ -1,0 +1,103 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-20-1600-028/source-page.jpg",
+ "label": "GERALD OF WALES · WALES · C. 1191",
+ "wide": [
+  1150,
+  1350,
+  1600
+ ],
+ "mid": [
+  1250,
+  1400,
+  1200
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     776,
+     1160,
+     1239,
+     1224
+    ],
+    [
+     1409,
+     1232,
+     1929,
+     1294
+    ],
+    [
+     564,
+     1295,
+     1782,
+     1364
+    ]
+   ],
+   "travel": 0.7,
+   "line_cams": [
+    [
+     [
+      960,
+      1339,
+      1100
+     ],
+     [
+      1055,
+      1339,
+      1100
+     ]
+    ],
+    [
+     [
+      1615,
+      1410,
+      1100
+     ],
+     [
+      1720,
+      1410,
+      1100
+     ]
+    ],
+    [
+     [
+      877,
+      1476,
+      1100
+     ],
+     [
+      1469,
+      1476,
+      1100
+     ]
+    ]
+   ]
+  }
+ ],
+ "hook": [
+  "Beaver tail",
+  "on a fast day?",
+  "Written c. 1191."
+ ],
+ "hook_size": 100,
+ "blocks": [
+  {
+   "text": [
+    "[…] even great and religious",
+    "men eat these tails as fish",
+    "in times of fasting […]."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "Gerald had doubts:",
+  "the tail is still beaver."
+ ],
+ "cta": "Send this to a loophole expert.",
+ "question": [
+  "What rule have you bent",
+  "with a very",
+  "clever excuse?"
+ ]
+}
