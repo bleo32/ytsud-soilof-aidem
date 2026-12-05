@@ -264,14 +264,16 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
   - decisioni dell'utente dopo il riepilogo: **slide 2 di Seneca (025) va bene così**; **prima dell'uscita di Agricola (019, 11/12) l'utente chiederà a Claude di verificare se è uscita la certificazione NOAA** sull'estrazione dai fondali (se sì, aggiornare slide 5 e didascalia con nomi di file nuovi);
   - limite del contesto nel Reel (≤ 11 parole): vale per **tutto il blocco** (riga con autore e data + frase), contato come `words()` del generatore, che non conta "·". Tutti i Reel 017–026 sono entro il limite (8–11). Il conteggio a 12–13 della verifica contava i "·" come parole. Il limite serve a far stare il contesto in 2 battute (11 / 3 parole al secondo + 0,8 s = 4,5 s ≤ 4,8 s).
 
+- 05/12 (richiesta dell'utente "Approvati i V2 […] aggiornandoli alla versione breve e cancella la versione lunga"): **Reel v2 breve adottato** per tutti i Reel dal 07/12 (14,4 s; Levett 16,8 s); guida di stile v1.8, sezione 12; dettagli in `claude/strategia-reel-historygram.md`, sezione 10. Le prove di Cicerone (breve) e Ippocrate (media) del 05 e 06/12 sono programmate; i loro Reel lunghi originali sono stati cancellati dall'utente.
+
 ## Decisioni aperte
 - Test di visibilità **chiuso il 04/12**: si continua con Buffer (vedi "Strumento di pubblicazione"). Aperto: come allungare il tempo di visione dei Reel (oggi 5–6 s su ~31 s).
-- Proposte della verifica del 04/12: (1) contrasto e (2) sfarfallio del gancio **risolti** dal 04/12 con il nuovo look (Reel 017–026; i Reel già fatti restano come sono); ancora da decidere: (3) "Send this to someone who needs it." configurabile per Reel (stona sotto alcune domande); (4) "Rome" nell'etichetta di Cicerone indica la civiltà, non il luogo di scrittura.
+- Proposte della verifica del 04/12: (1) contrasto e (2) sfarfallio del gancio **risolti** dal 04/12 con il nuovo look (Reel 017–026; i Reel già fatti restano come sono); (3) invito "Send this to…" ora mirato per ogni Reel (Reel v2, 05/12); ancora da decidere: (4) "Rome" nell'etichetta di Cicerone indica la civiltà, non il luogo di scrittura.
 - Punti minori della verifica del 02/12 non ancora corretti: tagli segnati con "…" invece di […] (005, 007, 015, 016); etichetta di 007 senza luogo; credito della slide 2 di 014 senza licenza; gancio di 009 che dà già la risposta; affermazione su Obama nel 006 con una sola fonte.
 - Passaggio a Buffer **Essentials** (darebbe post illimitati e primo commento automatico).
 - Post 005 e 006 in stato "error" su Buffer: lasciarli o cancellarli.
 - Creazione delle attività pianificate (giornaliera e revisione settimanale).
-- Durata dei Reel: confronto tra Reel corti (Hávamál 21,6 s, Hitopadesha 26,4 s) e quelli da 29–31 s dopo 5–6 Reel per tipo (tempo medio di visione e percentuale vista: Buffer per i Reel pubblicati da Buffer, Insights di Instagram per quelli a mano).
+- Durata dei Reel: dal 05/12 si confronta la tenuta dei Reel v2 (14,4 s) con quella dei Reel vecchi (17–23 %), leggendo le statistiche da Buffer il giorno dopo ogni uscita.
 - Musica per l'India: per ora "mito" (il generatore usa sempre la "mito"); una variante indiana non è mai stata chiesta.
 - **Catena di Reel** con "Link a reel" (a mano dall'app): da valutare quando ci saranno almeno una decina di Reel.
 - Preparare post e Reel dal 19/12 in poi.

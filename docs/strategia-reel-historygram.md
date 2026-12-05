@@ -1,6 +1,6 @@
 # Historygram – analisi dei Reel e proposta "Reel v2"
 
-Scritto il 04/12/2026 su richiesta dell'utente ("analizza come farebbe un social media manager, cerca tutte le informazioni utili per il Reel perfetto, poi proponimi come modificare gli attuali"). **Proposta da approvare.** Stato al 04/12 sera: su richiesta dell'utente sono stati fatti **due Reel di prova come copie** (Cicerone, versione corta, e Ippocrate, versione media), salvati in **bozza** su Buffer con l'etichetta "prova Reel v2"; i Reel attuali non sono stati toccati (vedi sezione 9). Documenti collegati: `claude/guida-di-stile-historygram.md` (sezione 12), `claude/reel-e-copertine-historygram.md` (generatore), `claude/automazione-historygram.md` (test di visibilità).
+Scritto il 04/12/2026 su richiesta dell'utente ("analizza come farebbe un social media manager, cerca tutte le informazioni utili per il Reel perfetto, poi proponimi come modificare gli attuali"). **Adottata il 05/12/2026 nella versione breve** (sezione 10). Stato al 04/12 sera: su richiesta dell'utente sono stati fatti **due Reel di prova come copie** (Cicerone, versione corta, e Ippocrate, versione media), salvati in **bozza** su Buffer con l'etichetta "prova Reel v2"; i Reel attuali non sono stati toccati (vedi sezione 9). Documenti collegati: `claude/guida-di-stile-historygram.md` (sezione 12), `claude/reel-e-copertine-historygram.md` (generatore), `claude/automazione-historygram.md` (test di visibilità).
 
 ---
 
