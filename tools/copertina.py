@@ -12,7 +12,7 @@ def font(sz,w=None):
         try: f.set_variation_by_axes([w])
         except Exception: pass
     return f
-def cover(scan,box,hook,label,out,highlights=(),gs=560,hook_size=84):
+def cover(scan,box,hook,label,out,highlights=(),gs=560,hook_size=84,hl_color=(232,180,60)):
     src=Image.open(scan).convert('RGB')
     W0=max(src.width,box[2]); H0=max(src.height,box[3])
     big=Image.new('RGB',(W0,H0),DARK); big.paste(src,(0,0))
@@ -27,7 +27,7 @@ def cover(scan,box,hook,label,out,highlights=(),gs=560,hook_size=84):
         r=[(x0-box[0])*sx,(y0-box[1])*sy,(x1-box[0])*sx,(y1-box[1])*sy]
         d.rounded_rectangle(r,radius=min(22,(r[3]-r[1])/2),fill=120)
     m=m.filter(ImageFilter.GaussianBlur(4))
-    gold=Image.new('RGB',im.size,(232,180,60)); im=Image.composite(gold,im,m)
+    gold=Image.new('RGB',im.size,tuple(hl_color)); im=Image.composite(gold,im,m)  # hl_color: chiaro per pagine dorate (029)
     g=Image.new('L',(1,1350))
     for y in range(1350):
         t=max(0,(y-gs)/(1000-gs)); g.putpixel((0,y),int(255*min(1,t)**0.9*0.95))

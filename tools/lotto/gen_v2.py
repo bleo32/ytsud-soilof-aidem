@@ -17,12 +17,12 @@ for p in P:
     c = im.crop(p['s2crop'])
     if c.width > 1680: c = c.resize((1680, round(c.height * 1680 / c.width)), Image.LANCZOS)
     c.save(d + 'slide2-scan.jpg', quality=90)
-    cover(d + 'source-page.jpg', p['box'], p['hook'], p['label'], d + 'slide-01-cover.jpg', p['hl'], p['gs'])
+    cover(d + 'source-page.jpg', p['box'], p['hook'], p['label'], d + 'slide-01-cover.jpg', p['hl'], p['gs'], hl_color=p.get('hl_color', (232, 180, 60)))
     r = p['reel']
     cfg = dict(scan=d + 'source-page.jpg', label=p['label'], wide=r['wide'], mid=r['mid'], groups=r['groups'],
                hook=r['hook'], hook_size=r.get('hook_size', 100), blocks=r['blocks'], twist=r['twist'],
                cta=r['cta'], question=r['question'])
-    for k in ('twist_group', 'twist_bars', 'rtl', 'radius'):
+    for k in ('twist_group', 'twist_bars', 'rtl', 'radius', 'hl_color', 'hl_alpha'):
         if k in r: cfg[k] = r[k]
     json.dump(cfg, open(f"/home/claude/ytsud-soilof-aidem/tools/reel/cfg_v2_{p['num']}.json", 'w'), ensure_ascii=False, indent=1)
     wd = dict(hook=width(r['hook'], 100), text=max(width(b['text'], 80) for b in r['blocks']), twist=width(r['twist'], 72),

@@ -54,6 +54,8 @@ def stack(lines, y0, sz, wt=500, cl=CREAM, lh=1.2):
 
 
 def render(cfg, T, dur, out):
+    # evidenziatore: oro al 55% (predefinito); 'hl_color'/'hl_alpha' nella scheda per pagine dorate (es. 029 Hafez)
+    HLC = np.array(cfg.get('hl_color', [232, 180, 60]), np.float32); HLA = cfg.get('hl_alpha', 0.55)
     src = Image.open(cfg['scan']).convert('RGB'); sw0, sh0 = src.size
     scan = Image.new('RGB', (sw0, sh0 + 700), (40, 24, 16)); scan.paste(src, (0, 0)); SW, SH = scan.size
     rtl = cfg.get('rtl', False); groups = list(cfg['groups'])
@@ -161,7 +163,7 @@ def render(cfg, T, dur, out):
         hl = hl[..., None] * fo
         small = fr.resize((W // 6, H // 6)).filter(ImageFilter.GaussianBlur(2.5)).resize((W, H), Image.BILINEAR)
         img = np.asarray(fr, dtype=np.float32) * (1 - dof) + np.asarray(small, dtype=np.float32) * dof
-        img = img * (1 - hl * 0.55) + np.array([232, 180, 60], np.float32) * hl * 0.55
+        img = img * (1 - hl * HLA) + HLC * hl * HLA
         img = img * vig + glow; img = img * (1 - grad) + DARK * grad; img = img * (1 - top) + DARK * top
         layers = [(PILL, 1.0, None),
                   (L_title, max(1 - ss(tt['t1'] - 0.25, tt['t1'], t), ss(dur - LOOP, dur - 0.12, t)), None)]

@@ -1,0 +1,92 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-21-1600-029/source-page.jpg",
+ "label": "HAFEZ · SHIRAZ · 14TH CENTURY",
+ "wide": [
+  490,
+  1200,
+  1500
+ ],
+ "mid": [
+  490,
+  1250,
+  1100
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     500,
+     1188,
+     868,
+     1292
+    ]
+   ],
+   "cam0": [
+    684,
+    1348,
+    800
+   ],
+   "cam1": [
+    684,
+    1348,
+    800
+   ]
+  },
+  {
+   "lines": [
+    [
+     112,
+     1186,
+     460,
+     1290
+    ]
+   ],
+   "cam0": [
+    300,
+    1346,
+    800
+   ],
+   "cam1": [
+    300,
+    1346,
+    800
+   ]
+  }
+ ],
+ "hook": [
+  "Longest night:",
+  "Iranian families open",
+  "this book at random."
+ ],
+ "hook_size": 100,
+ "blocks": [
+  {
+   "text": [
+    "Dark night,",
+    "fear of the waves,",
+    "and a whirlpool so terrible:"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "how could they know our state,",
+  "those lightly laden",
+  "on the shore?"
+ ],
+ "cta": "Send this to someone celebrating Yalda.",
+ "question": [
+  "Who was there for you",
+  "on your darkest night?"
+ ],
+ "twist_group": 1,
+ "twist_bars": 2,
+ "rtl": true,
+ "radius": 26,
+ "hl_color": [
+  255,
+  244,
+  214
+ ],
+ "hl_alpha": 0.5
+}
