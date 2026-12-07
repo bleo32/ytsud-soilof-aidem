@@ -10,7 +10,7 @@
 - 📜 Gerald of Wales, Itinerarium Kambriae (c. 1191), II.3
 - 🏛 Giraldi Cambrensis Opera, vol. VI, ed. J. F. Dimock, London: Longmans, Green, Reader & Dyer 1868, p. 118 – University of Toronto (via Internet Archive)
 - ⚖️ Public domain (1868 printing)
-- Slide 5: Il castoro è un roditore (mammifero); la coda piatta e squamosa serve da timone e da riserva di grasso. Fonti: enciclopedie e schede zoologiche (da confermare dal verificatore). Affidabilità 5/5.
+- Slide 5: Il castoro è un roditore (mammifero); la coda piatta e squamosa serve da timone e da riserva di grasso. Fonti: Britannica; NPS. Affidabilità 5/5.
 - Traduzione: Dusty Folios.
 
 ## Note per il revisore

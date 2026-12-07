@@ -38,7 +38,7 @@ Il ghazal che apre il suo Divan comincia con mezzo verso in arabo e poi passa al
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
 6. "Who was there for you on your darkest night?"
-- Buffer carosello: (da creare)
+- Buffer carosello: 6b170b71b26bdf8b62ec7f41
 
 ## Reel (v2 breve)
 
@@ -47,7 +47,7 @@ Il ghazal che apre il suo Divan comincia con mezzo verso in arabo e poi passa al
 - Frase: Dark night, fear of the waves, and a whirlpool so terrible:
 - Colpo di scena: how could they know our state, those lightly laden on the shore? (frase del libro, evidenziata)
 - Domanda: Who was there for you on your darkest night? / Invito: Send this to someone celebrating Yalda.
-- Buffer Reel: (da creare)
+- Buffer Reel: 6b170b71bfc51c0582ee9d04
 
 Didascalia Reel:
 

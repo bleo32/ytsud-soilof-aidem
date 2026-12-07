@@ -6,7 +6,7 @@ Aggiornato il 05/12/2026 (punto della situazione chiesto dall'utente, sezione qu
 
 **Dove siamo**
 - Pagina @dusty.folios attiva dal 30/11/2026: **16 post pubblicati** in 6 giorni (12 caroselli 001–012 e 4 Reel: Hávamál, Saadi, Lindisfarne, Hitopadesha; dal 05/12 un carosello alle 16:00 e il suo Reel alle 21:00).
-- **Scorta pronta fino al 20/12 sera** (16 caroselli + 16 Reel; 027 e 028 aggiunti la notte del 05/12 dagli spunti dell'utente). Dal 21/12 non c'è niente: è il prossimo lavoro grosso.
+- **Scorta pronta fino al 21/12 sera** (17 caroselli + 17 Reel; 027 e 028 dagli spunti dell'utente del 05/12, 029 Hafez del 07/12). Dal 22/12 non c'è niente: è il prossimo lavoro grosso.
 - Buffer (letto il 05/12): **10 programmati su 10** (carosello + Reel dal 05 al 09/12) e **18 bozze** (dal 10 al 18/12). Il limite è pieno: le bozze si possono approvare solo man mano che i post escono (ogni giorno si liberano 2 posti). I post in errore li ha cancellati l'utente il 05/12.
 
 **Cosa abbiamo imparato dai dati** (statistiche di Instagram lette da Buffer, aggiornate al 04/12 alle 20:55; affidabilità 4: dato ufficiale ma campione piccolo)
@@ -18,7 +18,7 @@ Aggiornato il 05/12/2026 (punto della situazione chiesto dall'utente, sezione qu
 1. **Ogni giorno, utente:** approvare 2 bozze dopo le uscite (carosello + Reel del primo giorno ancora in bozza) e pubblicare a mano il primo commento sotto il Reel (testo nel `post.md`).
 2. **Ogni mattina, Claude (su richiesta):** leggere le statistiche dei Reel v2 e calcolare la tenuta; dopo 6–8 Reel decidere se la durata resta 14,4 s.
 3. **Prima delle uscite:** ricontrollo dei fatti d'attualità di 018 (dazi, 09/12), 019 (certificazione NOAA, il 10/12 su richiesta dell'utente) e 020 (EUDR, 11/12).
-4. **Entro il 16/12 circa:** preparare i post dal 21/12 in poi (nuovo lotto con Reel v2 dall'inizio).
+4. **Entro il 17/12 circa:** preparare i post dal 22/12 in poi (nuovo lotto con Reel v2 dall'inizio).
 5. Decisioni aperte (sezione in fondo): Buffer Essentials, attività pianificate, musica giapponese e cinese nel generatore.
 
 ## Account
@@ -153,6 +153,7 @@ Aggiornato il 05/12/2026 (punto della situazione chiesto dall'utente, sezione qu
 | 026 | 18/12 16:00 | Tusser, Natale una volta l'anno · Inghilterra | 6b1271edbfab66921bd42f92 | **bozza da approvare** |
 | 027 | 19/12 16:00 | Giovenale, vasi dalle finestre · Roma | 6b147f8bb4760ec00e18d6d6 | **bozza da approvare** (da spunto dell'utente, 05/12) |
 | 028 | 20/12 16:00 | Gerald of Wales, coda di castoro nei digiuni · Galles | 6b147f8c8f3fff7d728d5ab9 | **bozza da approvare** (da spunto dell'utente, 05/12) |
+| 029 | 21/12 16:00 | Hafez, ghazal 1 nella notte di Yalda · Persia | 6b170b71b26bdf8b62ec7f41 | **bozza da approvare** (test del pubblico iraniano, 07/12) |
 
 ### Reel (uno al giorno, 21:00; dal 05/12 sempre sul post del giorno)
 | Giorno | Reel | Durata | Buffer ID | Stato |
@@ -181,12 +182,13 @@ Reel 09–18/12 (tutti alle 21:00, **formato v2 breve dal 05/12**: `reel-v2-brev
 | 18/12 | Tusser (`reel-v2-breve.mp4`) | 6b1271eecdf2d3a0413c12e9 | **bozza da approvare** |
 | 19/12 | Giovenale (`reel-v2-breve.mp4`, 16,8 s: colpo di scena dal libro) | 6b147f8c1835e1e9e9e949eb | **bozza da approvare** |
 | 20/12 | Gerald of Wales (`reel-v2-breve.mp4`, 14,4 s) | 6b147f8d1835e1e9e9e94a2c | **bozza da approvare** |
+| 21/12 | Hafez (`reel-v2-breve.mp4`, 16,8 s; esce la sera di Yalda) | 6b170b71bfc51c0582ee9d04 | **bozza da approvare** |
 
 - **05/12: Reel v2 adottato** (approvato dall'utente dopo le due prove): tutti i Reel in coda dal 07/12 al 18/12 convertiti alla versione breve (gancio, una frase evidenziata, colpo di scena, domanda + invito mirato). In Buffer cambiati solo video (`reel-v2-breve.mp4`, nome nuovo) e riga dell'invito della didascalia; stato (bozza), data, ora e hashtag invariati. I Reel lunghi originali di Cicerone e Ippocrate erano già stati cancellati dall'utente insieme ai post in errore. Dettagli: `claude/strategia-reel-historygram.md`, sezione 10.
 - 04/12 sera: **Reel v2 di prova** (richiesta dell'utente, copie, non sostituzioni): Cicerone 6b133d8f7dfe7571aa04aa9c (05/12 21:00) e Ippocrate 6b133d8feaa13026b61610e8 (06/12 21:00), in **bozza** con l'etichetta "prova Reel v2". I Reel attuali degli stessi giorni restano programmati: **non approvare la prova senza aver prima spostato in bozza il Reel attuale**, altrimenti escono entrambi. Dettagli in `claude/strategia-reel-historygram.md`, sezione 9.
 - 04/12: Reel di Esiodo (6b0fd26af9cba2d54a8a11f5) cancellato da Buffer su richiesta dell'utente; il video `reel-v2.mp4` resta nella cartella 010 (riutilizzabile).
 - 01/12 sera: il Reel di Saadi v2 (6b0edff492546ad156a1723b) è uscito per errore alle 22:44; l'utente lo ha cancellato da Instagram e ha duplicato il post. Le due bozze duplicate senza data (6b0f483e9e0adb4dceb98bea, 6b0f46c1b6fe6d9f77ccf47a) erano da cancellare (le cancella l'utente; da verificare se fatto).
-- **Scorta:** caroselli e Reel pronti fino al **20/12 sera** (017–026 in bozza dal 04/12, 027–028 dal 05/12); dal 21/12 non c'è niente.
+- **Scorta:** caroselli e Reel pronti fino al **21/12 sera** (017–026 in bozza dal 04/12, 027–028 dal 05/12, 029 dal 07/12); dal 22/12 non c'è niente.
 - **Da ricontrollare il giorno prima dell'uscita:** 018 (proposta di dazi USA), 019 (certificazione NOAA attesa a metà dicembre: se arriva, aggiornare slide 5 e didascalia), 020 (nessun nuovo rinvio dell'EUDR).
 - Rotazione rispettata: nessuna cultura consecutiva nei caroselli (per questo il 05/12 esce Cicerone e il 06/12 Ippocrate, dopo Esiodo del 04/12).
 
@@ -212,6 +214,7 @@ Reel 09–18/12 (tutti alle 21:00, **formato v2 breve dal 05/12**: `reel-v2-brev
 | 018 Ibn Khaldun | 10/12 | proposta USTR di nuovi dazi verso 14 partner (15% UE) | è ancora una proposta? (commenti fino al 5/1/2027) |
 | 019 Agricola | 11/12 | NOAA esamina la prima richiesta di estrazione dai fondali | **su richiesta dell'utente**: certificazione uscita? se sì, nuova slide 5 e didascalia |
 | 020 cioccolato | 12/12 | EUDR dal 30/12/2026 per le grandi aziende | nessun nuovo rinvio? |
+| 029 Hafez | 21/12 | Yalda la sera di lunedì 21/12/2026 (30 Azar 1405) | data confermata (verifica del 07/12); nessun controllo ulteriore necessario |
 
 ## Frequenza, orari e anticipo
 - **Dal 05/12/2026 (decisione dell'utente del 04/12): 1 carosello al giorno alle 16:00 + il Reel dello stesso post alle 21:00** (Roma). Fino al 04/12: 2 caroselli (12:00 e 17:30) + 1 Reel alle 21:00. Obiettivo di 3–4 caroselli al giorno rimandato.
@@ -288,6 +291,7 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 
 - 05/12 (sera), decisioni dell'utente dopo il punto della situazione: (1) i post in errore li ha cancellati da Buffer perché ingombravano la vista della coda (nota: i post in errore non contano nel limite dei 10 programmati, verificato il 02/12); (2) la slide 6 dell'Íslendingabók (024) resta con "will see grown?", diversa dalla domanda del Reel ("will see fully grown?").
 - 05/12 (notte), richiesta dell'utente "Si fai tutto" sugli spunti raccolti nelle Ideas di Buffer: verificati 9 spunti (`claude/spunti-reel-historygram.md`); preparati **027 Giovenale (19/12)** e **028 Gerald of Wales (20/12)** con Reel v2, in bozza su Buffer (4 bozze). Strumenti nuovi: `tools/lotto/posts_data2.py`, `gen_v2.py` (cartelle, copertine, schede v2 con controllo larghezze), `gen_md2.py` (post.md e didascalie con invito mirato). Verifica indipendente: nessun bloccante; corretti didascalia 027 (azione del Digesto 9.3: "anyone hit"), slide 3 027 ("careless"), slide 5 027 ("Almost two thousand years"), didascalia 028 ("around 1191"); righe aggiunte a `LICENZE.md`. Le Ideas di Buffer sono lo spazio dove l'utente raccoglie spunti; il connettore Buffer non può cancellare le idee (le cancella l'utente).
+- 07/12, richiesta dell'utente "aggiungere un altro reel + carosello scritti in persiano" (per vedere se i like iraniani del Reel di Saadi si ripetono). Risposte dell'utente: testi **come sempre** (originale persiano, resto in inglese, didascalia EN/IT), **autore scelto da Claude**, uscita il **21/12**. Scelto Hafez, ghazal 1 (distici 1 e 5), manoscritto BULAC MS.PERS.25 (PDM), perché il 21/12/2026 è la sera di Yalda (fal-e Hafez). Post **029**, bozze Buffer 6b170b71b26bdf8b62ec7f41 (16:00) e 6b170b71bfc51c0582ee9d04 (21:00). Novità tecnica: **evidenziatore chiaro** opzionale per pagine dorate (`hl_color`/`hl_alpha` nella scheda del Reel, `hl_color` nella copertina; oro predefinito invariato). Verifica indipendente: nessun bloccante; corretti "Northern Hemisphere" (slide 5 → `slide-05-v2.jpg`, didascalia) e "copia non datata" (didascalia del Reel).
 - 05/12 (richiesta dell'utente "Approvati i V2 […] aggiornandoli alla versione breve e cancella la versione lunga"): **Reel v2 breve adottato** per tutti i Reel dal 07/12 (14,4 s; Levett 16,8 s); guida di stile v1.8, sezione 12; dettagli in `claude/strategia-reel-historygram.md`, sezione 10. Le prove di Cicerone (breve) e Ippocrate (media) del 05 e 06/12 sono programmate; i loro Reel lunghi originali sono stati cancellati dall'utente.
 
 ## Decisioni aperte
@@ -299,7 +303,8 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 - Durata dei Reel: dal 05/12 si confronta la tenuta dei Reel v2 (14,4 s) con quella dei Reel vecchi (17–23 %), leggendo le statistiche da Buffer il giorno dopo ogni uscita.
 - Musica per l'India: per ora "mito" (il generatore usa sempre la "mito"); una variante indiana non è mai stata chiesta.
 - **Catena di Reel** con "Link a reel" (a mano dall'app): da valutare quando ci saranno almeno una decina di Reel.
-- Preparare post e Reel dal 21/12 in poi (19 e 20/12 pronti: 027 e 028).
+- Preparare post e Reel dal 22/12 in poi (19–21/12 pronti: 027, 028, 029).
+- **Test del pubblico iraniano (richiesta dell'utente, 07/12):** nel Reel di Saadi (il più visto) molti like da nomi che sembrano iraniani; 029 Hafez (21/12, sera di Yalda) serve a vedere se si ripete. Dopo l'uscita: confrontare copertura, like e invii di 029 con Saadi (dati da Buffer) e chiedere all'utente di guardare i nomi dei like su Instagram (Buffer non li mostra).
 
 ## Problemi risolti (riepilogo, 29/11–04/12/2026)
 | Problema | Soluzione | Dove è scritto |
