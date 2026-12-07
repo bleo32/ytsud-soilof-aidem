@@ -43,6 +43,7 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 026 | 18/12/2026 16:00 | Tusser, Five Hundred Pointes, Londra 1878 – archive.org `fivehundredpoint08tussuoft` n57 | University of Toronto | NOT_IN_COPYRIGHT (IA) |
 | 027 | 19/12/2026 16:00 | Giovenale, Satyrographi opus, Venezia (Bindoni & Pasini) 1548 – archive.org `gri_33125009483427` n87 | Getty Research Institute | NOT_IN_COPYRIGHT (IA), nessuna licenza esplicita – eccezione del 30/11/2026 |
 | 028 | 20/12/2026 16:00 | Giraldi Cambrensis Opera VI (Itinerarium Kambriae), ed. Dimock, Londra 1868, p. 118 – archive.org `giraldicambrensi06gira` n201 | PIMS – University of Toronto | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 029 | 21/12/2026 16:00 | Dīwān-i Hāfiz, ms. persiano non datato (decorazione stile Shiraz c. 1550), f. 1v – archive.org `MS.PERS.25` n8 | BULAC, Parigi | Public Domain Mark 1.0 |
 
 ## Fonti scartate per licenza
 - Duke University, Regimen sanitatis 1500 (`regimensanitatis00arna`): licenza non indicata e politica del sito "uso non commerciale" → scartata.

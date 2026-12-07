@@ -3,7 +3,7 @@
 - Uscita prevista: carosello 21/12/2026 16:00, Reel 21/12/2026 21:00 (Europe/Rome)
 - Stato: bozze Buffer da approvare (regola fino al 29/12/2026)
 - Design Canva: DAHdE0PHHnQ (cartella dusty.folios)
-- Origine: spunto dell'utente nelle Ideas di Buffer, verificato il 05/12/2026 (vedi `claude/spunti-reel-historygram.md`)
+- Origine: richiesta dell'utente del 07/12/2026 (post persiano per verificare il pubblico iraniano del Reel di Saadi); autore e passo scelti da Claude
 
 ## Fonti
 - Immagine: Dīwān-i Hāfiz, ms. persiano non datato (decorazione stile Shiraz c. 1550), BULAC MS.PERS.25, f. 1v – https://archive.org/details/MS.PERS.25/page/n8/mode/1up (immagine n8) – BULAC, Parigi – **Public Domain Mark 1.0 (IA licenseurl)**
@@ -18,15 +18,15 @@
 - Il primo mezzo verso del ghazal è in arabo; il resto in persiano.
 - Nel manoscritto il distico "شب تاریک…" è la 4ª riga; nell'edizione Qazvini-Ghani è il 5° distico.
 - Evidenziatore chiaro (255, 244, 214) invece dell'oro: sulla pagina dorata l'oro non si vedeva.
-- Pubblicazione la sera stessa di Yalda: slide 5 e didascalie dicono "tonight".
+- Pubblicazione la sera stessa di Yalda: la slide 5 dice "tonight" (16:00 Roma = 18:30 Teheran).
 
 ## Didascalia carosello
 
-On Yalda, the longest night of the year, many Iranian families open Hafez at random and read the poem as an answer.
-The ghazal that opens his Divan starts with a half-line in Arabic, then turns to Persian. Listen to the rhyme: every verse ends in "-l-hā" (mushkil-hā, dil-hā, sāhil-hā).
+On Yalda, the longest night of the northern year, many Iranian families open Hafez at random and read the poem as an answer.
+The ghazal that opens his Divan starts with a half-line in Arabic, then turns to Persian. Read it aloud: every verse ends in "-l-hā" (mushkil-hā, dil-hā, sāhil-hā).
 —
-Nella notte di Yalda, la più lunga dell'anno, molte famiglie iraniane aprono Hafez a caso e leggono la poesia come una risposta.
-Il ghazal che apre il suo Divan comincia con mezzo verso in arabo e poi passa al persiano. Ascolta la rima: ogni distico finisce in "-l-hā" (mushkil-hā, dil-hā, sāhil-hā).
+Nella notte di Yalda, la più lunga dell'anno nell'emisfero nord, molte famiglie iraniane aprono Hafez a caso e leggono la poesia come una risposta.
+Il ghazal che apre il suo Divan comincia con mezzo verso in arabo e poi passa al persiano. Leggilo ad alta voce: ogni distico finisce in "-l-hā" (mushkil-hā, dil-hā, sāhil-hā).
 
 📜 Hafez, Divan (14th century), ghazal 1, verses 1 and 5
 🏛 Divan-i Hafiz, undated Persian manuscript (illumination in the Shiraz style, c. 1550), MS.PERS.25, f. 1v – BULAC, Paris (via Internet Archive)
@@ -52,11 +52,11 @@ Il ghazal che apre il suo Divan comincia con mezzo verso in arabo e poi passa al
 Didascalia Reel:
 
 Longest night: Iranian families open this book at random.
-Hafez, 14th century: a dark night, the waves, a whirlpool, and people on the shore who cannot understand. Here in a copy with gilded pages from about 1550.
+Hafez, 14th century: a dark night, the waves, a whirlpool, and people on the shore who cannot understand. Here in an undated copy whose opening pages were gilded in the Shiraz style of about 1550.
 Send this to someone celebrating Yalda.
 —
 Nella notte più lunga, le famiglie iraniane aprono questo libro a caso.
-Hafez, XIV secolo: una notte buia, le onde, un gorgo, e chi sta a riva non può capire. Qui in una copia con pagine dorate del 1550 circa.
+Hafez, XIV secolo: una notte buia, le onde, un gorgo, e chi sta a riva non può capire. Qui in una copia non datata, con le prime pagine dorate in stile di Shiraz del 1550 circa.
 
 📜 Hafez, Divan (14th century), ghazal 1, verses 1 and 5
 🏛 Divan-i Hafiz, undated Persian manuscript (illumination in the Shiraz style, c. 1550), MS.PERS.25, f. 1v – BULAC, Paris (via Internet Archive)
@@ -69,3 +69,8 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Hafez carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Hafez in @dusty.folios
+
+## Correzioni dopo la verifica indipendente
+- Slide 5 → `slide-05-v2.jpg`: "the longest night of the year in the Northern Hemisphere".
+- Didascalia carosello EN/IT: "northern year" / "nell'emisfero nord"; "Read it aloud" al posto di "Listen to the rhyme".
+- Didascalia Reel EN/IT: copia non datata, decorazione in stile di Shiraz del 1550 circa.

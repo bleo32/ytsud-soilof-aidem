@@ -23,7 +23,7 @@ NOTES = {'027': ['La stampa ha "quod illa" (edizioni moderne: "quot"): trascritt
                  'Il primo mezzo verso del ghazal è in arabo; il resto in persiano.',
                  'Nel manoscritto il distico "شب تاریک…" è la 4ª riga; nell\'edizione Qazvini-Ghani è il 5° distico.',
                  'Evidenziatore chiaro (255, 244, 214) invece dell\'oro: sulla pagina dorata l\'oro non si vedeva.',
-                 'Pubblicazione la sera stessa di Yalda: slide 5 e didascalie dicono "tonight".']}
+                 'Pubblicazione la sera stessa di Yalda: la slide 5 dice "tonight" (16:00 Roma = 18:30 Teheran).']}
 
 def caption(p):
     return '\n'.join([p['cap_en'], '—', p['cap_it'], '', *p['src_lines'], p['sign'], '', p['tags']])
@@ -38,7 +38,7 @@ def md(p, buf=None):
          f"- Uscita prevista: carosello {dd} 16:00, Reel {dd} 21:00 (Europe/Rome)",
          '- Stato: bozze Buffer da approvare (regola fino al 29/12/2026)',
          f"- Design Canva: {CANVA[n]} (cartella dusty.folios)",
-         '- Origine: spunto dell\'utente nelle Ideas di Buffer, verificato il 05/12/2026 (vedi `claude/spunti-reel-historygram.md`)', '',
+         ('- Origine: richiesta dell\'utente del 07/12/2026 (post persiano per verificare il pubblico iraniano del Reel di Saadi); autore e passo scelti da Claude' if n == '029' else '- Origine: spunto dell\'utente nelle Ideas di Buffer, verificato il 05/12/2026 (vedi `claude/spunti-reel-historygram.md`)'), '',
          '## Fonti',
          f"- Immagine: {BOOK[n]} – {p['scan_url']} (immagine n{p['n']}) – {inst} – **{lic}**",
          *[f"- {s}" for s in p['src_lines']],
