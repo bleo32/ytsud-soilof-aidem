@@ -2,20 +2,28 @@
 import json, os, sys
 from posts_data2 import P
 ROOT = '/home/claude/ytsud-soilof-aidem/posts'
-CANVA = {'027': 'DAHc5TqhX-8', '028': 'DAHc5bGZicI'}
+CANVA = {'027': 'DAHc5TqhX-8', '028': 'DAHc5bGZicI', '029': 'DAHdE0PHHnQ'}
 INST = {'027': ('Getty Research Institute', 'NOT_IN_COPYRIGHT (IA), nessuna licenza esplicita – eccezione del 30/11/2026 (opera del 1548)'),
-        '028': ('PIMS – University of Toronto', 'Nessuna licenza indicata – eccezione del 30/11/2026 (stampa del 1868)')}
+        '028': ('PIMS – University of Toronto', 'Nessuna licenza indicata – eccezione del 30/11/2026 (stampa del 1868)'),
+        '029': ('BULAC, Parigi', 'Public Domain Mark 1.0 (IA licenseurl)')}
 BOOK = {'027': 'Giovenale, Satyrographi opus, Venezia (Bindoni & Pasini) 1548, p. con Sat. III 268–282',
-        '028': 'Giraldi Cambrensis Opera, vol. VI (Itinerarium Kambriae), ed. Dimock, Londra 1868, p. 118'}
+        '028': 'Giraldi Cambrensis Opera, vol. VI (Itinerarium Kambriae), ed. Dimock, Londra 1868, p. 118',
+        '029': 'Dīwān-i Hāfiz, ms. persiano non datato (decorazione stile Shiraz c. 1550), BULAC MS.PERS.25, f. 1v'}
 TODAY = {'027': ('Nessun fatto: slide 5 "then & now" senza affermazioni da verificare', '–', None),
-         '028': ('Il castoro è un roditore (mammifero); la coda piatta e squamosa serve da timone e da riserva di grasso', 'enciclopedie e schede zoologiche (da confermare dal verificatore)', 5)}
+         '028': ('Il castoro è un roditore (mammifero); la coda piatta e squamosa serve da timone e da riserva di grasso', 'Britannica; NPS', 5),
+         '029': ('Yalda 2026 è la sera di lunedì 21/12 (30 Azar 1405); fal-e Hafez; iscrizione UNESCO 2022', 'surfiran.com, remitly.com, Wikipedia "Yaldā Night", MFA Iran (da ricontrollare il giorno prima)', 4)}
 NOTES = {'027': ['La stampa ha "quod illa" (edizioni moderne: "quot"): trascritto come nella pagina; la traduzione segue il senso.',
                  'Normalizzati solo s lunga, u/v e l\'abbreviazione -que (votumq; → votumque); mantenute le legature æ/œ.',
                  'Spunto dell\'utente (rifiuti dalle finestre nel Medioevo) corretto: nel Medioevo era vietato e multato; il passo giusto è romano.'],
          '028': ['Lo stesso passo, quasi uguale, è nella Topographia Hibernica (nota 1 della p. 118: ed. Dimock vol. V, p. 59).',
                  'Il colpo di scena del Reel riassume la frase successiva del libro ("Videtur tamen, quod juris in toto quoad totum, hoc in parte quoad partem…").',
                  '"religiosi" = religiosi (membri di ordini): mai "monks".',
-                 'Spunto dell\'utente ("i castori erano pesci") corretto: si mangiava solo la coda, nei digiuni.']}
+                 'Spunto dell\'utente ("i castori erano pesci") corretto: si mangiava solo la coda, nei digiuni.'],
+         '029': ['Richiesta dell\'utente (07/12): un post in persiano per verificare se il pubblico iraniano del Reel di Saadi si ripete; testi come sempre (originale persiano, resto in inglese, didascalia EN/IT).',
+                 'Il primo mezzo verso del ghazal è in arabo; il resto in persiano.',
+                 'Nel manoscritto il distico "شب تاریک…" è la 4ª riga; nell\'edizione Qazvini-Ghani è il 5° distico.',
+                 'Evidenziatore chiaro (255, 244, 214) invece dell\'oro: sulla pagina dorata l\'oro non si vedeva.',
+                 'Pubblicazione la sera stessa di Yalda: slide 5 e didascalie dicono "tonight".']}
 
 def caption(p):
     return '\n'.join([p['cap_en'], '—', p['cap_it'], '', *p['src_lines'], p['sign'], '', p['tags']])
