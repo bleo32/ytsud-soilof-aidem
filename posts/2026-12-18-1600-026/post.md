@@ -79,3 +79,6 @@ Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per
 - Colpo di scena: "Thomas Tusser wrote all his farming advice in rhyme."
 - Domanda: "Which Christmas tradition would you never cut, even on a budget?" · invito: "Send this to a Christmas overspender."
 - Buffer 6b1271eecdf2d3a0413c12e9: sostituiti il video e la riga dell'invito della didascalia ("Send this to a Christmas overspender." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.
+
+## Reel rifatto (09/12/2026)
+`reel-v2-breve2.mp4`: telecamera larga e quasi ferma al posto degli spostamenti troppo rapidi; testi, musica e durata invariati.

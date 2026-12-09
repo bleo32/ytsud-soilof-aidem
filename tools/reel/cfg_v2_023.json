@@ -167,5 +167,6 @@
   "next to a volcano",
   "for the view?"
  ],
- "hook_size": 100
+ "hook_size": 100,
+ "pad_top": 304
 }

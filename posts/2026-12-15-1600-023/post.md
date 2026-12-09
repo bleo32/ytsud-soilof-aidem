@@ -78,3 +78,6 @@ Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per
 - Colpo di scena: "Pliny was 17, watching from Misenum."
 - Domanda: "Could you live next to a volcano for the view?" · invito: "Send this to someone who lives near a volcano."
 - Buffer 6b1271eb8bc82fb2c616bc85: sostituiti il video e la riga dell'invito della didascalia ("Send this to someone who lives near a volcano." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.
+
+## Reel rifatto (09/12/2026)
+`reel-v2-breve2.mp4`: telecamera larga e quasi ferma al posto degli spostamenti troppo rapidi; testi, musica e durata invariati.

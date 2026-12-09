@@ -53,10 +53,96 @@ def stack(lines, y0, sz, wt=500, cl=CREAM, lh=1.2):
     return [(l, y0 + i * int(sz * lh), sz, wt, cl) for i, l in enumerate(lines)]
 
 
+MAXV = 700      # velocità massima della pagina sullo schermo (px/s): oltre, l'occhio vede "salti"
+MINLINE = 0.25  # durata minima della passata su una riga (s)
+
+
+def movement(cfg, src, scan, groups, items, c, q, tg, dur):
+    """Passate dell'evidenziatore e telecamera. Prima prova le inquadrature della scheda; se sono troppo veloci
+    (o se le pause 'travel' mangiano tutto il tempo: causa dei salti del Reel 017, 09/12/2026) passa da sola
+    all'inquadratura larga: tutte le righe della frase nel quadro, telecamera quasi ferma, si muove solo l'oro.
+    Se anche così supera MAXV, ferma il rendering con un errore."""
+    def build(auto, SW, SH):
+        sweeps, shots = [], []
+        for gi, s in items:
+            if gi is None: sweeps.append(None); shots.append(None); continue
+            g = groups[gi]; L = [r[2] - r[0] for r in g['lines']]; tot = sum(L)
+            gap = 0.06 if auto else (g.get('travel', 0.7) if 'line_cams' in g else 0.0)
+            span = min((s['t1'] - s['t0']) * 0.7 - gap * (len(L) - 1), max(2.2, tot / 450))
+            acc = s['t0'] + 0.15; sw = []
+            for l in L: d = span * l / tot; sw.append((acc, acc + d)); acc += d + gap
+            sweeps.append(sw)
+            X0 = min(r[0] for r in g['lines']); X1 = max(r[2] for r in g['lines'])
+            Y0 = min(r[1] for r in g['lines']); Y1 = max(r[3] for r in g['lines'])
+            h0 = g['line_cams'][0][0][2] if 'line_cams' in g else g['cam0'][2]
+            h = min(max(h0, (X1 - X0) * 1.1 * H / W), SW * H / W, SH)
+            shots.append(((X0 + X1) / 2, (Y0 + Y1) / 2 + 0.135 * h, h))
+        wide = cfg['wide']; keys = [(0, *wide)]
+        for (gi, s), sw, sh in zip(items, sweeps, shots):
+            if gi is None: keys.append((s['t0'] + 0.8, *cfg['mid'])); continue
+            g = groups[gi]
+            if auto:
+                keys.append((s['t0'], *sh)); keys.append((sw[-1][1], sh[0], sh[1], sh[2] * 0.97))
+            elif 'line_cams' in g:
+                keys.append((s['t0'], *g['line_cams'][0][0]))
+                for (st, en), (c0, c1) in zip(sw, g['line_cams']): keys.append((st, *c0)); keys.append((en, *c1))
+            else: keys.append((s['t0'], *g['cam0'])); keys.append((sw[-1][1], *g['cam1']))
+        mid = list(cfg['mid'])
+        if auto and shots and shots[-1]: mid[2] = max(mid[2], shots[-1][2] * 0.75)  # zoom di uscita più dolce
+        if tg is None: keys.append((c['t0'] + (2.2 if auto else 0.6), *mid))
+        keys.append((q['t0'] + 0.6 + (1.0 if auto else 0), cfg['mid'][0] + 40, cfg['mid'][1] - 10, mid[2]))
+        keys.append((dur, *wide)); keys.sort(key=lambda k: k[0])
+        def cam(t):
+            for (t0, *a), (t1, *b) in zip(keys, keys[1:]):
+                if t <= t1: k = ss(t0, t1, t); return [x + (y - x) * k for x, y in zip(a, b)]
+            return keys[-1][1:]
+        def box(t):
+            cx, cy, h = cam(t); w = h * W / H; return min(max(cx - w / 2, 0), SW - w), min(max(cy - h / 2, 0), SH - h), h
+        # velocità vera sullo schermo, misurata in tre punti (contano anche gli zoom)
+        vmax, tv = 0, 0
+        for n in range(1, int(dur * FPS)):
+            (xa, ya, ha), (xb, yb, hb) = box((n - 1) / FPS), box(n / FPS)
+            for px, py in ((0, 300), (W, 300), (W / 2, 1000)):
+                X, Y = xa + px * ha / H, ya + py * ha / H
+                v = (((X - xb) * H / hb - px) ** 2 + ((Y - yb) * H / hb - py) ** 2) ** 0.5 * FPS
+                if v > vmax: vmax, tv = v, n / FPS
+        short = min(e - a for sw in sweeps if sw for a, e in sw) if any(sweeps) else 1
+        return sweeps, cam, vmax, tv, short
+    SW, SH = scan.size
+    sweeps, cam, v, tv, short = build(False, SW, SH)
+    if cfg.get('camera') != 'auto' and v <= MAXV and short >= MINLINE:
+        print(f'telecamera: scheda, max {v:.0f} px/s'); return sweeps, cam, SH, scan
+    scan = Image.new('RGB', (src.size[0], src.size[1] + 1500), (40, 24, 16)); scan.paste(src, (0, 0)); SW, SH = scan.size
+    print(f'telecamera: scheda troppo veloce (max {v:.0f} px/s a {tv:.1f} s, riga più breve {short:.2f} s) -> inquadratura larga')
+    sweeps, cam, v, tv, short = build(True, SW, SH)
+    print(f'telecamera: larga, max {v:.0f} px/s a {tv:.1f} s, riga più breve {short:.2f} s')
+    if v > MAXV or short < 0.1:  # a telecamera ferma una riga corta può passare in fretta
+        raise SystemExit(f'ERRORE: movimento troppo veloce (limite {MAXV} px/s, riga {MINLINE} s): allargare wide/mid o accorciare la frase')
+    return sweeps, cam, SH, scan
+
+
+def pad_top(cfg, src):
+    """Passo in cima alla pagina: aggiunge 'pad_top' pixel di carta vuota sopra, così la riga evidenziata
+    può stare a 700 px dall'alto (a fuoco, sotto l'etichetta). Le coordinate della scheda restano quelle originali."""
+    n = cfg['pad_top']; a = np.asarray(src, np.float32)
+    edge = np.percentile(a[:40], 70, axis=0); k = 201
+    edge = np.stack([np.convolve(np.pad(edge[:, i], k // 2, mode='edge'), np.ones(k) / k, 'valid') for i in range(3)], 1)
+    top = np.repeat(edge[None], n, 0); m = 60  # sfumatura tra carta aggiunta e pagina
+    al = np.linspace(0, 1, m)[:, None, None]; a = a.copy(); a[:m] = edge[None] * (1 - al) + a[:m] * al
+    cfg = json.loads(json.dumps(cfg))
+    for key in ('wide', 'mid'): cfg[key][1] += n
+    for g in cfg['groups']:
+        for r in g['lines']: r[1] += n; r[3] += n
+        for c in [g[k2] for k2 in ('cam0', 'cam1') if k2 in g] + [x for pr in g.get('line_cams', []) for x in pr]: c[1] += n
+    return cfg, Image.fromarray(np.concatenate([top, a]).astype(np.uint8))
+
+
 def render(cfg, T, dur, out):
     # evidenziatore: oro al 55% (predefinito); 'hl_color'/'hl_alpha' nella scheda per pagine dorate (es. 029 Hafez)
     HLC = np.array(cfg.get('hl_color', [232, 180, 60]), np.float32); HLA = cfg.get('hl_alpha', 0.55)
-    src = Image.open(cfg['scan']).convert('RGB'); sw0, sh0 = src.size
+    src = Image.open(cfg['scan']).convert('RGB')
+    if cfg.get('pad_top'): cfg, src = pad_top(cfg, src)
+    sw0, sh0 = src.size
     scan = Image.new('RGB', (sw0, sh0 + 700), (40, 24, 16)); scan.paste(src, (0, 0)); SW, SH = scan.size
     rtl = cfg.get('rtl', False); groups = list(cfg['groups'])
     tt = T[0]; trs = [s for s in T if s['kind'] == 'tr']; c = next(s for s in T if s['kind'] == 'ctx'); q = T[-1]
@@ -73,6 +159,7 @@ def render(cfg, T, dur, out):
     blocks = [dict(b, group=merge(b.get('group'))) for b in cfg['blocks']]
     tg = merge(cfg.get('twist_group'))  # colpo di scena che è una frase tradotta: evidenziata anche lei
     items = [(b['group'], s) for b, s in zip(blocks, trs)] + ([(tg, c)] if tg is not None else [])
+    sweeps, cam, SH, scan = movement(cfg, src, scan, groups, items, c, q, tg, dur)
     masks = {}
     def gmask(gi):
         if gi not in masks:
@@ -82,32 +169,7 @@ def render(cfg, T, dur, out):
                 ms.append(np.asarray(m.filter(ImageFilter.GaussianBlur(6)), dtype=np.float32) / 255)
             masks[gi] = ms
         return masks[gi]
-    # passate dell'evidenziatore: dentro il blocco, dal suo inizio, per il 70% del blocco al massimo
-    sweeps = []
-    for gi, s in items:
-        if gi is None: sweeps.append(None); continue
-        g = groups[gi]; L = [r[2] - r[0] for r in g['lines']]; tot = sum(L)
-        gap = g.get('travel', 0.7) if 'line_cams' in g else 0.0
-        span = min((s['t1'] - s['t0']) * 0.7 - gap * (len(L) - 1), max(2.2, tot / 450))
-        acc = s['t0'] + 0.15; sw = []
-        for l in L: d = span * l / tot; sw.append((acc, acc + d)); acc += d + gap
-        sweeps.append(sw)
-    # telecamera: parte larga, va sulla prima riga durante il gancio, segue le righe, torna larga alla fine (loop)
-    wide = cfg['wide']; keys = [(0, *wide)]
-    for (gi, s), sw in zip(items, sweeps):
-        if gi is None: keys.append((s['t0'] + 0.8, *cfg['mid'])); continue
-        g = groups[gi]
-        if 'line_cams' in g:
-            keys.append((s['t0'], *g['line_cams'][0][0]))
-            for (st, en), (c0, c1) in zip(sw, g['line_cams']): keys.append((st, *c0)); keys.append((en, *c1))
-        else: keys.append((s['t0'], *g['cam0'])); keys.append((sw[-1][1], *g['cam1']))
-    if tg is None: keys.append((c['t0'] + 0.6, *cfg['mid']))
-    keys.append((q['t0'] + 0.6, cfg['mid'][0] + 40, cfg['mid'][1] - 10, cfg['mid'][2]))
-    keys.append((dur, *wide)); keys.sort(key=lambda k: k[0])
-    def cam(t):
-        for (t0, *a), (t1, *b) in zip(keys, keys[1:]):
-            if t <= t1: k = ss(t0, t1, t); return [x + (y - x) * k for x, y in zip(a, b)]
-        return keys[-1][1:]
+    
     col = lambda f: np.repeat(np.array([f(y) for y in range(H)], np.float32)[:, None], W, 1)[..., None]
     grad = col(lambda y: min(1, max(0, (y - 800) / 530)) ** 0.9 * 0.95); top = col(lambda y: max(0, (320 - y) / 320) * 0.55)
     dof = col(lambda y: min(1, abs(y - 720) / 460))

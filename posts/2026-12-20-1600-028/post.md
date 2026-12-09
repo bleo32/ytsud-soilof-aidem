@@ -71,3 +71,6 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 
 ## Correzioni dopo la verifica indipendente
 - Didascalia EN/IT: "around 1191" / "intorno al 1191" (prima redazione probabilmente del 1191, Dimock).
+
+## Reel rifatto (09/12/2026)
+`reel-v2-breve2.mp4`: telecamera larga e quasi ferma al posto degli spostamenti troppo rapidi; testi, musica e durata invariati.

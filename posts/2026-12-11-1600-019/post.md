@@ -75,3 +75,6 @@ Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per
 - Colpo di scena: "He laid out their case, then defended mining." (dopo la verifica: Agricola riassume le tesi dei critici, non le cita alla lettera)
 - Domanda: "Do you know where your phone's metals come from?" · invito: "Send this to someone with a new phone."
 - Buffer 6b12717ccdf2d3a0413be5d8: sostituiti il video e la riga dell'invito della didascalia ("Send this to someone with a new phone." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.
+
+## Reel rifatto (09/12/2026)
+`reel-v2-breve2.mp4`: telecamera larga e quasi ferma al posto degli spostamenti troppo rapidi; testi, musica e durata invariati.

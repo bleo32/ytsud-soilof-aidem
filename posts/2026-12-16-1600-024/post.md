@@ -77,3 +77,6 @@ Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per
 - Colpo di scena: "Today forests cover about 2% of it."
 - Domanda: "Would you plant a tree only your grandchildren will see fully grown?" (nel Reel aggiunto "fully" dopo la verifica; la slide 6 resta com'è) · invito: "Send this to someone who’s been to Iceland."
 - Buffer 6b1271ecd3e9383dde5bb019: sostituiti il video e la riga dell'invito della didascalia ("Send this to someone who’s been to Iceland." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.
+
+## Reel rifatto (09/12/2026)
+`reel-v2-breve2.mp4`: telecamera larga e quasi ferma al posto degli spostamenti troppo rapidi; testi, musica e durata invariati.
