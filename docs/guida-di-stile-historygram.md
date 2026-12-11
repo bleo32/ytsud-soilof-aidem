@@ -1,6 +1,6 @@
 # Historygram – guida di stile
 
-Versione 1.8 · approvata dall'utente il 05/12/2026 · manuale tecnico di copertine, Reel e musiche: `claude/reel-e-copertine-historygram.md`
+Versione 2.0 · approvata dall'utente l'11/12/2026 · manuale tecnico di copertine, Reel e musiche: `claude/reel-e-copertine-historygram.md`
 Questa guida viene letta dal redattore a ogni esecuzione e dal revisore delle regole (voce "Stile" della checklist). Si modifica solo con l'approvazione dell'utente (vedi "Registro delle modifiche" in fondo).
 
 ---
@@ -183,7 +183,7 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 
 ## 12. Reel – formato "v2 breve" (deciso il 05/12/2026)
 
-- **Uno al giorno, sempre sul post del giorno** (carosello alle 16:00, il suo Reel alle 21:00, Roma).
+- **Uno al giorno, sempre sul post del giorno** (dal 10/12/2026 a orario casuale: carosello tra le 15:00 e le 16:00, il suo Reel tra le 20:30 e le 21:00, Roma).
 - **Formato:** 9:16, 1080×1920, a tempo di musica a **100 BPM** (1 battuta = 2,4 s); si ripete senza stacchi (il gancio ricompare alla fine).
 - **Durata: 14,4 s** (6 battute). Motivo: i Reel lunghi (25–31 s) venivano guardati in media 5–6 s; un Reel corto viene visto più spesso fino alla fine. Analisi completa: `claude/strategia-reel-historygram.md`.
 - **Scaletta:**
@@ -222,3 +222,5 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 | 1.6 | 04/12/2026 | Consolidamento dopo il lotto 017–026: slide 2 solo con testo visibile nella pagina e trascrizione fedele; nessuna aggiunta né taglio nascosto nella traduzione; domanda senza a capo forzati; etichetta "Modern English" anche nella slide 3; regole per i fatti d'attualità (agente dedicato, anno giusto, niente esagerazioni, previsioni, ricontrollo il giorno prima); criterio "almeno metà con attualità" del lotto 09–18/12; Reel sul post del giorno (16:00 + 21:00); limite del contesto chiarito (tutto il blocco, conteggio come `words()`); nuovo look dei Reel; evidenziatore fino all'ultima parola tradotta | sì, 04/12/2026 (richiesta dell'utente di consolidare le scelte già prese) |
 | 1.7 | 04/12/2026 | Nuova sezione 3b: hashtag (max 5, composizione 2 specifici + epoca + tema + comunità a rotazione, niente tag fissi, carosello e Reel con set diversi, vietati i generici, controllo con `check_hashtags.py`); aggiornati punto 5 della didascalia, esempio di Catone e didascalia del Reel | sì, 04/12/2026 (richiesta dell'utente: "cambiamo gli hashtag, scegli tu il modo migliore") |
 | 1.8 | 05/12/2026 | Sezione 12 riscritta: Reel "v2 breve" (14,4 s: gancio, una frase evidenziata, colpo di scena, domanda + invito mirato), variante media 19,2 s, generatore `reel_v2.py`, invito mirato anche in didascalia | sì, 05/12/2026 ("Approvati i V2 […] aggiornandoli alla versione breve") |
+| 1.9 | 10/12/2026 | Sezione 12: orari di uscita casuali (carosello 15:00–16:00, Reel 20:30–21:00) al posto di 16:00 e 21:00 | sì, 10/12/2026 |
+| 2.0 | 11/12/2026 | Sezione 12, musica: nuova traccia **Persia** (oud, ney, daf, santur) per mondo persiano e arabo; regole di licenza (solo musica generata da Claude o melodie antiche in pubblico dominio suonate dai nostri strumenti) | sì, 11/12/2026 ("D'accordo 1 e 2"; Persia approvata dopo l'ascolto del Reel di Hafez) |
