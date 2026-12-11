@@ -42,7 +42,7 @@ Il ghazal che apre il suo Divan comincia con mezzo verso in arabo e poi passa al
 
 ## Reel (v2 breve)
 
-- Video: `reel-v2-breve.mp4`, scheda `tools/reel/cfg_v2_029.json`
+- Video: `reel-v2-breve2.mp4` (musica "Persia", approvata l'11/12/2026; prima `reel-v2-breve.mp4` con la "mito"), scheda `tools/reel/cfg_v2_029.json` (`"music": "persia"`)
 - Gancio: Longest night: Iranian families open this book at random.
 - Frase: Dark night, fear of the waves, and a whirlpool so terrible:
 - Colpo di scena: how could they know our state, those lightly laden on the shore? (frase del libro, evidenziata)
