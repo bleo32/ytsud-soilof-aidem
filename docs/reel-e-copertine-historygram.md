@@ -1,6 +1,6 @@
 # Historygram – manuale tecnico di copertine, Reel e musiche
 
-Aggiornato il 05/12/2026: **generatore dei Reel v2** (`reel_v2.py`, formato breve da 14,4 s, sezione 2bis), in uso per tutti i Reel dal 05/12. Prima (04/12): inquadrature per riga `line_cams`, coordinate dal profilo d'inchiostro, scansioni allungate, nuovo look. Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
+Aggiornato l'11/12/2026: **regole di licenza delle musiche, nuova musica "Persia" e piano delle nuove tracce** (sezione 3). Il 05/12: **generatore dei Reel v2** (`reel_v2.py`, formato breve da 14,4 s, sezione 2bis), in uso per tutti i Reel dal 05/12. Prima (04/12): inquadrature per riga `line_cams`, coordinate dal profilo d'inchiostro, scansioni allungate, nuovo look. Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
 
 ## 0. Preparazione in una sessione nuova
 1. Aggiungere il repository: `add_repo` bleo32/ytsud-soilof-aidem (accesso "push"), poi `git clone --depth 1 https://github.com/bleo32/ytsud-soilof-aidem /home/claude/ytsud-soilof-aidem` (timeout lungo: il repository pesa).
@@ -128,6 +128,16 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
 - **Contesto**: il limite di 11 parole vale per tutto il blocco (riga con autore e data + frase), contato con `words()` (esclusi "[…]" e segni come "·"). 11 parole = 2 battute (11/3 + 0,8 = 4,5 s ≤ 4,8 s); oltre, il Reel si allunga di una battuta.
 
 ## 3. Musiche (generate da Claude, senza diritti)
+
+### 3.0 Licenze (decisione dell'utente, 11/12/2026)
+- **Ammesse solo due fonti**, perché la pagina sarà monetizzata:
+  1. **musica generata da Claude** (come la "mito"): nessuna licenza, tutta nostra, valida anche fuori da Instagram, a tempo con le transizioni;
+  2. **melodie antiche in pubblico dominio suonate dai nostri strumenti** (es. epitaffio di Seicilo, Ildegarda di Bingen, Cantigas de Santa Maria, danze rinascimentali): la composizione è libera e l'esecuzione sintetizzata è nostra.
+- **Regole per le melodie antiche**: mai usare registrazioni altrui (ogni esecuzione ha un proprio diritto); trascrivere da fonti antiche, da facsimili o da edizioni già in pubblico dominio, perché arrangiamenti ed edizioni moderne possono essere protetti. Annotare nel `post.md` la fonte della melodia (manoscritto o edizione, con link). Didascalia: "🎵 Music: <titolo> (<epoca>), played by Dusty Folios".
+- **Escluse**: libreria musicale di Instagram (licenza solo per uso personale non commerciale; non vale fuori da Instagram; lo strumento Buffer di Claude non la allega), librerie gratuite tipo Pixabay (rischio di reclami automatici), librerie a pagamento tipo Epidemic Sound (costo mensile, piano base solo non commerciale).
+
+### 3.1 Strumenti e tracce approvate
+- **Scelta della musica**: campo `"music"` della scheda. `"persia"` → `music_persia.py`; assente o qualsiasi altro valore → "mito" (Giappone e Cina non sono ancora nel generatore, vedi 3.2). Il selettore è all'inizio di `music()` in `reel_engine.py`; la "mito" è invariata.
 - Strumenti di sintesi in `tools/reel/mhelp.py`: corde pizzicate (Karplus-Strong: lira, koto, guzheng, clavicembalo), fiati (flauto, shakuhachi, dizi, con soffio e vibrato), percussioni (doum/tek del tamburo a cornice, taiko, blocchi di legno, gong), eco.
 - **"mito"**, la base approvata, usata dal generatore:
   - re minore, accordi Re m – Do – Si♭ – La a ciclo, una battuta ciascuno (cadenza "andalusa"; il do diesis sul La dà il colore orientale); **l'ultima battuta è sempre La**, così il Reel si ripete senza stacco;
@@ -139,13 +149,29 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
   - bordone Re–La sotto tutto.
 - **Giappone** (`music_jp.py`, approvata): koto al posto della lira, shakuhachi con note che scivolano dal basso ed eco ampia, scala "in" (Re Mi♭ Sol La Si♭), taiko radi e legnetti hyoshigi. Per post giapponesi.
 - **Cina** (`music_cn.py`, approvata): guzheng con **glissando** prima di ogni transizione, dizi brillante con abbellimento prima delle note lunghe, pentatonica (Re Fa Sol La Do), tamburo, muyu e piccolo gong alle transizioni. Per post cinesi.
-- **Da fare**: Giappone e Cina esistono solo come tracce fisse da 19,2 s (vecchia scaletta). Prima del primo Reel giapponese o cinese vanno portate nel generatore, con la stessa logica a battute della "mito" (oggi il campo `music` della scheda è ignorato e il generatore usa sempre la "mito"). Il Reel indiano (Hitopadesha) usa la "mito".
+- **Persia** (`music_persia.py`, `"music": "persia"`, **approvata l'11/12/2026**, primo uso: Hafez 029, `reel-v2-breve2.mp4`). Per post persiani e arabi.
+  - modo Hijaz su Re (Re Mi♭ Fa♯ Sol La Si♭ Do), accordi Re – Sol m – Mi♭ – Do m a ciclo, una battuta ciascuno; **l'ultima battuta è sempre Do m** (Do m → Re alla ripartenza), così il Reel si ripete senza stacco;
+  - oud (Karplus-Strong grave e morbido + ottava bassa) con tremolo sulla tonica nel primo tempo, poi figura spezzata;
+  - ney (`wind` con molto soffio, scivolate sulle note lunghe, abbellimento di un semitono sopra, vibrato ampio) con eco 0,36 s; stesse regole di entrata del flauto della "mito" (zoom, prima battuta di ogni frase, ottava alta sulla domanda);
+  - daf: colpo grave (doum + sonagli) su 1 e 3½, colpi sul bordo con sonagli su 2, 2½, 4, 4½; colpo grave a ogni cambio di scena;
+  - santur (corda brillante + ottava) a sedicesimi su colpo di scena e domanda, al posto del clavicembalo;
+  - bordone Re–La sotto tutto. Volume medio −21 dB, come la "mito".
 - Scartate dall'utente: lo-fi senza melodia, lo-fi con melodia, "epico nordico" (tamburi di guerra). Il fruscio da vinile del lo-fi era sgradevole ("graffiato").
+
+
+### 3.2 Da fare (piano dell'11/12/2026, tracce da far approvare all'utente)
+- **Giappone e Cina nel generatore**: esistono solo come tracce fisse da 19,2 s (vecchia scaletta). Vanno portate nel generatore come `music_persia.py` (modulo a parte + voce nel selettore di `music()`).
+- **Nuove tracce generate, per area** (in ordine di priorità; Persia fatta):
+  1. **Europa medievale e rinascimentale**: liuto, flauto dolce, organo leggero, campane alle transizioni. Per erbari, codici monastici, Gerard, Leone Africano.
+  2. **India**: corda pizzicata tipo sitar, bordone di tanpura, bansuri, tabla. Oggi l'Hitopadesha usa la "mito".
+- **Varianti d'atmosfera** (su qualsiasi area): "cupa" (lenta, bordone grave, quasi senza percussioni: peste, morte, maledizioni) e "curiosa" (pizzicati brevi: rimedi bizzarri, credenze strane).
+- **Melodie antiche in pubblico dominio** (3.0, punto 2): da cercare e verificare per ogni area, a partire da quelle più adatte ai temi in coda.
+- Non andare oltre: molti guardano i Reel senza audio, il testo deve reggersi da solo; meglio un suono riconoscibile della pagina che troppe tracce diverse.
 
 ## 4. Pubblicazione del Reel
 1. Copiare il video in `posts/<cartella del post>/reel-v2-breve.mp4` (Reel v2; rifacimenti con un nome nuovo, es. `reel-v2-breve2.mp4`), commit e push, e controllare che il link raw risponda 200.
 2. Buffer: `create_post` con `metadata.instagram.type = "reel"`, `shouldShareToFeed: true`, asset video con `thumbnailOffset` **1000 ms** per i Reel v2 (1200–1500 per i vecchi; fotogramma con il gancio) e un titolo breve, `customScheduled` alle **21:00** Roma dello **stesso giorno del carosello (16:00)**, **`saveToDraft: true`** (primi 30 giorni). Claude non può trasformare la bozza in programmato: lo fa l'utente.
-3. Didascalia del Reel: come quella del carosello (EN poi IT), con **l'invito mirato dello stesso Reel** (campo `cta`) al posto di "Send this to someone who needs it." e "🎵 Music: Dusty Folios" nel blocco fonti.
+3. Didascalia del Reel: come quella del carosello (EN poi IT), con **l'invito mirato dello stesso Reel** (campo `cta`) al posto di "Send this to someone who needs it." e "🎵 Music: Dusty Folios" nel blocco fonti (per una melodia antica: "🎵 Music: <titolo> (<epoca>), played by Dusty Folios", vedi 3.0).
 4. Nel `post.md`: didascalia del Reel, ID Buffer e **testo del primo commento**, che l'utente pubblica a mano subito dopo l'uscita (il piano gratuito non permette il commento automatico):
    > 📜 Full translation, context and sources: see the <tema> carousel on @dusty.folios
    > —

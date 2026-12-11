@@ -47,7 +47,7 @@ Il ghazal che apre il suo Divan comincia con mezzo verso in arabo e poi passa al
 - Frase: Dark night, fear of the waves, and a whirlpool so terrible:
 - Colpo di scena: how could they know our state, those lightly laden on the shore? (frase del libro, evidenziata)
 - Domanda: Who was there for you on your darkest night? / Invito: Send this to someone celebrating Yalda.
-- Buffer Reel: 6b170b71bfc51c0582ee9d04
+- Buffer Reel: 6b170b71bfc51c0582ee9d04 (video sostituito l'11/12/2026 con `reel-v2-breve2.mp4`, musica "Persia"; resta bozza con data e ora invariate)
 
 Didascalia Reel:
 
