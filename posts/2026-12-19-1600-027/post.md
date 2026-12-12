@@ -59,7 +59,7 @@ Giovenale contava i pericoli di una notte romana: tanti quante le finestre apert
 📜 Juvenal, Satires (early 2nd century AD), 3.272–277
 🏛 Iunii Iuvenalis Aquinatis satyrographi opus, Venice: F. Bindoni & M. Pasini 1548 – Getty Research Institute (via Internet Archive)
 ⚖️ Public domain (1548 printing)
-✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+✍️ Traduzione: Dusty Folios · 🎵 Music: Seikilos epitaph (1st c. AD), played by Dusty Folios
 
 #juvenal #satires #romanhistory #nightlife #historyhumor
 
@@ -72,3 +72,9 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 - Slide 3 → `slide-03-v2.jpg`: "careless" al posto di "lazy" (ignavus).
 - Slide 5 → `slide-05-v2.jpg`: "Almost two thousand years later" (le Satire sono del 100–127 d.C. circa).
 - Didascalia EN/IT: "anyone hit" / "chi veniva colpito" (Digesto 9.3.1).
+
+## Musica "Seicilo" (12/12/2026)
+- Decisione dell'utente del 12/12: prima melodia antica vera, l'Epitaffio di Seicilo (I-II secolo d.C.), per i Reel su Grecia e Roma antiche.
+- File: `reel-v2-breve2.mp4`: video identico al precedente, cambia solo la musica (`"music": "seikilos"` nella scheda, `tools/reel/music_seikilos.py`).
+- Fonte della melodia: stele di Seicilo, Tralle (Aydın), oggi al Museo Nazionale di Danimarca, Copenaghen. Note dalla trascrizione di pubblico dominio su Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Seikilos_score.png), confrontata con hymnsinger e Euterpes su GitHub.
+- Didascalia del Reel: "🎵 Music: Seikilos epitaph (1st c. AD), played by Dusty Folios" al posto di "🎵 Music: Dusty Folios", anche in Buffer.

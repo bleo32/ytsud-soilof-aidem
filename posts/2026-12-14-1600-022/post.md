@@ -54,7 +54,7 @@ Erone di Alessandria progettò un distributore d'acqua a moneta per i templi, co
 📜 Hero of Alexandria, Pneumatica (1st century AD), theorem 21
 🏛 Gli artificiosi e curiosi moti spiritali di Herone, tr. G. B. Aleotti, Bologna: Carlo Zenero 1647, p. 29 – Getty Research Institute (via Internet Archive)
 ⚖️ Public domain (1647 printing)
-✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+✍️ Traduzione: Dusty Folios · 🎵 Music: Seikilos epitaph (1st c. AD), played by Dusty Folios
 
 #heroofalexandria #vendingmachine #ancientinventions #engineering #robotics
 
@@ -79,3 +79,9 @@ Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per
 
 ## Reel rifatto (09/12/2026)
 `reel-v2-breve2.mp4`: telecamera larga e quasi ferma al posto degli spostamenti troppo rapidi; testi, musica e durata invariati.
+
+## Musica "Seicilo" (12/12/2026)
+- Decisione dell'utente del 12/12: prima melodia antica vera, l'Epitaffio di Seicilo (I-II secolo d.C.), per i Reel su Grecia e Roma antiche.
+- File: `reel-v2-breve3.mp4`: video identico al precedente, cambia solo la musica (`"music": "seikilos"` nella scheda, `tools/reel/music_seikilos.py`).
+- Fonte della melodia: stele di Seicilo, Tralle (Aydın), oggi al Museo Nazionale di Danimarca, Copenaghen. Note dalla trascrizione di pubblico dominio su Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Seikilos_score.png), confrontata con hymnsinger e Euterpes su GitHub.
+- Didascalia del Reel: "🎵 Music: Seikilos epitaph (1st c. AD), played by Dusty Folios" al posto di "🎵 Music: Dusty Folios", anche in Buffer.

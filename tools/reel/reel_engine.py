@@ -30,6 +30,8 @@ def music(T,dur,out,style='mito'):
         import music_persia; return music_persia.music(T,dur,out)
     if style=='europa':
         import music_europa; return music_europa.music(T,dur,out)
+    if style=='seikilos':
+        import music_seikilos; return music_seikilos.music(T,dur,out)
     import mhelp; mhelp.n=int(mhelp.sr*dur); M=mhelp; n=M.n; B=M.B
     CH={'Dm':[50,57,62,65,69],'C':[48,55,60,64,67],'Bb':[46,53,58,62,65],'A':[45,52,57,61,64]}
     cyc=['Dm','C','Bb','A']

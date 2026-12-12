@@ -58,7 +58,7 @@ In questo giorno, nell'antica Roma, cominciavano i Saturnali: regali, banchetti 
 📜 Seneca, Letters to Lucilius 18.1 (c. AD 63)
 🏛 Lucubrationes omnes, ed. Erasmus, Basel: Johann Froben 1515, p. 209 – Biblioteca de la Universidad de Sevilla (via Internet Archive)
 ⚖️ Public Domain Mark 1.0
-✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+✍️ Traduzione: Dusty Folios · 🎵 Music: Seikilos epitaph (1st c. AD), played by Dusty Folios
 
 #seneca #saturnalia #stoicism #holidayseason #ancientwisdom
 
@@ -80,3 +80,9 @@ Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per
 - Colpo di scena: "On this day, the Saturnalia began in Rome."
 - Domanda: "Be honest: which December purchase would you undo?" · invito: "Send this to someone already in holiday mode."
 - Buffer 6b1271edd3e9383dde5bb048: sostituiti il video e la riga dell'invito della didascalia ("Send this to someone already in holiday mode." al posto di "Send this to someone who needs it."); resta **bozza da approvare**, data, ora e hashtag invariati. Il vecchio `reel*.mp4` resta nella cartella.
+
+## Musica "Seicilo" (12/12/2026)
+- Decisione dell'utente del 12/12: prima melodia antica vera, l'Epitaffio di Seicilo (I-II secolo d.C.), per i Reel su Grecia e Roma antiche.
+- File: `reel-v2-breve2.mp4`: video identico al precedente, cambia solo la musica (`"music": "seikilos"` nella scheda, `tools/reel/music_seikilos.py`).
+- Fonte della melodia: stele di Seicilo, Tralle (Aydın), oggi al Museo Nazionale di Danimarca, Copenaghen. Note dalla trascrizione di pubblico dominio su Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Seikilos_score.png), confrontata con hymnsinger e Euterpes su GitHub.
+- Didascalia del Reel: "🎵 Music: Seikilos epitaph (1st c. AD), played by Dusty Folios" al posto di "🎵 Music: Dusty Folios", anche in Buffer.
