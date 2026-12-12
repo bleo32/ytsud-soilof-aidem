@@ -30,6 +30,8 @@ def music(T,dur,out,style='mito'):
         import music_persia; return music_persia.music(T,dur,out)
     if style=='europa':
         import music_europa; return music_europa.music(T,dur,out)
+    if style=='sumer':
+        import music_sumer; return music_sumer.music(T,dur,out)
     if style=='seikilos':
         import music_seikilos; return music_seikilos.music(T,dur,out)
     import mhelp; mhelp.n=int(mhelp.sr*dur); M=mhelp; n=M.n; B=M.B
