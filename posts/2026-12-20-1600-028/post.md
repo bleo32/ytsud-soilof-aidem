@@ -60,7 +60,7 @@ In Germania e nel nord, racconta Gerald of Wales, persino grandi uomini e religi
 📜 Gerald of Wales, Itinerarium Kambriae (c. 1191), II.3
 🏛 Giraldi Cambrensis Opera, vol. VI, ed. J. F. Dimock, London: Longmans, Green, Reader & Dyer 1868, p. 118 – University of Toronto (via Internet Archive)
 ⚖️ Public domain (1868 printing)
-✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+✍️ Traduzione: Dusty Folios · 🎵 Music: Sumer is icumen in (13th c.), played by Dusty Folios
 
 #geraldofwales #beavers #wildlife #fasting #bookhistory
 
@@ -74,3 +74,9 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 
 ## Reel rifatto (09/12/2026)
 `reel-v2-breve2.mp4`: telecamera larga e quasi ferma al posto degli spostamenti troppo rapidi; testi, musica e durata invariati.
+
+## Musica "Sumer" (12/12/2026)
+- Decisione dell'utente del 12/12 ("per questo reel terrei Sumer"): seconda melodia antica vera, "Sumer is icumen in" (rota inglese, metà XIII secolo, British Library, MS Harley 978, f. 11v), al posto della "Europa".
+- File: `reel-v2-breve4.mp4`: video identico al precedente, cambia solo la musica (`"music": "sumer"`, `tools/reel/music_sumer.py`).
+- Fonte della melodia: trascrizioni Musica Viva (ABC di alijc su GitHub), St. Cecilia Press e "dtrad", concordi salvo piccole varianti nell'ultima frase.
+- Didascalia del Reel: "🎵 Music: Sumer is icumen in (13th c.), played by Dusty Folios", anche in Buffer.
