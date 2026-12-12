@@ -58,7 +58,7 @@ Utili se pochi, disse, rovinosi se troppi. Gli avvocati del suo tempo non ne usc
 📜 John Levett, The Ordering of Bees (1634), p. 34
 🏛 London: Thomas Harper for John Harison 1634 – U.S. National Agricultural Library (via Internet Archive)
 ⚖️ Public domain (1634 printing)
-✍️ Modern English: Dusty Folios · 🎵 Music: Dusty Folios
+✍️ Modern English: Dusty Folios · 🎵 Music: Sumer is icumen in (13th c.), played by Dusty Folios
 
 #beekeeping #honeybees #savethebees #historyhumor #oldbooks
 
@@ -83,3 +83,8 @@ Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per
 
 ## Reel rifatto (09/12/2026)
 `reel-v2-breve2.mp4`: telecamera larga e quasi ferma al posto degli spostamenti troppo rapidi; testi, musica e durata invariati.
+
+## Musica "Sumer" (12/12/2026, regola di rotazione)
+- Regola di rotazione delle musiche approvata dall'utente il 12/12 (guida di stile, sezione 12): mai la stessa musica in due Reel di seguito.
+- File: `reel-v2-breve4.mp4`: video identico al precedente, cambia solo la musica (`"music": "sumer"`).
+- Didascalia del Reel: "🎵 Music: Sumer is icumen in (13th c.), played by Dusty Folios", anche in Buffer.

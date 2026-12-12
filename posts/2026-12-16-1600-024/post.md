@@ -55,7 +55,7 @@ Oggi i boschi coprono circa il 2% dell'isola, e gli islandesi li stanno ripianta
 📜 Ari Thorgilsson (Ari the Wise), Íslendingabók (c. 1130), chapter 1
 🏛 Íslendingabók, er skrifað hefir Ari Þorgilsson, og Landnámabók, Reykjavík: Sigurður Kristjánsson 1891, p. 5 – University of Wisconsin-Madison (via Internet Archive)
 ⚖️ Public domain (1891 printing)
-✍️ Traduzione: Dusty Folios · 🎵 Music: Dusty Folios
+✍️ Traduzione: Dusty Folios · 🎵 Music: Sumer is icumen in (13th c.), played by Dusty Folios
 
 #islendingabok #iceland #reforestation #oldnorse #medievalhistory
 
@@ -80,3 +80,8 @@ Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per
 
 ## Reel rifatto (09/12/2026)
 `reel-v2-breve2.mp4`: telecamera larga e quasi ferma al posto degli spostamenti troppo rapidi; testi, musica e durata invariati.
+
+## Musica "Sumer" (12/12/2026, regola di rotazione)
+- Regola di rotazione delle musiche approvata dall'utente il 12/12 (guida di stile, sezione 12): mai la stessa musica in due Reel di seguito.
+- File: `reel-v2-breve4.mp4`: video identico al precedente, cambia solo la musica (`"music": "sumer"`).
+- Didascalia del Reel: "🎵 Music: Sumer is icumen in (13th c.), played by Dusty Folios", anche in Buffer.
