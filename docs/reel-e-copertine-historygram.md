@@ -137,7 +137,7 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
 - **Escluse**: libreria musicale di Instagram (licenza solo per uso personale non commerciale; non vale fuori da Instagram; lo strumento Buffer di Claude non la allega), librerie gratuite tipo Pixabay (rischio di reclami automatici), librerie a pagamento tipo Epidemic Sound (costo mensile, piano base solo non commerciale).
 
 ### 3.1 Strumenti e tracce approvate
-- **Scelta della musica**: campo `"music"` della scheda. `"persia"` → `music_persia.py`; `"europa"` → `music_europa.py`; `"seikilos"` → `music_seikilos.py`; assente o qualsiasi altro valore → "mito" (Giappone e Cina non sono ancora nel generatore, vedi 3.2). Il selettore è all'inizio di `music()` in `reel_engine.py`; la "mito" è invariata.
+- **Scelta della musica**: campo `"music"` della scheda. `"persia"` → `music_persia.py`; `"europa"` → `music_europa.py`; `"seikilos"` → `music_seikilos.py`; `"sumer"` → `music_sumer.py`; assente o qualsiasi altro valore → "mito" (Giappone e Cina non sono ancora nel generatore, vedi 3.2). Il selettore è all'inizio di `music()` in `reel_engine.py`; la "mito" è invariata.
 - Strumenti di sintesi in `tools/reel/mhelp.py`: corde pizzicate (Karplus-Strong: lira, koto, guzheng, clavicembalo), fiati (flauto, shakuhachi, dizi, con soffio e vibrato), percussioni (doum/tek del tamburo a cornice, taiko, blocchi di legno, gong), eco.
 - **"mito"**, la base approvata, usata dal generatore:
   - re minore, accordi Re m – Do – Si♭ – La a ciclo, una battuta ciascuno (cadenza "andalusa"; il do diesis sul La dà il colore orientale); **l'ultima battuta è sempre La**, così il Reel si ripete senza stacco;
@@ -171,6 +171,11 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
   - lira in 6/8 su La e Mi, niente accordi moderni; tamburo a cornice in 6/8 su zoom, frase e domanda; colpo grave a ogni cambio di scena;
   - didascalia: "🎵 Music: Seikilos epitaph (1st c. AD), played by Dusty Folios" al posto di "🎵 Music: Dusty Folios".
   - Per rifare solo la musica di un Reel già pronto: calcolare la scaletta con `reel_v2.plan(cfg)`, generare il wav con `reel_engine.music(...)` e rimontarlo sul video esistente con `ffmpeg -c:v copy` (immagini identiche, nessun nuovo rendering).
+- **Sumer** (`music_sumer.py`, `"music": "sumer"`, **approvata il 12/12/2026** per il Reel di Gerald of Wales, 028 `reel-v2-breve4.mp4`; "sono belle entrambe", con la "Europa": per ora si sceglie Reel per Reel). Seconda melodia antica vera: "Sumer is icumen in", rota inglese della metà del XIII secolo (British Library, MS Harley 978, f. 11v, copiato nel 1261–1264).
+  - melodia e pes dalla trascrizione Musica Viva (ABC di alijc su GitHub), confrontata con St. Cecilia Press e "dtrad" (concordi, piccole varianti nell'ultima frase); trasposta da Do a Re;
+  - due battute di Sumer per battuta del Reel (semiminima puntata = 100); 24 battute = 6 frasi = 12 battute del Reel; le prime nb−2 battute scorrono le frasi 1–5, le ultime due sono sempre la frase 6 (chiusa sulla tonica). Breve = frasi 1, 2, 6;
+  - flauto dolce sulla melodia (più piano nel contesto); liuto sul pes I e viella sul pes II (il basso originale a due voci); tamburello in 6/8 su zoom, frase e domanda; campana + colpo grave ai cambi di scena; volume −1 dB per stare alla pari della "Europa";
+  - didascalia: "🎵 Music: Sumer is icumen in (13th c.), played by Dusty Folios".
 - Scartate dall'utente: lo-fi senza melodia, lo-fi con melodia, "epico nordico" (tamburi di guerra). Il fruscio da vinile del lo-fi era sgradevole ("graffiato").
 
 
@@ -179,7 +184,7 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
 - **Nuove tracce generate, per area** (Persia ed Europa fatte):
   1. **India**: corda pizzicata tipo sitar, bordone di tanpura, bansuri, tabla. Oggi l'Hitopadesha usa la "mito".
 - **Varianti d'atmosfera** (su qualsiasi area): "cupa" (lenta, bordone grave, quasi senza percussioni: peste, morte, maledizioni) e "curiosa" (pizzicati brevi: rimedi bizzarri, credenze strane).
-- **Melodie antiche in pubblico dominio** (3.0, punto 2): fatta la prima (Seicilo, Grecia e Roma). Prossime candidate: Europa medievale (Ildegarda di Bingen, Cantigas de Santa Maria, danze del Cinquecento).
+- **Melodie antiche in pubblico dominio** (3.0, punto 2): fatte Seicilo (Grecia e Roma) e Sumer (Europa medievale). Prossime candidate: una danza del Cinquecento per i post rinascimentali, Cantigas de Santa Maria, Ildegarda di Bingen.
 - Non andare oltre: molti guardano i Reel senza audio, il testo deve reggersi da solo; meglio un suono riconoscibile della pagina che troppe tracce diverse.
 
 ## 4. Pubblicazione del Reel
