@@ -15,7 +15,7 @@ Aggiornato il 05/12/2026 (punto della situazione chiesto dall'utente, sezione qu
 - **I Reel vecchi tenevano solo il 17–23 %** (5–6 s guardati su 22–31 s): la gente usciva durante lo zoom muto dopo il gancio. Da qui il **Reel v2 breve** (14,4 s, gancio, una frase, colpo di scena, invito mirato), in uscita dal 05/12. Primo confronto il 06/12 mattina (statistiche del Reel di Cicerone).
 
 **Cosa c'è da fare**
-1. **Ogni giorno, utente:** approvare 2 bozze dopo le uscite (carosello + Reel del primo giorno ancora in bozza) e pubblicare a mano il primo commento sotto il Reel (testo nel `post.md`).
+1. **Ogni giorno, utente:** approvare 2 bozze dopo le uscite (carosello + Reel del primo giorno ancora in bozza) e pubblicare a mano il primo commento sotto il Reel: testo pronto da copiare nell'**Idea** di Buffer "Commento – <Reel> <data>" (fonte: il `post.md`).
 2. **Ogni mattina, Claude (su richiesta):** leggere le statistiche dei Reel v2 e calcolare la tenuta; dopo 6–8 Reel decidere se la durata resta 14,4 s.
 3. **Prima delle uscite:** ricontrollo dei fatti d'attualità di 018 (dazi, 09/12), 019 (certificazione NOAA, il 10/12 su richiesta dell'utente) e 020 (EUDR, 11/12).
 4. **Entro il 17/12 circa:** preparare i post dal 22/12 in poi (nuovo lotto con Reel v2 dall'inizio).
@@ -85,14 +85,15 @@ Aggiornato il 05/12/2026 (punto della situazione chiesto dall'utente, sezione qu
 - Versioni precedenti: DAHcVCKbZ68 (3:4, non pubblicabile via Buffer), DAHcVOehBwo (scartata).
 
 ## Strumento di pubblicazione
-- **Buffer gratuito.** Situazione letta da Buffer il 05/12: **10 programmati su 10** (caroselli e Reel dal 05 al 09/12) e **18 bozze** (caroselli e Reel dal 10 al 18/12). Ogni giorno escono un carosello e un Reel → si liberano 2 posti. **Le bozze vanno approvate a blocchi** di 2–3 giorni (un carosello + un Reel al giorno = 2 posti), altrimenti l'approvazione oltre il decimo fallisce. Da valutare **Essentials** (circa 5–6 $ al mese per canale): post illimitati e primo commento automatico.
+- **Buffer gratuito.** Situazione letta da Buffer il 05/12: **10 programmati su 10** (caroselli e Reel dal 05 al 09/12) e **18 bozze** (caroselli e Reel dal 10 al 18/12). Ogni giorno escono un carosello e un Reel → si liberano 2 posti. **Le bozze vanno approvate a blocchi** di 2–3 giorni (un carosello + un Reel al giorno = 2 posti), altrimenti l'approvazione oltre il decimo fallisce. Da valutare **Essentials** (da 6 $ al mese per canale, 5 $ con pagamento annuale, prezzi letti il 12/12/2026 su buffer.com/pricing): post illimitati e primo commento automatico.
 - Cosa Claude può e non può fare in Buffer (verificato):
   - creare post e bozze, cambiare immagini, video e testi di un post esistente: sì;
   - **cambiare data e ora di un post programmato senza cambiarne lo stato: sì** (`edit_post` con `customScheduled` e `dueAt`, fatto il 04/12 per 013–016);
   - **spostare un post programmato in bozza: sì** (`saveToDraft`, fatto il 02/12 per 007 e 008);
   - **cancellare un post: sì** (fatto il 04/12 per il Reel di Esiodo, su richiesta dell'utente). Il 05/12 l'utente ha cancellato da sé i post in stato "error" (005, 006, 009, 010) per liberare la vista della coda; in Buffer restano le loro copie importate da Instagram ("via network", stato "sent"); l'utente ha confermato che **su Instagram sono ancora visibili**;
   - **approvare una bozza (da bozza a programmato): no**, il sistema lo blocca. Le bozze le approva l'utente dall'app (coerente con la regola dei primi 30 giorni);
-  - **primo commento automatico: no** sul piano gratuito ("First comment requires a paid plan") → lo pubblica l'utente a mano, testo nel `post.md`;
+  - **primo commento automatico: no** sul piano gratuito ("First comment requires a paid plan", 01/12; riconfermato il 12/12/2026: nella tabella dei piani "First comment scheduling" è "No" per Free, "Yes" per Essentials e Team) → lo pubblica l'utente a mano;
+  - **Idee per il primo commento (dal 12/12/2026, approvato dall'utente):** per ogni Reel in coda con un primo commento Claude crea un'Idea Buffer (`create_idea`) con titolo `Commento – <tema in italiano> <gg/mm>` (es. "Commento – Hafez 21/12"), testo = il primo commento del `post.md` copiato tale e quale (righe EN, "—", IT), `services: ["instagram"]` e `date` = data e ora del Reel in Buffer. L'utente la apre dall'app di Buffer, copia il testo e lo incolla come commento sotto il Reel appena uscito. Le Idee non contano nel limite dei 10 programmati (limite Idee del piano gratuito: 100). Fatto il 12/12 per i Reel 020–029 (12–21/12). Le Idee usate si possono cancellare a mano dall'utente (lo strumento di Claude non le cancella);
   - Reel: tipo `reel`, `shouldShareToFeed: true`, `thumbnailOffset` 1500 ms (1000 ms per i Reel v2); i file mp4 su GitHub raw funzionano (verificato il 01/12/2026 con Hávamál);
   - **bozze già datate**: `create_post` con `mode: customScheduled`, `dueAt` (es. `2026-12-09T16:00:00+01:00`) e `saveToDraft: true`: la bozza conserva data e ora e l'utente la approva con un tocco (usato per i 20 post del lotto 017–026);
   - carosello: 6 immagini con testo alternativo (campo `alt` dei post), tipo `post`.
@@ -204,7 +205,8 @@ Reel 09–18/12 (tutti alle 21:00, **formato v2 breve dal 05/12**: `reel-v2-brev
 5. **Verificatore indipendente** (agente separato, vede solo il materiale finito): checklist sotto. Esito BLOCKING / FIX / NOTE con proposte e fonti.
 6. **Correzioni**: tutti i BLOCKING e i FIX accettati, con **file nuovi** (`-v2`, `-cover2`, `reel-v2`); registrate nel `post.md` (sezione "Correzioni").
 7. **Buffer**: carosello (16:00) e Reel (21:00) come **bozze già datate** (fino al 29/12), con i link raw di GitHub.
-8. **Utente**: approva le bozze dall'app a blocchi (limite di 10 programmati); pubblica a mano il **primo commento** sotto ogni Reel (testo nel `post.md`).
+7b. **Buffer, Idee dei commenti** (Claude, insieme alle bozze): un'Idea "Commento – <Reel> <data>" per ogni Reel, col testo del primo commento pronto da copiare (dettagli nella sezione Buffer, "Idee per il primo commento").
+8. **Utente**: approva le bozze dall'app a blocchi (limite di 10 programmati); pubblica a mano il **primo commento** sotto ogni Reel copiandolo dall'Idea di Buffer.
 9. **Il giorno prima dell'uscita**: ricontrollo dei fatti d'attualità che possono cambiare (registro sotto). Per Agricola (019, 11/12) l'utente chiederà a Claude di verificare se è uscita la certificazione NOAA.
 10. Instagram: pubblicazione all'orario previsto. Controllo sul profilo (non sull'email di Buffer).
 
