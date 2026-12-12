@@ -1,6 +1,6 @@
 # Historygram – manuale tecnico di copertine, Reel e musiche
 
-Aggiornato il 12/12/2026: **nuova musica "Europa"** (sezione 3.1). L'11/12: regole di licenza delle musiche, musica "Persia" e piano delle nuove tracce (sezione 3). Il 05/12: **generatore dei Reel v2** (`reel_v2.py`, formato breve da 14,4 s, sezione 2bis), in uso per tutti i Reel dal 05/12. Prima (04/12): inquadrature per riga `line_cams`, coordinate dal profilo d'inchiostro, scansioni allungate, nuovo look. Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
+Aggiornato il 12/12/2026: **prima melodia antica vera, "Seicilo"** e **nuova musica "Europa"** (sezione 3.1). L'11/12: regole di licenza delle musiche, musica "Persia" e piano delle nuove tracce (sezione 3). Il 05/12: **generatore dei Reel v2** (`reel_v2.py`, formato breve da 14,4 s, sezione 2bis), in uso per tutti i Reel dal 05/12. Prima (04/12): inquadrature per riga `line_cams`, coordinate dal profilo d'inchiostro, scansioni allungate, nuovo look. Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
 
 ## 0. Preparazione in una sessione nuova
 1. Aggiungere il repository: `add_repo` bleo32/ytsud-soilof-aidem (accesso "push"), poi `git clone --depth 1 https://github.com/bleo32/ytsud-soilof-aidem /home/claude/ytsud-soilof-aidem` (timeout lungo: il repository pesa).
@@ -137,7 +137,7 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
 - **Escluse**: libreria musicale di Instagram (licenza solo per uso personale non commerciale; non vale fuori da Instagram; lo strumento Buffer di Claude non la allega), librerie gratuite tipo Pixabay (rischio di reclami automatici), librerie a pagamento tipo Epidemic Sound (costo mensile, piano base solo non commerciale).
 
 ### 3.1 Strumenti e tracce approvate
-- **Scelta della musica**: campo `"music"` della scheda. `"persia"` → `music_persia.py`; `"europa"` → `music_europa.py`; assente o qualsiasi altro valore → "mito" (Giappone e Cina non sono ancora nel generatore, vedi 3.2). Il selettore è all'inizio di `music()` in `reel_engine.py`; la "mito" è invariata.
+- **Scelta della musica**: campo `"music"` della scheda. `"persia"` → `music_persia.py`; `"europa"` → `music_europa.py`; `"seikilos"` → `music_seikilos.py`; assente o qualsiasi altro valore → "mito" (Giappone e Cina non sono ancora nel generatore, vedi 3.2). Il selettore è all'inizio di `music()` in `reel_engine.py`; la "mito" è invariata.
 - Strumenti di sintesi in `tools/reel/mhelp.py`: corde pizzicate (Karplus-Strong: lira, koto, guzheng, clavicembalo), fiati (flauto, shakuhachi, dizi, con soffio e vibrato), percussioni (doum/tek del tamburo a cornice, taiko, blocchi di legno, gong), eco.
 - **"mito"**, la base approvata, usata dal generatore:
   - re minore, accordi Re m – Do – Si♭ – La a ciclo, una battuta ciascuno (cadenza "andalusa"; il do diesis sul La dà il colore orientale); **l'ultima battuta è sempre La**, così il Reel si ripete senza stacco;
@@ -164,6 +164,13 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
   - organo positivo (accordi tenuti, attacco lento) su colpo di scena e domanda, al posto del clavicembalo;
   - campana (parziali di campana da chiesa su Re) + colpo grave leggero a ogni cambio di scena;
   - bordone Re–La come una ghironda. Volume medio −20 dB.
+- **Seicilo** (`music_seikilos.py`, `"music": "seikilos"`, **approvata il 12/12/2026**): prima **melodia antica vera** (3.0, punto 2). Per Grecia e Roma antiche, al posto della "mito". Primi usi: 022 Erone (`reel-v2-breve3.mp4`), 025 Seneca e 027 Giovenale (`reel-v2-breve2.mp4`).
+  - melodia: Epitaffio di Seicilo (I-II secolo d.C., stele da Tralle, oggi al Museo Nazionale di Danimarca), trascrizione moderna standard in 6/8, nota per nota; fonte: trascrizione di pubblico dominio di Chinasaur (2005) su Wikimedia Commons, confrontata con hymnsinger ed Euterpes su GitHub (identiche salvo un abbellimento nell'ultima battuta);
+  - una battuta di Seicilo = una battuta del Reel (2,4 s, semiminima puntata = 50); le prime nb−2 battute scorrono le battute 1–6 della melodia, le ultime due sono sempre 7–8 (chiusa su Mi), così il Reel riparte dal La iniziale senza stacco. Breve = 1 2 3 4 7 8; 7 battute = 1–5 7 8; media = intera;
+  - aulos (ancia doppia, armoniche ricche) sulla melodia, la seconda canna tiene il bordone su La; durante il contesto la melodia passa alla lira, piano;
+  - lira in 6/8 su La e Mi, niente accordi moderni; tamburo a cornice in 6/8 su zoom, frase e domanda; colpo grave a ogni cambio di scena;
+  - didascalia: "🎵 Music: Seikilos epitaph (1st c. AD), played by Dusty Folios" al posto di "🎵 Music: Dusty Folios".
+  - Per rifare solo la musica di un Reel già pronto: calcolare la scaletta con `reel_v2.plan(cfg)`, generare il wav con `reel_engine.music(...)` e rimontarlo sul video esistente con `ffmpeg -c:v copy` (immagini identiche, nessun nuovo rendering).
 - Scartate dall'utente: lo-fi senza melodia, lo-fi con melodia, "epico nordico" (tamburi di guerra). Il fruscio da vinile del lo-fi era sgradevole ("graffiato").
 
 
@@ -172,7 +179,7 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
 - **Nuove tracce generate, per area** (Persia ed Europa fatte):
   1. **India**: corda pizzicata tipo sitar, bordone di tanpura, bansuri, tabla. Oggi l'Hitopadesha usa la "mito".
 - **Varianti d'atmosfera** (su qualsiasi area): "cupa" (lenta, bordone grave, quasi senza percussioni: peste, morte, maledizioni) e "curiosa" (pizzicati brevi: rimedi bizzarri, credenze strane).
-- **Melodie antiche in pubblico dominio** (3.0, punto 2): da cercare e verificare per ogni area, a partire da quelle più adatte ai temi in coda.
+- **Melodie antiche in pubblico dominio** (3.0, punto 2): fatta la prima (Seicilo, Grecia e Roma). Prossime candidate: Europa medievale (Ildegarda di Bingen, Cantigas de Santa Maria, danze del Cinquecento).
 - Non andare oltre: molti guardano i Reel senza audio, il testo deve reggersi da solo; meglio un suono riconoscibile della pagina che troppe tracce diverse.
 
 ## 4. Pubblicazione del Reel
