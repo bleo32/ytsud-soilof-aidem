@@ -44,7 +44,7 @@ File pubblicati: `slide-01-cover.jpg`, `slide-02-v2.jpg`, `slide-03-v2.jpg`, `sl
 ## Reel
 
 - Video: `reel.mp4`, scheda `tools/reel/cfg_021.json` (nuovo look: ombra sul testo, sfumatura da y 800, nessuno sfarfallio)
-- Buffer Reel: 6b1271acd6295805229aff61
+- Buffer Reel: 6b1271acd6295805229aff61 (video sostituito il 12/12/2026 con `reel-v2-breve3.mp4`, musica "Europa"; data, ora e stato invariati)
 
 Didascalia Reel:
 

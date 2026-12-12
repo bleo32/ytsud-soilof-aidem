@@ -46,7 +46,7 @@ Gerald of Wales racconta la stessa storia anche nel suo libro sull'Irlanda. Ripo
 - Frase: […] even great and religious men eat these tails as fish in times of fasting […].
 - Colpo di scena: Gerald had doubts: the tail is still beaver.
 - Domanda: What rule have you bent with a very clever excuse? / Invito: Send this to a loophole expert.
-- Buffer Reel: 6b147f8d1835e1e9e9e94a2c
+- Buffer Reel: 6b147f8d1835e1e9e9e94a2c (video sostituito il 12/12/2026 con `reel-v2-breve3.mp4`, musica "Europa"; data, ora e stato invariati)
 
 Didascalia Reel:
 
