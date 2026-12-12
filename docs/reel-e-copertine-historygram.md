@@ -1,6 +1,6 @@
 # Historygram – manuale tecnico di copertine, Reel e musiche
 
-Aggiornato l'11/12/2026: **regole di licenza delle musiche, nuova musica "Persia" e piano delle nuove tracce** (sezione 3). Il 05/12: **generatore dei Reel v2** (`reel_v2.py`, formato breve da 14,4 s, sezione 2bis), in uso per tutti i Reel dal 05/12. Prima (04/12): inquadrature per riga `line_cams`, coordinate dal profilo d'inchiostro, scansioni allungate, nuovo look. Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
+Aggiornato il 12/12/2026: **nuova musica "Europa"** (sezione 3.1). L'11/12: regole di licenza delle musiche, musica "Persia" e piano delle nuove tracce (sezione 3). Il 05/12: **generatore dei Reel v2** (`reel_v2.py`, formato breve da 14,4 s, sezione 2bis), in uso per tutti i Reel dal 05/12. Prima (04/12): inquadrature per riga `line_cams`, coordinate dal profilo d'inchiostro, scansioni allungate, nuovo look. Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
 
 ## 0. Preparazione in una sessione nuova
 1. Aggiungere il repository: `add_repo` bleo32/ytsud-soilof-aidem (accesso "push"), poi `git clone --depth 1 https://github.com/bleo32/ytsud-soilof-aidem /home/claude/ytsud-soilof-aidem` (timeout lungo: il repository pesa).
@@ -137,7 +137,7 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
 - **Escluse**: libreria musicale di Instagram (licenza solo per uso personale non commerciale; non vale fuori da Instagram; lo strumento Buffer di Claude non la allega), librerie gratuite tipo Pixabay (rischio di reclami automatici), librerie a pagamento tipo Epidemic Sound (costo mensile, piano base solo non commerciale).
 
 ### 3.1 Strumenti e tracce approvate
-- **Scelta della musica**: campo `"music"` della scheda. `"persia"` → `music_persia.py`; assente o qualsiasi altro valore → "mito" (Giappone e Cina non sono ancora nel generatore, vedi 3.2). Il selettore è all'inizio di `music()` in `reel_engine.py`; la "mito" è invariata.
+- **Scelta della musica**: campo `"music"` della scheda. `"persia"` → `music_persia.py`; `"europa"` → `music_europa.py`; assente o qualsiasi altro valore → "mito" (Giappone e Cina non sono ancora nel generatore, vedi 3.2). Il selettore è all'inizio di `music()` in `reel_engine.py`; la "mito" è invariata.
 - Strumenti di sintesi in `tools/reel/mhelp.py`: corde pizzicate (Karplus-Strong: lira, koto, guzheng, clavicembalo), fiati (flauto, shakuhachi, dizi, con soffio e vibrato), percussioni (doum/tek del tamburo a cornice, taiko, blocchi di legno, gong), eco.
 - **"mito"**, la base approvata, usata dal generatore:
   - re minore, accordi Re m – Do – Si♭ – La a ciclo, una battuta ciascuno (cadenza "andalusa"; il do diesis sul La dà il colore orientale); **l'ultima battuta è sempre La**, così il Reel si ripete senza stacco;
@@ -156,14 +156,21 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
   - daf: colpo grave (doum + sonagli) su 1 e 3½, colpi sul bordo con sonagli su 2, 2½, 4, 4½; colpo grave a ogni cambio di scena;
   - santur (corda brillante + ottava) a sedicesimi su colpo di scena e domanda, al posto del clavicembalo;
   - bordone Re–La sotto tutto. Volume medio −21 dB, come la "mito".
+- **Europa** (`music_europa.py`, `"music": "europa"`, **approvata il 12/12/2026**). Per l'Europa medievale e rinascimentale (dal Medioevo al 1700, Islanda compresa); Grecia e Roma antiche restano con la "mito". Primi usi: 020 León Pinelo, 021 Levett, 024 Íslendingabók, 026 Tusser, 028 Gerald of Wales (`reel-v2-breve3.mp4`).
+  - modo dorico su Re (Re Mi Fa Sol La Si Do), accordi Re m – Sol – Do – La a ciclo, una battuta ciascuno (il Sol maggiore col si naturale dà il colore antico); **l'ultima battuta è sempre La**;
+  - liuto (Karplus-Strong chiaro) a ottavi, basso marcato sul primo e sul terzo tempo;
+  - flauto dolce (`wind` con poco soffio e vibrato appena accennato), eco 0,32 s; stesse regole di entrata del flauto della "mito";
+  - tamburello da danza (tabor) su 1 e 3, legnetto su 2, 4, 4½, durante zoom, frase e domanda;
+  - organo positivo (accordi tenuti, attacco lento) su colpo di scena e domanda, al posto del clavicembalo;
+  - campana (parziali di campana da chiesa su Re) + colpo grave leggero a ogni cambio di scena;
+  - bordone Re–La come una ghironda. Volume medio −20 dB.
 - Scartate dall'utente: lo-fi senza melodia, lo-fi con melodia, "epico nordico" (tamburi di guerra). Il fruscio da vinile del lo-fi era sgradevole ("graffiato").
 
 
 ### 3.2 Da fare (piano dell'11/12/2026, tracce da far approvare all'utente)
 - **Giappone e Cina nel generatore**: esistono solo come tracce fisse da 19,2 s (vecchia scaletta). Vanno portate nel generatore come `music_persia.py` (modulo a parte + voce nel selettore di `music()`).
-- **Nuove tracce generate, per area** (in ordine di priorità; Persia fatta):
-  1. **Europa medievale e rinascimentale**: liuto, flauto dolce, organo leggero, campane alle transizioni. Per erbari, codici monastici, Gerard, Leone Africano.
-  2. **India**: corda pizzicata tipo sitar, bordone di tanpura, bansuri, tabla. Oggi l'Hitopadesha usa la "mito".
+- **Nuove tracce generate, per area** (Persia ed Europa fatte):
+  1. **India**: corda pizzicata tipo sitar, bordone di tanpura, bansuri, tabla. Oggi l'Hitopadesha usa la "mito".
 - **Varianti d'atmosfera** (su qualsiasi area): "cupa" (lenta, bordone grave, quasi senza percussioni: peste, morte, maledizioni) e "curiosa" (pizzicati brevi: rimedi bizzarri, credenze strane).
 - **Melodie antiche in pubblico dominio** (3.0, punto 2): da cercare e verificare per ogni area, a partire da quelle più adatte ai temi in coda.
 - Non andare oltre: molti guardano i Reel senza audio, il testo deve reggersi da solo; meglio un suono riconoscibile della pagina che troppe tracce diverse.
