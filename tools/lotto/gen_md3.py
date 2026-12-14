@@ -8,7 +8,7 @@ MUSIC = {'mito': 'Dusty Folios', 'europa': 'Dusty Folios', 'persia': 'Dusty Foli
          'sumer': 'Sumer is icumen in (13th c.), played by Dusty Folios',
          'seikilos': 'Seikilos epitaph (1st c. AD), played by Dusty Folios'}
 TODAY = {'030': ('La stessa pagina (libro 2, cap. 9) prescrive restituzione e trasferimento dei funzionari; la rotazione del personale nei ruoli a rischio è un controllo antifrode standard',
-                 'la pagina stessa (righe successive del cap. 9); Serious Fraud Office della Nuova Zelanda; Wolters Kluwer', 4),
+                 'la pagina stessa (righe successive del cap. 9); Serious Fraud Office della Nuova Zelanda (https://www.sfo.govt.nz/counter-fraud/guidance/fraud-controls/prevention-controls/employee-and-contractor-rotation); Wolters Kluwer (https://www.wolterskluwer.com/en-ph/expert-insights/strengthening-internal-controls-prevent-fraud)', 4),
          '031': ('Nessun fatto: slide 5 "then & now" senza affermazioni da verificare', '–', None),
          '032': ('Processo a Thiess di Kaltenbrun, Livonia, 1692: si dichiarò lupo mannaro che combatteva le streghe per riprendere il raccolto',
                  'Wikipedia "Thiess of Kaltenbrun" (1691/1692); blog Queen Mary University of London (1692)', 4)}
@@ -23,12 +23,12 @@ NOTES = {'030': ['Testo originale in sanscrito (devanagari): sulla slide 2 trasc
                  'Traduzione di Dusty Folios dal sanscrito (il passo dei pesci è citato spesso nelle traduzioni inglesi, es. Shamasastry 1915).',
                  'Slide 5: "anti-fraud control" riscritto "control against fraud" per evitare un a capo brutto in Canva.'],
          '031': ['Tema "guerra" richiesto dall\'utente il 13/12/2026.',
-                 'Stampa aldina del 1540 (eccezione del 30/11/2026). Trascrizione fedele alla pagina ("huomini", "truovano", "&"); tolta solo la s lunga.',
+                 'Stampa aldina del 1540 (eccezione del 30/11/2026). Trascrizione fedele alla pagina ("huomini", "&"); tolta la s lunga e normalizzate u/v ("truouano" → "truovano", "neruo" → "nervo").',
                  'Il colpo di scena del Reel ("The unarmed rich man is the poor soldier\'s prize") è la frase che segue sulla stessa pagina.',
                  'Reel: la camera a riga sarebbe stata troppo veloce, il programma ha usato l\'inquadratura larga (testo comunque leggibile).'],
          '032': ['Post per la Vigilia di Natale. Musica "sumer" secondo la regola di rotazione (21/12 persia, 22/12 mito, 23/12 europa).',
-                 'Nel Reel il colpo di scena è un riassunto (non frase del libro), senza evidenziazione.',
-                 'Trascrizione latina fedele alla pagina (æ, à); tolta solo la s lunga.']}
+                 'Nel Reel il colpo di scena è un riassunto (non frase del libro), senza evidenziazione.', '**Da confermare dall\'utente:** la scansione è un oggetto `bub_gb_` di Internet Archive; la regola in fonti-historygram.md esclude i `bub_gb_` perché di solito vengono dalla BNC di Roma, ma questo è dell\'Università di Gand con Public Domain Mark (metadati IA verificati).',
+                 'Trascrizione latina fedele alla pagina (æ, à); tolta la s lunga, u/v normalizzate e sciolta l\'abbreviazione "ipsaq;" → "ipsaque".']}
 
 def caption(p):
     return '\n'.join([p['cap_en'], '—', p['cap_it'], '', *p['src_lines'], p['sign'], '', p['tags']])
@@ -53,11 +53,11 @@ def md(p, buf=None):
          '- Traduzione: Dusty Folios.', '',
          '## Note per il revisore', *[f"- {x}" for x in NOTES[n]], '',
          '## Didascalia carosello', '', caption(p), '',
-         '## Slide', '1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. ' + p['s5label'],
+         '## Slide', '1. Copertina `slide-01-cover.jpg` · 2. Originale (031: `slide-02-v2.jpg`) · 3. Traduzione · 4. Contesto · 5. ' + p['s5label'],
          '6. "' + p['s6'] + '"',
          f"- Buffer carosello: {buf.get('post', '(da creare dopo l approvazione)')}", '',
          '## Reel (v2 breve)', '',
-         f"- Video: `reel-v2-breve.mp4`, scheda `tools/reel/cfg_v2_{n}.json`, musica \"{p['music']}\"",
+         f"- Video: `reel-v2-breve2.mp4`, scheda `tools/reel/cfg_v2_{n}.json`, musica \"{p['music']}\"",
          f"- Gancio: {' '.join(r['hook'])}",
          f"- Frase: {' '.join(r['blocks'][0]['text'])}",
          f"- Colpo di scena: {' '.join(r['twist'])}" + (' (frase del libro, evidenziata)' if 'twist_group' in r else ' (riassunto)'),

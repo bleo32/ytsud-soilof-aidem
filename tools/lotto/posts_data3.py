@@ -4,13 +4,13 @@
 P = []
 
 P.append(dict(
- num='030', date='2026-12-22', hhmm='1513', t_post='15:13:50', t_reel='20:47:50', music='mito',
+ num='030', fixes=['Etichetta con "c." ("C. 1ST–3RD C. AD"): copertina e Reel rifatti (`reel-v2-breve2.mp4`).', 'Didascalia del Reel: i funzionari "non si scoprono mentre prendono denaro" (prima: "non si vedono bere").', 'Didascalia IT: "far loro restituire".', 'Link alle fonti della slide 5.'], date='2026-12-22', hhmm='1513', t_post='15:13:50', t_reel='20:47:50', music='mito',
  page='/tmp/arth.jpg', theme_en='Arthashastra', theme_it='Arthashastra',
  ia='kautaliyamarthaa0000kaut', n=206, scan_url='https://archive.org/details/kautaliyamarthaa0000kaut/page/n206/mode/1up',
  book='Kautilya, Arthaśāstra, ed. T. Gaṇapati Śāstrī, vol. I, Trivandrum: Government Press 1924, p. 165',
  inst='University of Toronto (via Internet Archive)',
  lic='Nessuna licenza indicata – eccezione del 30/11/2026 (stampa del 1924; il curatore T. Gaṇapati Śāstrī è morto nel 1926)',
- label='ARTHASHASTRA · INDIA · 1ST–3RD C. AD',
+ label='ARTHASHASTRA · INDIA · C. 1ST–3RD C. AD',
  hook=["An ancient Indian manual", "warned kings about", "honey on the tongue."],
  box=(430, 150, 1830, 1900), gs=760,
  hl=[(698, 398, 1295, 476), (776, 486, 1415, 561), (698, 565, 1235, 641), (776, 660, 1505, 736)],
@@ -24,7 +24,7 @@ P.append(dict(
  s5="The same page tells the king to make officials give back what they took and to move them to other posts. Rotating staff in high-risk jobs is still a standard control against fraud.",
  s6="Be honest: what's the smallest thing you've ever \"borrowed\" from work?",
  cap_en="An ancient Indian manual on running a kingdom has a blunt rule about public money: whoever handles it will taste it.\nThe Arthashastra also compares officials to fish: you can't see a fish drinking, and you can't catch an official taking. A few lines later comes the remedy: make them give it back, and move them to other posts.",
- cap_it="Un antico manuale indiano su come governare un regno ha una regola schietta sul denaro pubblico: chi lo maneggia, lo assaggia.\nL'Arthashastra paragona anche i funzionari ai pesci: non vedi un pesce bere, e non scopri un funzionario che prende. Poche righe dopo arriva il rimedio: fargli restituire il maltolto e spostarli ad altri incarichi.",
+ cap_it="Un antico manuale indiano su come governare un regno ha una regola schietta sul denaro pubblico: chi lo maneggia, lo assaggia.\nL'Arthashastra paragona anche i funzionari ai pesci: non vedi un pesce bere, e non scopri un funzionario che prende. Poche righe dopo arriva il rimedio: far loro restituire il maltolto e spostarli ad altri incarichi.",
  src_lines=["📜 Kautilya, Arthashastra (c. 1st–3rd century AD), book 2, ch. 9",
             "🏛 Kauṭalīyam Arthaśāstram, ed. T. Gaṇapati Śāstrī, vol. I, Trivandrum: Government Press 1924, p. 165 – University of Toronto (via Internet Archive)",
             "⚖️ Public domain (1924 printing)"],
@@ -48,15 +48,15 @@ P.append(dict(
    twist=["[…] officials appointed to tasks", "cannot be caught", "taking money."], twist_group=1, twist_bars=2,
    question=["Be honest: what's the", "smallest thing you've", "ever \"borrowed\"", "from work?"],
    cta="Send this to your accountant."),
- rcap_en="Ancient India's rule about honey and public money.\nThe Arthashastra warns that whoever handles the king's money will taste some of it, and that officials, like fish in water, can't be seen drinking.",
- rcap_it="L'antica regola indiana sul miele e sul denaro pubblico.\nL'Arthashastra avverte che chi maneggia il denaro del re ne assaggia sempre un po', e che i funzionari, come i pesci nell'acqua, non si vedono bere.",
+ rcap_en="Ancient India's rule about honey and public money.\nThe Arthashastra warns that whoever handles the king's money will taste some of it, and that officials, like fish that can't be seen drinking, can't be caught taking money.",
+ rcap_it="L'antica regola indiana sul miele e sul denaro pubblico.\nL'Arthashastra avverte che chi maneggia il denaro del re ne assaggia sempre un po', e che i funzionari, come i pesci che non si vedono bere, non si scoprono mentre prendono denaro.",
 ))
 
 P.append(dict(
- num='031', date='2026-12-23', hhmm='1556', t_post='15:56:58', t_reel='20:30:17', music='europa',
+ num='031', fixes=['Evidenziatore del Reel: tolto "ma" (non tradotto), parte da "il pane" → `reel-v2-breve2.mp4`.', 'Tipografo: "figli di Aldo Manuzio" (colophon "in casa de\' figliuoli di Aldo"), credito della slide 2 "Aldine press" → `slide-02-v2.jpg`.', 'Nota sulla normalizzazione u/v.'], date='2026-12-23', hhmm='1556', t_post='15:56:58', t_reel='20:30:17', music='europa',
  page='/tmp/mach.jpg', theme_en='Machiavelli', theme_it='Machiavelli',
  ia='librodellartedel00mach', n=219, scan_url='https://archive.org/details/librodellartedel00mach/page/n219/mode/1up',
- book="Machiavelli, Libro dell'arte della guerra, Venezia: eredi di Aldo Manuzio 1540, f. 104r",
+ book="Machiavelli, Libro dell'arte della guerra, Venezia: figli di Aldo Manuzio 1540, f. 104r",
  inst='John Carter Brown Library (via Internet Archive)',
  lic='Nessuna licenza indicata – eccezione del 30/11/2026 (stampa del 1540)',
  label='MACHIAVELLI · FLORENCE · 1521',
@@ -89,7 +89,7 @@ P.append(dict(
  reel=dict(hook=["Money wins wars?", "Machiavelli", "disagreed."], hook_size=100,
    wide=[860, 2100, 2000], mid=[860, 2150, 1500],
    groups=[
-     {"lines": [[600, 1948, 1600, 2038], [116, 2038, 756, 2124]], "travel": 1.2,
+     {"lines": [[675, 1948, 1600, 2038], [116, 2038, 756, 2124]], "travel": 1.2,
       "line_cams": [[[1000, 2193, 1500], [1180, 2193, 1500]], [[540, 2281, 1500], [540, 2281, 1500]]]},
      {"lines": [[752, 2038, 1604, 2124], [116, 2124, 564, 2210]], "travel": 1.2,
       "line_cams": [[[1180, 2281, 1500], [1180, 2281, 1500]], [[540, 2367, 1500], [540, 2367, 1500]]]}],
@@ -102,7 +102,7 @@ P.append(dict(
 ))
 
 P.append(dict(
- num='032', date='2026-12-24', hhmm='1510', t_post='15:10:06', t_reel='20:56:27', music='sumer',
+ num='032', fixes=['Gancio del Reel "A 1555 book on what werewolves did at Christmas" (prima sembrava un fatto del Natale 1555) → `reel-v2-breve2.mp4`; prima riga della didascalia del Reel uguale.', '"beer or mead" / "birra o idromele" (il testo dice "aut").', 'Didascalia del carosello: tolto "lonely" / "isolate" (aggiunta).'], date='2026-12-24', hhmm='1510', t_post='15:10:06', t_reel='20:56:27', music='sumer',
  page='/tmp/olaus.jpg', theme_en='Christmas werewolves', theme_it='lupi mannari di Natale',
  ia='bub_gb_O9lEAAAAcAAJ', n=731, scan_url='https://archive.org/details/bub_gb_O9lEAAAAcAAJ/page/n731/mode/1up',
  book='Olaus Magnus, Historia de gentibus septentrionalibus, Roma 1555, libro XVIII, cap. 45, p. 642',
@@ -121,8 +121,8 @@ P.append(dict(
  s5label='today we know',
  s5="Such beliefs lasted for centuries in the Baltic lands. In 1692, in Livonia, an old man called Thiess told his judges he was a werewolf who fought witches to win back the harvest.",
  s6="Be honest: who in your family turns into a wolf at Christmas?",
- cap_en="What did werewolves do on Christmas night? A book printed in 1555 knew.\nOlaus Magnus reports that in Prussia, Livonia and Lithuania werewolves gathered on Christmas night, attacked lonely houses in the woods and broke into beer cellars. One detail set them apart from real wolves: they stacked the empty barrels.",
- cap_it="Che cosa facevano i lupi mannari la notte di Natale? Un libro stampato nel 1555 lo sapeva.\nOlaus Magnus racconta che in Prussia, Livonia e Lituania i lupi mannari si radunavano la notte di Natale, assalivano le case isolate nei boschi ed entravano nelle cantine della birra. Un dettaglio li distingueva dai lupi veri: impilavano i barili vuoti.",
+ cap_en="What did werewolves do on Christmas night? A book printed in 1555 knew.\nOlaus Magnus reports that in Prussia, Livonia and Lithuania werewolves gathered on Christmas night, attacked houses in the woods and broke into beer cellars. One detail set them apart from real wolves: they stacked the empty barrels.",
+ cap_it="Che cosa facevano i lupi mannari la notte di Natale? Un libro stampato nel 1555 lo sapeva.\nOlaus Magnus racconta che in Prussia, Livonia e Lituania i lupi mannari si radunavano la notte di Natale, assalivano le case nei boschi ed entravano nelle cantine della birra. Un dettaglio li distingueva dai lupi veri: impilavano i barili vuoti.",
  src_lines=["📜 Olaus Magnus, History of the Northern Peoples (1555), book XVIII, ch. 45",
             "🏛 Historia de gentibus septentrionalibus, Rome: Giovanni Maria de Viottis 1555, p. 642 – Ghent University Library (via Internet Archive)",
             "⚖️ Public Domain Mark"],
@@ -135,7 +135,7 @@ P.append(dict(
       "Context: Olaus Magnus, a Swedish churchman in exile in Rome, printed his History of the Northern Peoples in 1555; here he reports beliefs from Prussia, Livonia and Lithuania.",
       "Today we know: such beliefs lasted for centuries in the Baltic lands; in 1692 in Livonia an old man, Thiess, told his judges he was a werewolf who fought witches for the harvest.",
       "Question: Be honest: who in your family turns into a wolf at Christmas? Tell us in the comments."],
- reel=dict(hook=["Christmas night, 1555:", "what the", "werewolves did."], hook_size=100,
+ reel=dict(hook=["A 1555 book on", "what werewolves", "did at Christmas."], hook_size=100,
    wide=[1550, 2200, 1500], mid=[1550, 2230, 1100],
    groups=[
      {"lines": [[1192, 2083, 1906, 2144]], "travel": 0.7,
@@ -144,6 +144,6 @@ P.append(dict(
    twist=["They drink the beer,", "then stack", "the empty barrels."],
    question=["Who in your family", "turns into a wolf", "at Christmas?"],
    cta="Send this to whoever tidies up after parties."),
- rcap_en="Christmas night, 1555: what the werewolves did.\nAccording to Olaus Magnus, they broke into beer cellars, drank barrels of beer and mead, then stacked the empties. Real wolves, he notes, don't.",
- rcap_it="Notte di Natale, 1555: che cosa facevano i lupi mannari.\nSecondo Olaus Magnus entravano nelle cantine, bevevano barili di birra e idromele, poi impilavano quelli vuoti. I lupi veri, osserva, non lo fanno.",
+ rcap_en="A 1555 book on what werewolves did at Christmas.\nAccording to Olaus Magnus, they broke into beer cellars, drank barrels of beer or mead, then stacked the empties. Real wolves, he notes, don't.",
+ rcap_it="Un libro del 1555 su che cosa facevano i lupi mannari a Natale.\nSecondo Olaus Magnus entravano nelle cantine, bevevano barili di birra o idromele, poi impilavano quelli vuoti. I lupi veri, osserva, non lo fanno.",
 ))

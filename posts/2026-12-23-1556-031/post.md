@@ -6,7 +6,7 @@
 - Origine: richiesta dell'utente del 13/12/2026 ("prepara altre 3 idee… uno sulla guerra"); temi scelti da Claude
 
 ## Fonti
-- Immagine: Machiavelli, Libro dell'arte della guerra, Venezia: eredi di Aldo Manuzio 1540, f. 104r – https://archive.org/details/librodellartedel00mach/page/n219/mode/1up (immagine n219) – John Carter Brown Library (via Internet Archive) – **Nessuna licenza indicata – eccezione del 30/11/2026 (stampa del 1540)**
+- Immagine: Machiavelli, Libro dell'arte della guerra, Venezia: figli di Aldo Manuzio 1540, f. 104r – https://archive.org/details/librodellartedel00mach/page/n219/mode/1up (immagine n219) – John Carter Brown Library (via Internet Archive) – **Nessuna licenza indicata – eccezione del 30/11/2026 (stampa del 1540)**
 - 📜 Niccolò Machiavelli, The Art of War (1521), book VII
 - 🏛 Libro dell'arte della guerra, Venice: Aldine press 1540, f. 104r – John Carter Brown Library (via Internet Archive)
 - ⚖️ Public domain (1540 printing)
@@ -18,7 +18,7 @@
 
 ## Note per il revisore
 - Tema "guerra" richiesto dall'utente il 13/12/2026.
-- Stampa aldina del 1540 (eccezione del 30/11/2026). Trascrizione fedele alla pagina ("huomini", "truovano", "&"); tolta solo la s lunga.
+- Stampa aldina del 1540 (eccezione del 30/11/2026). Trascrizione fedele alla pagina ("huomini", "&"); tolta la s lunga e normalizzate u/v ("truouano" → "truovano", "neruo" → "nervo").
 - Il colpo di scena del Reel ("The unarmed rich man is the poor soldier's prize") è la frase che segue sulla stessa pagina.
 - Reel: la camera a riga sarebbe stata troppo veloce, il programma ha usato l'inquadratura larga (testo comunque leggibile).
 
@@ -38,13 +38,13 @@ Il denaro vince le guerre? Nel 1521 Machiavelli non era d'accordo.
 #machiavelli #artofwar #renaissance #militaryhistory #earlyprintedbooks
 
 ## Slide
-1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. then & now
+1. Copertina `slide-01-cover.jpg` · 2. Originale (031: `slide-02-v2.jpg`) · 3. Traduzione · 4. Contesto · 5. then & now
 6. "Would you rather have money, or people who'd fight for you?"
 - Buffer carosello: (da creare dopo l'approvazione)
 
 ## Reel (v2 breve)
 
-- Video: `reel-v2-breve.mp4`, scheda `tools/reel/cfg_v2_031.json`, musica "europa"
+- Video: `reel-v2-breve2.mp4`, scheda `tools/reel/cfg_v2_031.json`, musica "europa"
 - Gancio: Money wins wars? Machiavelli disagreed.
 - Frase: […] bread and money do not find men and iron.
 - Colpo di scena: The unarmed rich man is the poor soldier's prize. (frase del libro, evidenziata)
@@ -71,3 +71,8 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Machiavelli carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Machiavelli in @dusty.folios
+
+## Correzioni dopo la verifica indipendente
+- Evidenziatore del Reel: tolto "ma" (non tradotto), parte da "il pane" → `reel-v2-breve2.mp4`.
+- Tipografo: "figli di Aldo Manuzio" (colophon "in casa de' figliuoli di Aldo"), credito della slide 2 "Aldine press" → `slide-02-v2.jpg`.
+- Nota sulla normalizzazione u/v.

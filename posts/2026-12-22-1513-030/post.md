@@ -11,7 +11,7 @@
 - 🏛 Kauṭalīyam Arthaśāstram, ed. T. Gaṇapati Śāstrī, vol. I, Trivandrum: Government Press 1924, p. 165 – University of Toronto (via Internet Archive)
 - ⚖️ Public domain (1924 printing)
 - Datazione del testo ai primi secoli d.C. (Olivelle, Trautmann) e tradizione che lo lega a Chandragupta Maurya: Wikipedia "Arthashastra" e letteratura citata. Affidabilità 4/5.
-- Slide 5: La stessa pagina (libro 2, cap. 9) prescrive restituzione e trasferimento dei funzionari; la rotazione del personale nei ruoli a rischio è un controllo antifrode standard. Fonti: la pagina stessa (righe successive del cap. 9); Serious Fraud Office della Nuova Zelanda; Wolters Kluwer. Affidabilità 4/5.
+- Slide 5: La stessa pagina (libro 2, cap. 9) prescrive restituzione e trasferimento dei funzionari; la rotazione del personale nei ruoli a rischio è un controllo antifrode standard. Fonti: la pagina stessa (righe successive del cap. 9); Serious Fraud Office della Nuova Zelanda (https://www.sfo.govt.nz/counter-fraud/guidance/fraud-controls/prevention-controls/employee-and-contractor-rotation); Wolters Kluwer (https://www.wolterskluwer.com/en-ph/expert-insights/strengthening-internal-controls-prevent-fraud). Affidabilità 4/5.
 - Traduzione: Dusty Folios.
 
 ## Note per il revisore
@@ -26,7 +26,7 @@ An ancient Indian manual on running a kingdom has a blunt rule about public mone
 The Arthashastra also compares officials to fish: you can't see a fish drinking, and you can't catch an official taking. A few lines later comes the remedy: make them give it back, and move them to other posts.
 —
 Un antico manuale indiano su come governare un regno ha una regola schietta sul denaro pubblico: chi lo maneggia, lo assaggia.
-L'Arthashastra paragona anche i funzionari ai pesci: non vedi un pesce bere, e non scopri un funzionario che prende. Poche righe dopo arriva il rimedio: fargli restituire il maltolto e spostarli ad altri incarichi.
+L'Arthashastra paragona anche i funzionari ai pesci: non vedi un pesce bere, e non scopri un funzionario che prende. Poche righe dopo arriva il rimedio: far loro restituire il maltolto e spostarli ad altri incarichi.
 
 📜 Kautilya, Arthashastra (c. 1st–3rd century AD), book 2, ch. 9
 🏛 Kauṭalīyam Arthaśāstram, ed. T. Gaṇapati Śāstrī, vol. I, Trivandrum: Government Press 1924, p. 165 – University of Toronto (via Internet Archive)
@@ -36,13 +36,13 @@ L'Arthashastra paragona anche i funzionari ai pesci: non vedi un pesce bere, e n
 #arthashastra #kautilya #ancientindia #corruption #historyfacts
 
 ## Slide
-1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today
+1. Copertina `slide-01-cover.jpg` · 2. Originale (031: `slide-02-v2.jpg`) · 3. Traduzione · 4. Contesto · 5. today
 6. "Be honest: what's the smallest thing you've ever "borrowed" from work?"
 - Buffer carosello: (da creare dopo l'approvazione)
 
 ## Reel (v2 breve)
 
-- Video: `reel-v2-breve.mp4`, scheda `tools/reel/cfg_v2_030.json`, musica "mito"
+- Video: `reel-v2-breve2.mp4`, scheda `tools/reel/cfg_v2_030.json`, musica "mito"
 - Gancio: Ancient India's rule about honey and public money.
 - Frase: […] one who handles the king's money cannot help tasting at least a little.
 - Colpo di scena: […] officials appointed to tasks cannot be caught taking money. (frase del libro, evidenziata)
@@ -52,11 +52,11 @@ L'Arthashastra paragona anche i funzionari ai pesci: non vedi un pesce bere, e n
 Didascalia Reel:
 
 Ancient India's rule about honey and public money.
-The Arthashastra warns that whoever handles the king's money will taste some of it, and that officials, like fish in water, can't be seen drinking.
+The Arthashastra warns that whoever handles the king's money will taste some of it, and that officials, like fish that can't be seen drinking, can't be caught taking money.
 Send this to your accountant.
 —
 L'antica regola indiana sul miele e sul denaro pubblico.
-L'Arthashastra avverte che chi maneggia il denaro del re ne assaggia sempre un po', e che i funzionari, come i pesci nell'acqua, non si vedono bere.
+L'Arthashastra avverte che chi maneggia il denaro del re ne assaggia sempre un po', e che i funzionari, come i pesci che non si vedono bere, non si scoprono mentre prendono denaro.
 
 📜 Kautilya, Arthashastra (c. 1st–3rd century AD), book 2, ch. 9
 🏛 Kauṭalīyam Arthaśāstram, ed. T. Gaṇapati Śāstrī, vol. I, Trivandrum: Government Press 1924, p. 165 – University of Toronto (via Internet Archive)
@@ -69,3 +69,9 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Arthashastra carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su Arthashastra in @dusty.folios
+
+## Correzioni dopo la verifica indipendente
+- Etichetta con "c." ("C. 1ST–3RD C. AD"): copertina e Reel rifatti (`reel-v2-breve2.mp4`).
+- Didascalia del Reel: i funzionari "non si scoprono mentre prendono denaro" (prima: "non si vedono bere").
+- Didascalia IT: "far loro restituire".
+- Link alle fonti della slide 5.

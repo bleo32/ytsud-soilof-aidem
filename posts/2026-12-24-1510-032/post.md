@@ -18,15 +18,16 @@
 ## Note per il revisore
 - Post per la Vigilia di Natale. Musica "sumer" secondo la regola di rotazione (21/12 persia, 22/12 mito, 23/12 europa).
 - Nel Reel il colpo di scena è un riassunto (non frase del libro), senza evidenziazione.
-- Trascrizione latina fedele alla pagina (æ, à); tolta solo la s lunga.
+- **Da confermare dall'utente:** la scansione è un oggetto `bub_gb_` di Internet Archive; la regola in fonti-historygram.md esclude i `bub_gb_` perché di solito vengono dalla BNC di Roma, ma questo è dell'Università di Gand con Public Domain Mark (metadati IA verificati).
+- Trascrizione latina fedele alla pagina (æ, à); tolta la s lunga, u/v normalizzate e sciolta l'abbreviazione "ipsaq;" → "ipsaque".
 
 ## Didascalia carosello
 
 What did werewolves do on Christmas night? A book printed in 1555 knew.
-Olaus Magnus reports that in Prussia, Livonia and Lithuania werewolves gathered on Christmas night, attacked lonely houses in the woods and broke into beer cellars. One detail set them apart from real wolves: they stacked the empty barrels.
+Olaus Magnus reports that in Prussia, Livonia and Lithuania werewolves gathered on Christmas night, attacked houses in the woods and broke into beer cellars. One detail set them apart from real wolves: they stacked the empty barrels.
 —
 Che cosa facevano i lupi mannari la notte di Natale? Un libro stampato nel 1555 lo sapeva.
-Olaus Magnus racconta che in Prussia, Livonia e Lituania i lupi mannari si radunavano la notte di Natale, assalivano le case isolate nei boschi ed entravano nelle cantine della birra. Un dettaglio li distingueva dai lupi veri: impilavano i barili vuoti.
+Olaus Magnus racconta che in Prussia, Livonia e Lituania i lupi mannari si radunavano la notte di Natale, assalivano le case nei boschi ed entravano nelle cantine della birra. Un dettaglio li distingueva dai lupi veri: impilavano i barili vuoti.
 
 📜 Olaus Magnus, History of the Northern Peoples (1555), book XVIII, ch. 45
 🏛 Historia de gentibus septentrionalibus, Rome: Giovanni Maria de Viottis 1555, p. 642 – Ghent University Library (via Internet Archive)
@@ -36,14 +37,14 @@ Olaus Magnus racconta che in Prussia, Livonia e Lituania i lupi mannari si radun
 #olausmagnus #werewolves #scandinavianhistory #christmaseve #rarebooks
 
 ## Slide
-1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today we know
+1. Copertina `slide-01-cover.jpg` · 2. Originale (031: `slide-02-v2.jpg`) · 3. Traduzione · 4. Contesto · 5. today we know
 6. "Be honest: who in your family turns into a wolf at Christmas?"
 - Buffer carosello: (da creare dopo l'approvazione)
 
 ## Reel (v2 breve)
 
-- Video: `reel-v2-breve.mp4`, scheda `tools/reel/cfg_v2_032.json`, musica "sumer"
-- Gancio: Christmas night, 1555: what the werewolves did.
+- Video: `reel-v2-breve2.mp4`, scheda `tools/reel/cfg_v2_032.json`, musica "sumer"
+- Gancio: A 1555 book on what werewolves did at Christmas.
 - Frase: They break into the beer cellars […]
 - Colpo di scena: They drink the beer, then stack the empty barrels. (riassunto)
 - Domanda: Who in your family turns into a wolf at Christmas? / Invito: Send this to whoever tidies up after parties.
@@ -51,12 +52,12 @@ Olaus Magnus racconta che in Prussia, Livonia e Lituania i lupi mannari si radun
 
 Didascalia Reel:
 
-Christmas night, 1555: what the werewolves did.
-According to Olaus Magnus, they broke into beer cellars, drank barrels of beer and mead, then stacked the empties. Real wolves, he notes, don't.
+A 1555 book on what werewolves did at Christmas.
+According to Olaus Magnus, they broke into beer cellars, drank barrels of beer or mead, then stacked the empties. Real wolves, he notes, don't.
 Send this to whoever tidies up after parties.
 —
-Notte di Natale, 1555: che cosa facevano i lupi mannari.
-Secondo Olaus Magnus entravano nelle cantine, bevevano barili di birra e idromele, poi impilavano quelli vuoti. I lupi veri, osserva, non lo fanno.
+Un libro del 1555 su che cosa facevano i lupi mannari a Natale.
+Secondo Olaus Magnus entravano nelle cantine, bevevano barili di birra o idromele, poi impilavano quelli vuoti. I lupi veri, osserva, non lo fanno.
 
 📜 Olaus Magnus, History of the Northern Peoples (1555), book XVIII, ch. 45
 🏛 Historia de gentibus septentrionalibus, Rome: Giovanni Maria de Viottis 1555, p. 642 – Ghent University Library (via Internet Archive)
@@ -69,3 +70,8 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Christmas werewolves carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su lupi mannari di Natale in @dusty.folios
+
+## Correzioni dopo la verifica indipendente
+- Gancio del Reel "A 1555 book on what werewolves did at Christmas" (prima sembrava un fatto del Natale 1555) → `reel-v2-breve2.mp4`; prima riga della didascalia del Reel uguale.
+- "beer or mead" / "birra o idromele" (il testo dice "aut").
+- Didascalia del carosello: tolto "lonely" / "isolate" (aggiunta).
