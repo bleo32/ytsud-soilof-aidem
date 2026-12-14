@@ -11,7 +11,7 @@ Aggiornato il 04/12/2026 (fonti dei post 017–026). Documento completo delle fo
 
 ## Regola di pubblicazione
 1. Testo antico: sempre libero.
-2. Scansione: CC0 / pubblico dominio / CC BY (pagina monetizzata). Biblioteche statali italiane e Vaticana: con lucro serve concessione + canone (art. 108 Codice dei beni culturali, DM 108/2024) → non usarne le immagini. Su Internet Archive molti oggetti "bub_gb_" vengono dalla BNC di Roma: esclusi.
+2. Scansione: CC0 / pubblico dominio / CC BY (pagina monetizzata). Biblioteche statali italiane e Vaticana: con lucro serve concessione + canone (art. 108 Codice dei beni culturali, DM 108/2024) → non usarne le immagini. Su Internet Archive molti oggetti "bub_gb_" vengono dalla BNC di Roma: esclusi, **salvo i `bub_gb_` di biblioteche non italiane con Public Domain Mark nei metadati** (es. Università di Gand, post 032; approvato dall'utente il 14/12/2026).
 3. Traduzione: libera solo se il traduttore è morto da oltre 70 anni (L. 633/1941), oppure traduzione nostra verificata sull'originale ("Traduzione: Dusty Folios").
 
 ## Scansioni libere anche per uso commerciale
@@ -53,5 +53,5 @@ sagadb.org (saghe, PD) · Runor/Rundata (rune, ODbL) · handrit.is (manoscritti 
 ## Prossimi passi
 - Verificare le licenze incerte (BSB, Heidelberg, Chester Beatty, British Library, ETCSL).
 - Calendario: dal 05/12/2026 **1 carosello (16:00) + il suo Reel (21:00) al giorno**, con rotazione di culture e temi; materiale pronto fino al 18/12 (bozze 017–026).
-- Prima di scegliere una scansione su Internet Archive controllare identificativo, `contributor`, `collection` e `licenseurl`: esclusi gli oggetti `bub_gb_`/`ita-bnc` (biblioteche statali italiane) e `hin-wel-all`/`ned-kbn-all`/`bim_` (ProQuest EEB); licenza registrata in `LICENZE.md`.
+- Prima di scegliere una scansione su Internet Archive controllare identificativo, `contributor`, `collection` e `licenseurl`: esclusi gli oggetti `bub_gb_`/`ita-bnc` delle biblioteche statali italiane (un `bub_gb_` di biblioteca straniera con PDM va bene, decisione del 14/12/2026) e `hin-wel-all`/`ned-kbn-all`/`bim_` (ProQuest EEB); licenza registrata in `LICENZE.md`.
 - Per i Reel servono scansioni ad alta risoluzione con righe ben leggibili: preferire pagine con capilettera, xilografie o rubriche rosse, che rendono bene sia in copertina sia nel Reel.
