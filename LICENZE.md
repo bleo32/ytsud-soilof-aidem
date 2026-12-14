@@ -44,6 +44,9 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 027 | 19/12/2026 16:00 | Giovenale, Satyrographi opus, Venezia (Bindoni & Pasini) 1548 – archive.org `gri_33125009483427` n87 | Getty Research Institute | NOT_IN_COPYRIGHT (IA), nessuna licenza esplicita – eccezione del 30/11/2026 |
 | 028 | 20/12/2026 16:00 | Giraldi Cambrensis Opera VI (Itinerarium Kambriae), ed. Dimock, Londra 1868, p. 118 – archive.org `giraldicambrensi06gira` n201 | PIMS – University of Toronto | Nessuna licenza indicata – eccezione del 30/11/2026 |
 | 029 | 21/12/2026 16:00 | Dīwān-i Hāfiz, ms. persiano non datato (decorazione stile Shiraz c. 1550), f. 1v – archive.org `MS.PERS.25` n8 | BULAC, Parigi | Public Domain Mark 1.0 |
+| 030 | 22/12/2026 15:13 | Kauṭalīyam Arthaśāstram, ed. T. Gaṇapati Śāstrī, vol. I, Trivandrum 1924, p. 165 – archive.org `kautaliyamarthaa0000kaut` n206 | University of Toronto | Nessuna licenza indicata – eccezione del 30/11/2026 (curatore morto nel 1926) |
+| 031 | 23/12/2026 15:56 | Machiavelli, Libro dell'arte della guerra, Venezia (eredi di Aldo) 1540, f. 104r – archive.org `librodellartedel00mach` n219 | John Carter Brown Library | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 032 | 24/12/2026 15:10 | Olaus Magnus, Historia de gentibus septentrionalibus, Roma 1555, p. 642 – archive.org `bub_gb_O9lEAAAAcAAJ` n731 | Ghent University Library | Public Domain Mark 1.0 |
 
 ## Fonti scartate per licenza
 - Duke University, Regimen sanitatis 1500 (`regimensanitatis00arna`): licenza non indicata e politica del sito "uso non commerciale" → scartata.
