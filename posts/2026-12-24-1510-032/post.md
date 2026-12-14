@@ -39,7 +39,7 @@ Olaus Magnus racconta che in Prussia, Livonia e Lituania i lupi mannari si radun
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale (031: `slide-02-v2.jpg`) · 3. Traduzione · 4. Contesto · 5. today we know
 6. "Be honest: who in your family turns into a wolf at Christmas?"
-- Buffer carosello: (da creare dopo l'approvazione)
+- Buffer carosello: 6b2016db3cf0e436772f34ca (bozza datata)
 
 ## Reel (v2 breve)
 
@@ -48,7 +48,7 @@ Olaus Magnus racconta che in Prussia, Livonia e Lituania i lupi mannari si radun
 - Frase: They break into the beer cellars […]
 - Colpo di scena: They drink the beer, then stack the empty barrels. (riassunto)
 - Domanda: Who in your family turns into a wolf at Christmas? / Invito: Send this to whoever tidies up after parties.
-- Buffer Reel: (da creare dopo l'approvazione)
+- Buffer Reel: 6b2016db3cf0e436772f34cb
 
 Didascalia Reel:
 

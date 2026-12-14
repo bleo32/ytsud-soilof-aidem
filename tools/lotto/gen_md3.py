@@ -55,7 +55,7 @@ def md(p, buf=None):
          '## Didascalia carosello', '', caption(p), '',
          '## Slide', '1. Copertina `slide-01-cover.jpg` · 2. Originale (031: `slide-02-v2.jpg`) · 3. Traduzione · 4. Contesto · 5. ' + p['s5label'],
          '6. "' + p['s6'] + '"',
-         f"- Buffer carosello: {buf.get('post', '(da creare dopo l approvazione)')}", '',
+         f"- Buffer carosello: {buf.get('post', '(da creare dopo l approvazione)')} (bozza datata)", '',
          '## Reel (v2 breve)', '',
          f"- Video: `reel-v2-breve2.mp4`, scheda `tools/reel/cfg_v2_{n}.json`, musica \"{p['music']}\"",
          f"- Gancio: {' '.join(r['hook'])}",

@@ -38,7 +38,7 @@ L'Arthashastra paragona anche i funzionari ai pesci: non vedi un pesce bere, e n
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale (031: `slide-02-v2.jpg`) · 3. Traduzione · 4. Contesto · 5. today
 6. "Be honest: what's the smallest thing you've ever "borrowed" from work?"
-- Buffer carosello: (da creare dopo l'approvazione)
+- Buffer carosello: 6b20169f8bd4105bbb37d965 (bozza datata)
 
 ## Reel (v2 breve)
 
@@ -47,7 +47,7 @@ L'Arthashastra paragona anche i funzionari ai pesci: non vedi un pesce bere, e n
 - Frase: […] one who handles the king's money cannot help tasting at least a little.
 - Colpo di scena: […] officials appointed to tasks cannot be caught taking money. (frase del libro, evidenziata)
 - Domanda: Be honest: what's the smallest thing you've ever "borrowed" from work? / Invito: Send this to your accountant.
-- Buffer Reel: (da creare dopo l'approvazione)
+- Buffer Reel: 6b2016a89a0d4f4cee29fc3c
 
 Didascalia Reel:
 

@@ -40,7 +40,7 @@ Il denaro vince le guerre? Nel 1521 Machiavelli non era d'accordo.
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale (031: `slide-02-v2.jpg`) · 3. Traduzione · 4. Contesto · 5. then & now
 6. "Would you rather have money, or people who'd fight for you?"
-- Buffer carosello: (da creare dopo l'approvazione)
+- Buffer carosello: 6b2016c53cf0e436772f3258 (bozza datata)
 
 ## Reel (v2 breve)
 
@@ -49,7 +49,7 @@ Il denaro vince le guerre? Nel 1521 Machiavelli non era d'accordo.
 - Frase: […] bread and money do not find men and iron.
 - Colpo di scena: The unarmed rich man is the poor soldier's prize. (frase del libro, evidenziata)
 - Domanda: Would you rather have money, or people who'd fight for you? / Invito: Send this to a strategy gamer.
-- Buffer Reel: (da creare dopo l'approvazione)
+- Buffer Reel: 6b2016c60a7a3b3299f4a787
 
 Didascalia Reel:
 
