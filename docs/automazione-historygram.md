@@ -1,6 +1,6 @@
 # Historygram – impostazione della pubblicazione automatica
 
-Aggiornato il 05/12/2026 (punto della situazione chiesto dall'utente, sezione qui sotto; Reel v2 breve adottato). Consolidato il 04/12: calendario (un post alle 16:00 + il suo Reel alle 21:00), bozze 017–026 per il 09–18/12, flusso con agente dell'attualità e verificatore, riepilogo dei problemi risolti (sezione in fondo). Documenti collegati: `claude/guida-di-stile-historygram.md` (regole editoriali, copertina e Reel), `claude/reel-e-copertine-historygram.md` (manuale tecnico di copertine, Reel e musiche), `claude/fonti-historygram.md` (fonti e licenze).
+Aggiornato il 10/12/2026 (**orari casuali**: carosello 15:00–16:00, Reel 20:30–21:00; vedi "Frequenza, orari e anticipo"). Il resto è al 05/12/2026 (punto della situazione chiesto dall'utente, sezione qui sotto; Reel v2 breve adottato). Consolidato il 04/12: calendario (un post alle 16:00 + il suo Reel alle 21:00), bozze 017–026 per il 09–18/12, flusso con agente dell'attualità e verificatore, riepilogo dei problemi risolti (sezione in fondo). Documenti collegati: `claude/guida-di-stile-historygram.md` (regole editoriali, copertina e Reel), `claude/reel-e-copertine-historygram.md` (manuale tecnico di copertine, Reel e musiche), `claude/fonti-historygram.md` (fonti e licenze).
 
 ## Punto della situazione (05/12/2026)
 
@@ -95,7 +95,7 @@ Aggiornato il 05/12/2026 (punto della situazione chiesto dall'utente, sezione qu
   - **primo commento automatico: no** sul piano gratuito ("First comment requires a paid plan", 01/12; riconfermato il 12/12/2026: nella tabella dei piani "First comment scheduling" è "No" per Free, "Yes" per Essentials e Team) → lo pubblica l'utente a mano;
   - **Idee per il primo commento (dal 12/12/2026, approvato dall'utente):** per ogni Reel in coda con un primo commento Claude crea un'Idea Buffer (`create_idea`) con titolo `Commento – <tema in italiano> <gg/mm>` (es. "Commento – Hafez 21/12"), testo = il primo commento del `post.md` copiato tale e quale (righe EN, "—", IT), `services: ["instagram"]` e `date` = data e ora del Reel in Buffer. L'utente la apre dall'app di Buffer, copia il testo e lo incolla come commento sotto il Reel appena uscito. Le Idee non contano nel limite dei 10 programmati (limite Idee del piano gratuito: 100). Fatto il 12/12 per i Reel 020–029 (12–21/12) e il 14/12 per 030–032 (22–24/12). Le Idee usate si possono cancellare a mano dall'utente (lo strumento di Claude non le cancella);
   - Reel: tipo `reel`, `shouldShareToFeed: true`, `thumbnailOffset` 1500 ms (1000 ms per i Reel v2); i file mp4 su GitHub raw funzionano (verificato il 01/12/2026 con Hávamál);
-  - **bozze già datate**: `create_post` con `mode: customScheduled`, `dueAt` (es. `2026-12-09T16:00:00+01:00`) e `saveToDraft: true`: la bozza conserva data e ora e l'utente la approva con un tocco (usato per i 20 post del lotto 017–026);
+  - **bozze già datate**: `create_post` con `mode: customScheduled`, `dueAt` (es. `2026-12-22T15:23:41+01:00`, orario casuale secondo la regola in "Frequenza, orari e anticipo") e `saveToDraft: true`: la bozza conserva data e ora e l'utente la approva con un tocco (usato per i 20 post del lotto 017–026);
   - carosello: 6 immagini con testo alternativo (campo `alt` dei post), tipo `post`.
 - **Falsi errori anti-spam (dal 02/12/2026):** 005 (12:00) e 006 (17:30) segnati da Buffer come "Instagram flagged this post as potential spam. Please edit the content and try again." (stato "error", sentAt vuoto, email di Buffer "One of your updates failed to post"), ma **entrambi pubblicati regolarmente su Instagram** all'ora prevista. Il 005 era stato ripubblicato a mano dall'utente credendolo fallito: copia manuale rimossa, resta quella di Buffer.
   - Regole: (1) dopo ogni uscita **controllare il profilo Instagram**, non l'email di Buffer; (2) **mai "Riprova" / "Pubblica ora"** su un post in errore (doppione); (3) i post in errore si possono cancellare da Buffer quando ingombrano la coda (fatto dall'utente il 05/12: i post restano su Instagram). Non serve per liberare posti: i post in errore non contano nel limite.
@@ -143,23 +143,23 @@ Aggiornato il 05/12/2026 (punto della situazione chiesto dall'utente, sezione qu
 | 015 | **07/12 16:00** | Gerard, oche dalle conchiglie · Inghilterra | 6b0fd26b88d9be09f5d54548 | programmato (spostato dal 06/12 12:00) |
 | 016 | **08/12 16:00** | Leone Africano, libri di Timbuctù · Mali | 6b0fd26c841a104dfb2d4eeb | programmato (spostato dal 06/12 17:30) |
 | 017 | 09/12 16:00 | Ramazzini, stare seduti · Italia | 6b12715457351355013b0352 | programmato (approvato dall'utente il 05/12) |
-| 018 | 10/12 16:00 | Ibn Khaldun, tasse e gettito · Nord Africa | 6b12717abfab66921bd408d2 | **bozza da approvare** |
-| 019 | 11/12 16:00 | Agricola, i critici delle miniere · Germania | 6b12717bbfab66921bd40913 | **bozza da approvare** |
-| 020 | 12/12 16:00 | León Pinelo, cioccolato e digiuno · Spagna/Americhe | 6b1271aacdf2d3a0413bf078 | **bozza da approvare** |
-| 021 | 13/12 16:00 | Levett, fuchi e avvocati · Inghilterra | 6b1271ab8bc82fb2c6169fb4 | **bozza da approvare** |
-| 022 | 14/12 16:00 | Erone, distributore a moneta · Alessandria | 6b1271accdf2d3a0413bf0c9 | **bozza da approvare** |
-| 023 | 15/12 16:00 | Plinio, scosse prima del Vesuvio · Roma | 6b1271eabfab66921bd42f25 | **bozza da approvare** |
-| 024 | 16/12 16:00 | Íslendingabók, boschi perduti · Islanda | 6b1271eb57351355013b2d61 | **bozza da approvare** |
-| 025 | 17/12 16:00 | Seneca, dicembre e Saturnali · Roma | 6b1271ecbfab66921bd42f6b | **bozza da approvare** |
-| 026 | 18/12 16:00 | Tusser, Natale una volta l'anno · Inghilterra | 6b1271edbfab66921bd42f92 | **bozza da approvare** |
-| 027 | 19/12 16:00 | Giovenale, vasi dalle finestre · Roma | 6b147f8bb4760ec00e18d6d6 | **bozza da approvare** (da spunto dell'utente, 05/12) |
-| 028 | 20/12 16:00 | Gerald of Wales, coda di castoro nei digiuni · Galles | 6b147f8c8f3fff7d728d5ab9 | **bozza da approvare** (da spunto dell'utente, 05/12) |
-| 029 | 21/12 16:00 | Hafez, ghazal 1 nella notte di Yalda · Persia | 6b170b71b26bdf8b62ec7f41 | **bozza da approvare** (test del pubblico iraniano, 07/12) |
+| 018 | 10/12 15:19 | Ibn Khaldun, tasse e gettito · Nord Africa | 6b12717abfab66921bd408d2 | programmato (al 10/12) |
+| 019 | 11/12 15:09 | Agricola, i critici delle miniere · Germania | 6b12717bbfab66921bd40913 | programmato (al 10/12) |
+| 020 | 12/12 15:11 | León Pinelo, cioccolato e digiuno · Spagna/Americhe | 6b1271aacdf2d3a0413bf078 | programmato (al 10/12) |
+| 021 | 13/12 15:50 | Levett, fuchi e avvocati · Inghilterra | 6b1271ab8bc82fb2c6169fb4 | programmato (al 10/12) |
+| 022 | 14/12 15:48 | Erone, distributore a moneta · Alessandria | 6b1271accdf2d3a0413bf0c9 | programmato (al 10/12) |
+| 023 | 15/12 15:05 | Plinio, scosse prima del Vesuvio · Roma | 6b1271eabfab66921bd42f25 | **bozza da approvare** |
+| 024 | 16/12 15:32 | Íslendingabók, boschi perduti · Islanda | 6b1271eb57351355013b2d61 | **bozza da approvare** |
+| 025 | 17/12 15:17 | Seneca, dicembre e Saturnali · Roma | 6b1271ecbfab66921bd42f6b | **bozza da approvare** |
+| 026 | 18/12 15:37 | Tusser, Natale una volta l'anno · Inghilterra | 6b1271edbfab66921bd42f92 | **bozza da approvare** |
+| 027 | 19/12 15:44 | Giovenale, vasi dalle finestre · Roma | 6b147f8bb4760ec00e18d6d6 | **bozza da approvare** (da spunto dell'utente, 05/12) |
+| 028 | 20/12 15:14 | Gerald of Wales, coda di castoro nei digiuni · Galles | 6b147f8c8f3fff7d728d5ab9 | **bozza da approvare** (da spunto dell'utente, 05/12) |
+| 029 | 21/12 15:52 | Hafez, ghazal 1 nella notte di Yalda · Persia | 6b170b71b26bdf8b62ec7f41 | **bozza da approvare** (test del pubblico iraniano, 07/12) |
 | 030 | 22/12 15:13 | Arthashastra, il miele sulla lingua dei funzionari · India | 6b20169f8bd4105bbb37d965 | **bozza da approvare** (14/12) |
 | 031 | 23/12 15:56 | Machiavelli, Arte della guerra: uomini e ferro, non denaro · Italia (tema guerra) | 6b2016c53cf0e436772f3258 | **bozza da approvare** (14/12) |
 | 032 | 24/12 15:10 | Olaus Magnus, i lupi mannari della notte di Natale · Svezia/Baltico | 6b2016db3cf0e436772f34ca | **bozza da approvare** (14/12) |
 
-### Reel (uno al giorno, 21:00; dal 05/12 sempre sul post del giorno)
+### Reel (uno al giorno, alle 21:00 fino al 09/12 e a orario casuale tra le 20:30 e le 21:00 dal 10/12; dal 05/12 sempre sul post del giorno)
 | Giorno | Reel | Durata | Buffer ID | Stato |
 |---|---|---|---|---|
 | 01/12 | Hávamál 77 (`reel-v2.mp4`) | 21,6 s | 6b0edd881724cfd3a9d66023 | pubblicato alle 21:02 |
@@ -171,22 +171,22 @@ Aggiornato il 05/12/2026 (punto della situazione chiesto dall'utente, sezione qu
 | 07/12 | **Gerard v2** (`reel-v2-breve.mp4`) | 14,4 s | 6b1235dc2171fcbd6b0839a1 | programmato (approvato dall'utente il 05/12) |
 | 08/12 | **Leone Africano v2** (`reel-v2-breve.mp4`) | 14,4 s | 6b1235ddbc85def9b1a499b4 | programmato (approvato dall'utente il 05/12) |
 
-Reel 09–18/12 (tutti alle 21:00, **formato v2 breve dal 05/12**: `reel-v2-breve.mp4`, 14,4 s; Levett 16,8 s):
+Reel 09–21/12 (il 09/12 alle 21:00, poi all'orario indicato; **formato v2 breve dal 05/12**: `reel-v2-breve.mp4`, 14,4 s; Levett 16,8 s):
 | Giorno | Reel | Buffer ID | Stato |
 |---|---|---|---|
 | 09/12 | Ramazzini (`reel-v2-breve.mp4`) | 6b12715cd3e9383dde5b7a7d | programmato (approvato dall'utente il 05/12) |
-| 10/12 | Ibn Khaldun (`reel-v2-breve.mp4`) | 6b12717bd3e9383dde5b844c | **bozza da approvare** |
-| 11/12 | Agricola (`reel-v2-breve.mp4`) | 6b12717ccdf2d3a0413be5d8 | **bozza da approvare** |
-| 12/12 | León Pinelo (`reel-v2-breve.mp4`) | 6b1271ab57351355013b162f | **bozza da approvare** |
-| 13/12 | Levett (`reel-v2-breve.mp4`) | 6b1271acd6295805229aff61 | **bozza da approvare** |
-| 14/12 | Erone (`reel-v2-breve.mp4`) | 6b1271adbfab66921bd41678 | **bozza da approvare** |
-| 15/12 | Plinio (`reel-v2-breve.mp4`) | 6b1271eb8bc82fb2c616bc85 | **bozza da approvare** |
-| 16/12 | Íslendingabók (`reel-v2-breve.mp4`) | 6b1271ecd3e9383dde5bb019 | **bozza da approvare** |
-| 17/12 | Seneca (`reel-v2-breve.mp4`) | 6b1271edd3e9383dde5bb048 | **bozza da approvare** |
-| 18/12 | Tusser (`reel-v2-breve.mp4`) | 6b1271eecdf2d3a0413c12e9 | **bozza da approvare** |
-| 19/12 | Giovenale (`reel-v2-breve.mp4`, 16,8 s: colpo di scena dal libro) | 6b147f8c1835e1e9e9e949eb | **bozza da approvare** |
-| 20/12 | Gerald of Wales (`reel-v2-breve.mp4`, 14,4 s) | 6b147f8d1835e1e9e9e94a2c | **bozza da approvare** |
-| 21/12 | Hafez (`reel-v2-breve.mp4`, 16,8 s; esce la sera di Yalda) | 6b170b71bfc51c0582ee9d04 | **bozza da approvare** |
+| 10/12 20:55 | Ibn Khaldun (`reel-v2-breve.mp4`) | 6b12717bd3e9383dde5b844c | programmato (al 10/12) |
+| 11/12 20:48 | Agricola (`reel-v2-breve.mp4`) | 6b12717ccdf2d3a0413be5d8 | programmato (al 10/12) |
+| 12/12 20:39 | León Pinelo (`reel-v2-breve.mp4`) | 6b1271ab57351355013b162f | programmato (al 10/12) |
+| 13/12 20:31 | Levett (`reel-v2-breve.mp4`) | 6b1271acd6295805229aff61 | programmato (al 10/12) |
+| 14/12 20:40 | Erone (`reel-v2-breve.mp4`) | 6b1271adbfab66921bd41678 | programmato (al 10/12) |
+| 15/12 20:47 | Plinio (`reel-v2-breve.mp4`) | 6b1271eb8bc82fb2c616bc85 | **bozza da approvare** |
+| 16/12 20:49 | Íslendingabók (`reel-v2-breve.mp4`) | 6b1271ecd3e9383dde5bb019 | **bozza da approvare** |
+| 17/12 20:54 | Seneca (`reel-v2-breve.mp4`) | 6b1271edd3e9383dde5bb048 | **bozza da approvare** |
+| 18/12 20:36 | Tusser (`reel-v2-breve.mp4`) | 6b1271eecdf2d3a0413c12e9 | **bozza da approvare** |
+| 19/12 20:53 | Giovenale (`reel-v2-breve.mp4`, 16,8 s: colpo di scena dal libro) | 6b147f8c1835e1e9e9e949eb | **bozza da approvare** |
+| 20/12 20:50 | Gerald of Wales (`reel-v2-breve.mp4`, 14,4 s) | 6b147f8d1835e1e9e9e94a2c | **bozza da approvare** |
+| 21/12 20:35 | Hafez (`reel-v2-breve.mp4`, 16,8 s; esce la sera di Yalda) | 6b170b71bfc51c0582ee9d04 | **bozza da approvare** |
 | 22/12 20:47 | Arthashastra (`reel-v2-breve2.mp4`, 16,8 s, musica mito) | 6b2016a89a0d4f4cee29fc3c | **bozza da approvare** |
 | 23/12 20:30 | Machiavelli (`reel-v2-breve2.mp4`, 16,8 s, musica europa) | 6b2016c60a7a3b3299f4a787 | **bozza da approvare** |
 | 24/12 20:56 | Olaus Magnus (`reel-v2-breve2.mp4`, 14,4 s, musica sumer) | 6b2016db3cf0e436772f34cb | **bozza da approvare** |
@@ -195,6 +195,7 @@ Reel 09–18/12 (tutti alle 21:00, **formato v2 breve dal 05/12**: `reel-v2-brev
 - 04/12 sera: **Reel v2 di prova** (richiesta dell'utente, copie, non sostituzioni): Cicerone 6b133d8f7dfe7571aa04aa9c (05/12 21:00) e Ippocrate 6b133d8feaa13026b61610e8 (06/12 21:00), in **bozza** con l'etichetta "prova Reel v2". I Reel attuali degli stessi giorni restano programmati: **non approvare la prova senza aver prima spostato in bozza il Reel attuale**, altrimenti escono entrambi. Dettagli in `claude/strategia-reel-historygram.md`, sezione 9.
 - 04/12: Reel di Esiodo (6b0fd26af9cba2d54a8a11f5) cancellato da Buffer su richiesta dell'utente; il video `reel-v2.mp4` resta nella cartella 010 (riutilizzabile).
 - 01/12 sera: il Reel di Saadi v2 (6b0edff492546ad156a1723b) è uscito per errore alle 22:44; l'utente lo ha cancellato da Instagram e ha duplicato il post. Le due bozze duplicate senza data (6b0f483e9e0adb4dceb98bea, 6b0f46c1b6fe6d9f77ccf47a) erano da cancellare (le cancella l'utente; da verificare se fatto).
+- **17/12/2026, spunti dal parere esterno di ChatGPT (approvati dall'utente: ganci corti, storie, invito Follow):** nuove copertine `slide-01-cover2.jpg` (ganci di max 7 parole, 104 px) per 028–032 nelle bozze Buffer; Reel con invito "Follow @dusty.folios for more forgotten pages." per 028 (`reel-v2-breve5.mp4`), 030 e 032 (`reel-v2-breve3.mp4`), stesso audio; storie del 20–24/12 in bozza (6b23a47155f1532d2309f6a7, 6b23a47c965f1ed12f216e20, 6b23a47d55f1532d2309f761, 6b23a47d965f1ed12f216e21, 6b23a47d965f1ed12f216e22).
 - **Scorta:** caroselli e Reel pronti fino al **24/12 sera** (017–026 in bozza dal 04/12, 027–028 dal 05/12, 029 dal 07/12, 030–032 dal 14/12); dal 25/12 non c'è niente.
 - **Da ricontrollare il giorno prima dell'uscita:** 018 (proposta di dazi USA), 019 (certificazione NOAA attesa a metà dicembre: se arriva, aggiornare slide 5 e didascalia), 020 (nessun nuovo rinvio dell'EUDR).
 - Rotazione rispettata: nessuna cultura consecutiva nei caroselli (per questo il 05/12 esce Cicerone e il 06/12 Ippocrate, dopo Esiodo del 04/12).
@@ -210,8 +211,9 @@ Reel 09–18/12 (tutti alle 21:00, **formato v2 breve dal 05/12**: `reel-v2-brev
 4. **Redattore** (Claude): testi del post in `posts_data.py` (slide 2–6, didascalie EN/IT, alt text, Reel, hashtag `tags` e `reel_tags` controllati con `check_hashtags.py`), coordinate col profilo d'inchiostro, copertina, schede Reel; slide 2–6 in Canva; Reel col generatore (in primo piano, 2 alla volta); controllo dei fogli di fotogrammi; `post.md`; push su GitHub e controllo che i link raw rispondano 200.
 5. **Verificatore indipendente** (agente separato, vede solo il materiale finito): checklist sotto. Esito BLOCKING / FIX / NOTE con proposte e fonti.
 6. **Correzioni**: tutti i BLOCKING e i FIX accettati, con **file nuovi** (`-v2`, `-cover2`, `reel-v2`); registrate nel `post.md` (sezione "Correzioni").
-7. **Buffer**: carosello (16:00) e Reel (21:00) come **bozze già datate** (fino al 29/12), con i link raw di GitHub.
+7. **Buffer**: carosello (orario casuale 15:00–16:00) e Reel (orario casuale 20:30–21:00) come **bozze già datate** (fino al 29/12), con i link raw di GitHub.
 7b. **Buffer, Idee dei commenti** (Claude, insieme alle bozze): un'Idea "Commento – <Reel> <data>" per ogni Reel, col testo del primo commento pronto da copiare (dettagli nella sezione Buffer, "Idee per il primo commento").
+7c. **Buffer, Storie** (dal 20/12/2026): per ogni post una storia `story-01.jpg` (`tools/storia.py`) in bozza datata, orario casuale 17:00–18:30, tipo `story`, senza testo (guida di stile, sezione 13). Le storie programmate contano nel limite dei 10 del piano gratuito.
 8. **Utente**: approva le bozze dall'app a blocchi (limite di 10 programmati); pubblica a mano il **primo commento** sotto ogni Reel copiandolo dall'Idea di Buffer.
 9. **Il giorno prima dell'uscita**: ricontrollo dei fatti d'attualità che possono cambiare (registro sotto). Per Agricola (019, 11/12) l'utente chiederà a Claude di verificare se è uscita la certificazione NOAA.
 10. Instagram: pubblicazione all'orario previsto. Controllo sul profilo (non sull'email di Buffer).
@@ -225,7 +227,11 @@ Reel 09–18/12 (tutti alle 21:00, **formato v2 breve dal 05/12**: `reel-v2-brev
 | 029 Hafez | 21/12 | Yalda la sera di lunedì 21/12/2026 (30 Azar 1405) | data confermata (verifica del 07/12); nessun controllo ulteriore necessario |
 
 ## Frequenza, orari e anticipo
-- **Dal 05/12/2026 (decisione dell'utente del 04/12): 1 carosello al giorno alle 16:00 + il Reel dello stesso post alle 21:00** (Roma). Fino al 04/12: 2 caroselli (12:00 e 17:30) + 1 Reel alle 21:00. Obiettivo di 3–4 caroselli al giorno rimandato.
+- **Dal 10/12/2026 (decisione dell'utente): 1 carosello al giorno a un orario casuale tra le 15:00 e le 16:00 + il Reel dello stesso post a un orario casuale tra le 20:30 e le 21:00** (Roma), perché l'attività sembri più umana.
+  - Per ogni post si estrae un orario nuovo, con minuti e secondi casuali (per esempio con `random.SystemRandom()` di Python), diverso ogni giorno; mai orari tondi. Vale anche per i lotti futuri.
+  - Buffer pubblica con qualche minuto di ritardo (4–11 finora): un Reel può uscire poco dopo le 21:00.
+  - I nomi delle cartelle `posts/AAAA-MM-GG-HHMM-NNN/` non cambiano: quelle già create restano con `1600`, quelle nuove usano l'orario estratto.
+- Dal 05/12 al 09/12: carosello alle 16:00 e Reel alle 21:00. Fino al 04/12: 2 caroselli (12:00 e 17:30) + 1 Reel alle 21:00. Obiettivo di 3–4 caroselli al giorno rimandato.
 - Scorta: **4–5 giorni di post pronti**; ogni giorno si prepara il post (con Reel) del giorno che chiude la finestra.
 
 ## Agenti di verifica
@@ -301,6 +307,7 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 - 05/12 (notte), richiesta dell'utente "Si fai tutto" sugli spunti raccolti nelle Ideas di Buffer: verificati 9 spunti (`claude/spunti-reel-historygram.md`); preparati **027 Giovenale (19/12)** e **028 Gerald of Wales (20/12)** con Reel v2, in bozza su Buffer (4 bozze). Strumenti nuovi: `tools/lotto/posts_data2.py`, `gen_v2.py` (cartelle, copertine, schede v2 con controllo larghezze), `gen_md2.py` (post.md e didascalie con invito mirato). Verifica indipendente: nessun bloccante; corretti didascalia 027 (azione del Digesto 9.3: "anyone hit"), slide 3 027 ("careless"), slide 5 027 ("Almost two thousand years"), didascalia 028 ("around 1191"); righe aggiunte a `LICENZE.md`. Le Ideas di Buffer sono lo spazio dove l'utente raccoglie spunti; il connettore Buffer non può cancellare le idee (le cancella l'utente).
 - 07/12, richiesta dell'utente "aggiungere un altro reel + carosello scritti in persiano" (per vedere se i like iraniani del Reel di Saadi si ripetono). Risposte dell'utente: testi **come sempre** (originale persiano, resto in inglese, didascalia EN/IT), **autore scelto da Claude**, uscita il **21/12**. Scelto Hafez, ghazal 1 (distici 1 e 5), manoscritto BULAC MS.PERS.25 (PDM), perché il 21/12/2026 è la sera di Yalda (fal-e Hafez). Post **029**, bozze Buffer 6b170b71b26bdf8b62ec7f41 (16:00) e 6b170b71bfc51c0582ee9d04 (21:00). Novità tecnica: **evidenziatore chiaro** opzionale per pagine dorate (`hl_color`/`hl_alpha` nella scheda del Reel, `hl_color` nella copertina; oro predefinito invariato). Verifica indipendente: nessun bloccante; corretti "Northern Hemisphere" (slide 5 → `slide-05-v2.jpg`, didascalia) e "copia non datata" (didascalia del Reel).
 - 05/12 (richiesta dell'utente "Approvati i V2 […] aggiornandoli alla versione breve e cancella la versione lunga"): **Reel v2 breve adottato** per tutti i Reel dal 07/12 (14,4 s; Levett 16,8 s); guida di stile v1.8, sezione 12; dettagli in `claude/strategia-reel-historygram.md`, sezione 10. Le prove di Cicerone (breve) e Ippocrate (media) del 05 e 06/12 sono programmate; i loro Reel lunghi originali sono stati cancellati dall'utente.
+- 10/12, richiesta dell'utente: **orari casuali** al posto di 16:00 e 21:00 (regola in "Frequenza, orari e anticipo"). Applicati in Buffer a tutti i 24 post in coda dal 10 al 21/12 senza cambiarne lo stato (10 programmati, 14 bozze).
 - 14/12, richiesta dell'utente "prepara altre 3 idee (3 caroselli e 3 reels) scegli tu i temi. uno vorrei parlasse della guerra": **030 Arthashastra (22/12), 031 Machiavelli, Arte della guerra (23/12, tema guerra), 032 Olaus Magnus, lupi mannari di Natale (24/12)**. Strumenti: `tools/lotto/posts_data3.py`, `gen_v3.py` (cartelle con orario reale, campo `music`), `gen_md3.py`, `buffer_ids3.json`. Verifica indipendente: nessun bloccante; corretti etichetta 030 ("C. 1ST–3RD C. AD"), didascalia del Reel 030, evidenziatore 031 senza "ma", tipografo 031 ("figli di Aldo", `slide-02-v2.jpg`), gancio del Reel 032, "beer or mead", tolto "lonely houses". Reel finali `reel-v2-breve2.mp4`. L'utente ha approvato tutto e il `bub_gb_` di Gand con PDM (regola precisata in fonti-historygram.md). 6 bozze datate e 3 Idee "Commento – …" create il 14/12 (Buffer aveva dato errori 500/503 per ~20 minuti). Nuovo host consentito: export-download.canva.com (download degli export Canva).
 
 ## Decisioni aperte

@@ -74,3 +74,7 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 - Slide 5 → `slide-05-v2.jpg`: "the longest night of the year in the Northern Hemisphere".
 - Didascalia carosello EN/IT: "northern year" / "nell'emisfero nord"; "Read it aloud" al posto di "Listen to the rhyme".
 - Didascalia Reel EN/IT: copia non datata, decorazione in stile di Shiraz del 1550 circa.
+
+## Spunti del 17/12/2026
+- Copertina `slide-01-cover2.jpg`: gancio corto (max 7 parole, 104 px), già in Buffer.
+- Storia `story-01.jpg` in bozza su Buffer (17:00–18:30).

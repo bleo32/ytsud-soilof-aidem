@@ -80,3 +80,8 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 - File: `reel-v2-breve4.mp4`: video identico al precedente, cambia solo la musica (`"music": "sumer"`, `tools/reel/music_sumer.py`).
 - Fonte della melodia: trascrizioni Musica Viva (ABC di alijc su GitHub), St. Cecilia Press e "dtrad", concordi salvo piccole varianti nell'ultima frase.
 - Didascalia del Reel: "🎵 Music: Sumer is icumen in (13th c.), played by Dusty Folios", anche in Buffer.
+
+## Spunti del 17/12/2026
+- Copertina `slide-01-cover2.jpg`: gancio corto (max 7 parole, 104 px), già in Buffer.
+- Storia `story-01.jpg` in bozza su Buffer (17:00–18:30).
+- Reel `reel-v2-breve5.mp4`: invito "Follow @dusty.folios for more forgotten pages." (test a giorni alterni), audio invariato.

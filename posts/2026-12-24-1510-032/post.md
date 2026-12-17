@@ -75,3 +75,8 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 - Gancio del Reel "A 1555 book on what werewolves did at Christmas" (prima sembrava un fatto del Natale 1555) → `reel-v2-breve2.mp4`; prima riga della didascalia del Reel uguale.
 - "beer or mead" / "birra o idromele" (il testo dice "aut").
 - Didascalia del carosello: tolto "lonely" / "isolate" (aggiunta).
+
+## Spunti del 17/12/2026
+- Copertina `slide-01-cover2.jpg`: gancio corto (max 7 parole, 104 px), già in Buffer.
+- Storia `story-01.jpg` in bozza su Buffer (17:00–18:30).
+- Reel `reel-v2-breve3.mp4`: invito "Follow @dusty.folios for more forgotten pages." (test a giorni alterni), audio invariato.

@@ -75,3 +75,8 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 - Didascalia del Reel: i funzionari "non si scoprono mentre prendono denaro" (prima: "non si vedono bere").
 - Didascalia IT: "far loro restituire".
 - Link alle fonti della slide 5.
+
+## Spunti del 17/12/2026
+- Copertina `slide-01-cover2.jpg`: gancio corto (max 7 parole, 104 px), già in Buffer.
+- Storia `story-01.jpg` in bozza su Buffer (17:00–18:30).
+- Reel `reel-v2-breve3.mp4`: invito "Follow @dusty.folios for more forgotten pages." (test a giorni alterni), audio invariato.

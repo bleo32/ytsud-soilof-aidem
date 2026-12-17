@@ -174,7 +174,7 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 ## 11. Copertina del carosello (slide 1) – deciso il 01/12/2026
 
 - La **scansione originale riempie tutta la slide**: ritaglio verticale della pagina, con la riga tradotta **evidenziata in oro** (#E8B43C semitrasparente, bordi arrotondati e sfumati).
-- In basso, sopra una sfumatura marrone scuro (#1E0E0A), il **gancio** in serif crema (#F7F0E6), max 3 righe.
+- In basso, sopra una sfumatura marrone scuro (#1E0E0A), il **gancio** in serif crema (#F7F0E6). **Dal 17/12/2026: max 7 parole su 2 righe, corpo 104 px** (prima fino a 12 parole su 3 righe a 84 px), perché nella griglia del profilo il testo piccolo non si legge. Righe ≤ 936 px di larghezza (`font(104,500).getlength`). La data va solo nell'etichetta, non nel gancio. Niente maiuscole urlate né parole vaghe da clickbait ("secret", "THIS"): restano valide le regole della sezione 5.
 - In alto a sinistra, un'**etichetta bordeaux** (#7A1F1A) con "AUTORE/OPERA · LUOGO · DATA". **La data è quella del testo** (o dell'autore), non della stampa o della copia (deciso il 02/12/2026, post 008: "EMPEROR TENJI · JAPAN · 7TH CENTURY", non "c. 1835"); la data della copia va nel credito della slide 2 e nella didascalia. L'etichetta del Reel è uguale a quella della copertina. In basso "@dusty.folios" e "swipe →" in oro (#D6B26E).
 - Il gancio deve **aprire una curiosità senza risolverla** (es. "Rule #1 for buying a house was written in 160 BC.").
 - **Controllo obbligatorio del verificatore:** la riga evidenziata deve essere esattamente il passo tradotto (errori trovati: Hávamál 76 al posto della 77, 01/12; nel Reel di Saadi un mezzo verso del distico precedente e nel Reel di Esiodo la frase 1 evidenziata sotto la frase 2, 02/12).
@@ -195,6 +195,8 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 | Colpo di scena | 1 (2 se è una frase del libro) | Un fatto verificato che cambia il senso, in oro (≤ ~10 parole) |
 | Domanda | 2 | Domanda della slide 6 + **invito mirato** ("Send this to a book lover.", "Send this to an engineer.": a chi lo manderesti?) |
 
+- **Invito a giorni alterni (test dal 20/12/2026):** un giorno l'invito mirato "Send this to…", il giorno dopo **"Follow @dusty.folios for more forgotten pages."** (corpo 50 px, oro). Motivo: gli invii portano nuove persone, ma con pochi follower serve anche convertirle. Primo giro: Follow il 20, 22 e 24/12; Send il 21 e 23/12. Si confrontano follower guadagnati e invii per persona raggiunta dopo 2 settimane.
+
 - **Variante media** (19,2 s, due frasi): solo se la storia ha bisogno di due momenti (prova di Ippocrate, 06/12).
 - **Righe:** ogni riga ≤ 920 px di larghezza; testo solo nella zona centrale (liberi i 250 px in alto e i 400 px in basso).
 - **Evidenziatore:** copre tutte e sole le parole della frase che compare, fino all'ultima; con l'inquadratura stretta (~510–535 px di scansione visibili) la telecamera scorre fino alla fine della riga. Nel verso di lettura della lingua (da destra a sinistra per persiano, arabo, ebraico).
@@ -209,6 +211,14 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 - Formato precedente (01–04/12, 21,6–31,2 s, una scena per frase della traduzione, contesto con autore e data): descritto nella versione 1.7 di questa guida.
 
 ---
+
+## 13. Storie Instagram (dal 20/12/2026)
+
+- **Una storia al giorno**, dopo il carosello: orario casuale tra le 17:00 e le 18:30 (Roma), mai orari tondi.
+- **Contenuto:** la pagina antica del post del giorno a tutto schermo (1080×1920), riga tradotta evidenziata, etichetta bordeaux uguale alla copertina, "FROM TODAY'S PAGE" in oro, il gancio della copertina (96 px) e "Full story in today's post · @dusty.folios". Testo solo nella fascia centrale (liberi 250 px in alto e 340 px in basso).
+- **Pubblicazione automatica con Buffer:** solo immagine, senza didascalia, musica, sticker o link (questi passano alla notifica e vanno completati a mano dall'utente). Tipo `story`, `shouldShareToFeed: false`.
+- **Sondaggi, quiz e domande** (sticker) restano un'opzione manuale dell'utente dall'app, quando vuole.
+- Generatore: `tools/storia.py` (stesso ritaglio e stesse righe evidenziate della copertina); file `story-01.jpg` nella cartella del post.
 
 ## Registro delle modifiche
 
@@ -229,3 +239,4 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 | 2.2 | 12/12/2026 | Sezione 12, musica: prima melodia antica vera, **Seicilo** (Epitaffio di Seicilo, aulos, lira, tamburo a cornice) per Grecia e Roma antiche, con la sua riga 🎵 in didascalia | sì, 12/12/2026 ("confermato", dopo l'ascolto del Reel di Erone) |
 | 2.3 | 12/12/2026 | Sezione 12, musica: seconda melodia antica vera, **Sumer** ("Sumer is icumen in") per l'Europa medievale, scelta Reel per Reel con la "Europa" | sì, 12/12/2026 ("sono belle entrambe, ma per questo reel terrei Sumer", Reel di Gerald of Wales) |
 | 2.4 | 12/12/2026 | Sezione 12, musica: **regola di rotazione** (gruppi per area, mai la stessa musica in due Reel di seguito, la meno usata di recente, scelte dell'utente prioritarie); applicata alla coda: Sumer per Levett e Íslendingabók, mito per Giovenale | sì, 12/12/2026 ("sì applica la regola") |
+| 2.5 | 17/12/2026 | Spunti da un parere esterno (ChatGPT) valutati con Claude: sezione 11, gancio di copertina max 7 parole su 2 righe a 104 px; sezione 12, invito "Follow" a giorni alterni con "Send this to…"; nuova sezione 13, una storia automatica al giorno | sì, 17/12/2026 ("Iniziamo come suggerisci tu dai punti 1, 3 e 5") |

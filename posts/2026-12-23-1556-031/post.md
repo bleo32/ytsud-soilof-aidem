@@ -76,3 +76,7 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 - Evidenziatore del Reel: tolto "ma" (non tradotto), parte da "il pane" → `reel-v2-breve2.mp4`.
 - Tipografo: "figli di Aldo Manuzio" (colophon "in casa de' figliuoli di Aldo"), credito della slide 2 "Aldine press" → `slide-02-v2.jpg`.
 - Nota sulla normalizzazione u/v.
+
+## Spunti del 17/12/2026
+- Copertina `slide-01-cover2.jpg`: gancio corto (max 7 parole, 104 px), già in Buffer.
+- Storia `story-01.jpg` in bozza su Buffer (17:00–18:30).
