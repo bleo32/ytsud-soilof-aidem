@@ -81,3 +81,8 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 
 ## Ritorno alla "mito" (12/12/2026, regola di rotazione)
 - Con la regola di rotazione approvata il 12/12, Giovenale torna alla "mito" (Seneca, il giorno prima, ha Seicilo). Video: di nuovo `reel-v2-breve.mp4`; `reel-v2-breve2.mp4` (Seicilo) resta nella cartella. Didascalia: di nuovo "🎵 Music: Dusty Folios", anche in Buffer.
+
+## Spunti del 17/12/2026
+- Copertina `slide-01-cover2.jpg`: gancio corto (max 7 parole, 104 px), già in Buffer (post programmato, stato invariato).
+- Storia `story-01.jpg` in bozza su Buffer (17:00–18:30).
+- Reel lasciato com'era: fa da controllo per i test dal 25/12.

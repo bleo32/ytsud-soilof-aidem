@@ -82,3 +82,8 @@ Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per
 
 ## Reel rifatto (09/12/2026)
 `reel-v2-breve2.mp4`: telecamera larga e quasi ferma al posto degli spostamenti troppo rapidi; testi, musica e durata invariati.
+
+## Spunti del 17/12/2026
+- Copertina `slide-01-cover2.jpg`: gancio corto (max 7 parole, 104 px), già in Buffer (post programmato, stato invariato).
+- Storia `story-01.jpg` in bozza su Buffer (17:00–18:30).
+- Reel lasciato com'era: fa da controllo per i test dal 25/12.
