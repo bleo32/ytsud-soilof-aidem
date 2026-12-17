@@ -7,7 +7,7 @@ CANVA = {'033': 'DAHeBJqEzK0'}
 MUSIC = {'mito': 'Dusty Folios', 'europa': 'Dusty Folios', 'persia': 'Dusty Folios',
          'sumer': 'Sumer is icumen in (13th c.), played by Dusty Folios',
          'seikilos': 'Seikilos epitaph (1st c. AD), played by Dusty Folios'}
-TODAY = {'033': ('Nello stesso libro i minced pies sono di lingua di bue, montone o manzo con grasso di rognone, uvetta, ribes secco e spezie; la carne sparisce gradualmente e nel Novecento i mince pies sono quasi sempre senza carne',
+TODAY = {'033': ('Nello stesso libro i minced pies sono di manzo, montone, lingua di bue, ma anche pesce o uova, con grasso di rognone, ribes secco e spezie; la carne sparisce gradualmente e nel Novecento i mince pies sono quasi sempre senza carne',
                  'la ricetta di May (copia Wellcome 1678, OCR IA b30333581: "To make minced Pies of a Neats tongue", "…of Mutton", "…of Beef"); Country Life, "Curious Questions: Did mince pies really once contain meat?" ("By the 20th century… almost exclusively meat-free"); Wikipedia "Mincemeat"; The Paris Review, "The First Christmas Meal" (2020)', 4)}
 FACTS = {'033': ['Robert May nato nel 1588, formato a Parigi (mandato da Lady Dormer), cuoco di famiglie nobili e cattoliche, The Accomplisht Cook 1ª ed. 1660: Wikipedia "Robert May (cook)" e "The Accomplisht Cook". Affidabilità 4/5.',
                  'Il menu di Natale è già nella 1ª ed. del 1660 ("A Bill of Fare for Christmas Day", OCR della copia 1660 su IA, solo per verifica: copia EEB non usabile come immagine); Mental Floss e The Paris Review lo datano al 1660. Affidabilità 4/5.',
@@ -18,7 +18,7 @@ NOTES = {'033': ['Post di Natale richiesto dall\'utente il 17/12/2026 ("Ok, fai 
                  'Invito del Reel: "Send this to…" (alternanza del test: Follow 20, 22, 24; Send 21, 23, 25).',
                  'Musica "europa" secondo la rotazione (23/12 europa, 24/12 sumer: nel gruppo europeo la meno recente è europa).',
                  'Trascrizione fedele: tolta solo la s lunga (Chriſtmas, ſet, roaſt). La slide 2 mostra la colonna sinistra della pagina con tutto il passo; il tacchino (n. 16, colonna destra) è solo nella didascalia.',
-                 'Copertina: le ostriche evidenziate restano in parte sotto l\'etichetta; il cigno (n. 11) è visibile sopra la sfumatura.']}
+                 'Storia: il cigno e i mince pies restano sotto la sfumatura (il gancio dice "swan"): non bloccante secondo il verificatore.', 'Copertina: le ostriche evidenziate restano in parte sotto l\'etichetta; il cigno (n. 11) è visibile sopra la sfumatura.']}
 
 def caption(p):
     return '\n'.join([p['cap_en'], '—', p['cap_it'], '', *p['src_lines'], p['sign'], '', p['tags']])
@@ -43,7 +43,7 @@ def md(p, buf=None):
          '- Modern English: Dusty Folios.', '',
          '## Note per il revisore', *[f"- {x}" for x in NOTES[n]], '',
          '## Didascalia carosello', '', caption(p), '',
-         '## Slide', '1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. ' + p['s5label'],
+         '## Slide', '1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. ' + p['s5label'] + ' (`slide-05-v2.jpg`)',
          '6. "' + p['s6'] + '"',
          f"- Buffer carosello: {buf.get('post', '(da creare dopo l approvazione)')} (bozza datata)", '',
          '## Reel (v2 breve)', '',

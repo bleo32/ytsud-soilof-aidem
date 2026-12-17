@@ -3,7 +3,7 @@
 P = []
 
 P.append(dict(
- num='033', fixes=[], date='2026-12-25', hhmm='1542', t_post='15:42:51', t_story='17:13:19', t_reel='20:31:47', music='europa',
+ num='033', fixes=['Slide 5: elenco dei ripieni completato ("even fish or eggs"; tolta l\'uvetta, non presente nella ricetta della lingua) e "by the 1900s" → "by the 20th century" → `slide-05-v2.jpg`; aggiornato il testo alternativo.'], date='2026-12-25', hhmm='1542', t_post='15:42:51', t_story='17:13:19', t_reel='20:31:47', music='europa',
  page='/tmp/may2/n36.jpg', theme_en='Christmas menu of 1660', theme_it='menu di Natale del 1660',
  ia='b30333581', n=36, scan_url='https://archive.org/details/b30333581/page/n36/mode/1up',
  book='Robert May, The Accomplisht Cook, 4ª ed., Londra: O. Blagrave 1678, "Bills of Fare" (pagina non numerata, immagine 36 dell\'item IA)',
@@ -21,7 +21,7 @@ P.append(dict(
  s3="A menu for Christmas Day, and how to set out the dishes in order. Oysters. 1. A collar of brawn (rolled pork or boar meat). […] 8. Mince pies. […] 11. A roast swan.",
  s4="Robert May trained in Paris and cooked for English noble families. Parliament banned Christmas in 1647; his Accomplisht Cook appeared in 1660, the year king and Christmas returned. His Christmas menu: 20 dishes, then a second course of 19.",
  s5label='today we know',
- s5="In the same book, May fills his mince pies with beef, mutton or ox tongue, minced with suet, currants, raisins and spices. Meat slowly vanished from the recipe: by the 1900s, mince pies were almost always meat-free.",
+ s5="In the same book, May fills mince pies with beef, mutton, ox tongue, even fish or eggs, plus suet, currants and spices. Meat slowly vanished from the recipe: by the 20th century, mince pies were almost always meat-free.",
  s6="Be honest: which Christmas dish would you happily skip?",
  cap_en="Christmas dinner, as planned by a cook in 1660: roast swan and 38 more dishes.\nRobert May's bill of fare opens with oysters, and the first course alone includes a turkey roasted and stuck with cloves. His book came out in the year Christmas returned to England after the Puritan ban.",
  cap_it="Il pranzo di Natale secondo un cuoco del 1660: cigno arrosto e altri 38 piatti.\nIl menu di Robert May si apre con le ostriche, e solo la prima portata comprende un tacchino arrosto steccato con chiodi di garofano. Il suo libro uscì nell'anno in cui il Natale tornò in Inghilterra dopo il divieto puritano.",
@@ -35,7 +35,7 @@ P.append(dict(
       "Page of the bills of fare in The Accomplisht Cook, London 1678, with the Christmas Day menu; the passage is written below in 17th-century English.",
       "Modern English: a menu for Christmas Day, and how to set out the dishes in order: oysters, a collar of brawn, mince pies, a roast swan.",
       "Context: Robert May trained in Paris and cooked for English noble families; Parliament banned Christmas in 1647 and his book appeared in 1660, when king and Christmas returned. The menu has 20 dishes, then 19 more.",
-      "Today we know: May's mince pies were filled with beef, mutton or ox tongue, with suet, currants, raisins and spices; by the 1900s mince pies were almost always meat-free.",
+      "Today we know: in the same book May fills mince pies with beef, mutton, ox tongue, even fish or eggs, plus suet, currants and spices; by the 20th century mince pies were almost always meat-free.",
       "Question: Be honest: which Christmas dish would you happily skip? Tell us in the comments."],
  reel=dict(hook=["A cook in 1660", "planned Christmas", "dinner like this:"], hook_size=100, reveal='all', camera='auto',
    wide=[1000, 2300, 1900], mid=[1000, 2200, 1500],

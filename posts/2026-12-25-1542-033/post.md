@@ -14,7 +14,7 @@
 - Il menu di Natale è già nella 1ª ed. del 1660 ("A Bill of Fare for Christmas Day", OCR della copia 1660 su IA, solo per verifica: copia EEB non usabile come immagine); Mental Floss e The Paris Review lo datano al 1660. Affidabilità 4/5.
 - Primo servizio di 20 piatti (dopo le ostriche) e secondo di 19 (scansione, immagini 36-37; Mental Floss "39 dishes"). Affidabilità 5/5.
 - Natale abolito dal Parlamento nel giugno 1647 e ripristinato con la Restaurazione del 1660: National Army Museum ("War and Christmas"); The Paris Review. Affidabilità 5/5.
-- Slide 5: Nello stesso libro i minced pies sono di lingua di bue, montone o manzo con grasso di rognone, uvetta, ribes secco e spezie; la carne sparisce gradualmente e nel Novecento i mince pies sono quasi sempre senza carne. Fonti: la ricetta di May (copia Wellcome 1678, OCR IA b30333581: "To make minced Pies of a Neats tongue", "…of Mutton", "…of Beef"); Country Life, "Curious Questions: Did mince pies really once contain meat?" ("By the 20th century… almost exclusively meat-free"); Wikipedia "Mincemeat"; The Paris Review, "The First Christmas Meal" (2020). Affidabilità 4/5.
+- Slide 5: Nello stesso libro i minced pies sono di manzo, montone, lingua di bue, ma anche pesce o uova, con grasso di rognone, ribes secco e spezie; la carne sparisce gradualmente e nel Novecento i mince pies sono quasi sempre senza carne. Fonti: la ricetta di May (copia Wellcome 1678, OCR IA b30333581: "To make minced Pies of a Neats tongue", "…of Mutton", "…of Beef"); Country Life, "Curious Questions: Did mince pies really once contain meat?" ("By the 20th century… almost exclusively meat-free"); Wikipedia "Mincemeat"; The Paris Review, "The First Christmas Meal" (2020). Affidabilità 4/5.
 - Modern English: Dusty Folios.
 
 ## Note per il revisore
@@ -23,6 +23,7 @@
 - Invito del Reel: "Send this to…" (alternanza del test: Follow 20, 22, 24; Send 21, 23, 25).
 - Musica "europa" secondo la rotazione (23/12 europa, 24/12 sumer: nel gruppo europeo la meno recente è europa).
 - Trascrizione fedele: tolta solo la s lunga (Chriſtmas, ſet, roaſt). La slide 2 mostra la colonna sinistra della pagina con tutto il passo; il tacchino (n. 16, colonna destra) è solo nella didascalia.
+- Storia: il cigno e i mince pies restano sotto la sfumatura (il gancio dice "swan"): non bloccante secondo il verificatore.
 - Copertina: le ostriche evidenziate restano in parte sotto l'etichetta; il cigno (n. 11) è visibile sopra la sfumatura.
 
 ## Didascalia carosello
@@ -41,7 +42,7 @@ Il menu di Robert May si apre con le ostriche, e solo la prima portata comprende
 #robertmay #accomplishtcook #stuartengland #christmasdinner #bookhistory
 
 ## Slide
-1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today we know
+1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today we know (`slide-05-v2.jpg`)
 6. "Be honest: which Christmas dish would you happily skip?"
 - Buffer carosello: (da creare dopo l'approvazione) (bozza datata)
 
@@ -74,3 +75,6 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 > 📜 Full translation, context and sources: see the Christmas menu of 1660 carousel on @dusty.folios
 > —
 > 📜 Traduzione completa, contesto e fonti nel carosello su menu di Natale del 1660 in @dusty.folios
+
+## Correzioni dopo la verifica indipendente
+- Slide 5: elenco dei ripieni completato ("even fish or eggs"; tolta l'uvetta, non presente nella ricetta della lingua) e "by the 1900s" → "by the 20th century" → `slide-05-v2.jpg`; aggiornato il testo alternativo.
