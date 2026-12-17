@@ -3,116 +3,69 @@
  "label": "ROBERT MAY · ENGLAND · 1660",
  "wide": [
   1000,
-  2500,
+  2300,
   1900
  ],
  "mid": [
-  900,
-  2700,
+  1000,
+  2200,
   1500
  ],
  "groups": [
   {
    "lines": [
     [
-     850,
-     1995,
-     1090,
-     2055
+     595,
+     1755,
+     1380,
+     1825
     ],
     [
-     585,
-     2075,
-     1225,
-     2135
+     660,
+     1830,
+     1375,
+     1900
     ],
     [
-     575,
-     2850,
-     1025,
-     2905
-    ],
-    [
-     560,
-     3250,
-     1090,
-     3305
+     660,
+     1905,
+     1075,
+     1970
     ]
    ],
    "travel": 0.6,
-   "line_cams": [
-    [
-     [
-      970,
-      2160,
-      1000
-     ],
-     [
-      970,
-      2160,
-      1000
-     ]
-    ],
-    [
-     [
-      860,
-      2240,
-      1000
-     ],
-     [
-      960,
-      2240,
-      1000
-     ]
-    ],
-    [
-     [
-      800,
-      3010,
-      1000
-     ],
-     [
-      820,
-      3010,
-      1000
-     ]
-    ],
-    [
-     [
-      820,
-      3410,
-      1000
-     ],
-     [
-      850,
-      3410,
-      1000
-     ]
-    ]
+   "cam0": [
+    990,
+    2070,
+    1535
+   ],
+   "cam1": [
+    990,
+    2070,
+    1500
    ]
   }
  ],
  "hook": [
-  "A Christmas menu",
-  "from 1660.",
-  "Course one:"
+  "A cook in 1660",
+  "planned Christmas",
+  "dinner like this:"
  ],
  "hook_size": 100,
  "blocks": [
   {
    "text": [
-    "Oysters.",
-    "A collar of brawn. […]",
-    "Mince pies. […]",
-    "A roast swan."
+    "A menu for Christmas Day,",
+    "and how to set out",
+    "the dishes in order."
    ],
    "group": 0
   }
  ],
  "twist": [
-  "A second course",
-  "followed:",
-  "19 more dishes."
+  "Course one: 20 dishes,",
+  "roast swan included.",
+  "Then 19 more."
  ],
  "cta": "Send this to whoever cooks Christmas dinner.",
  "question": [
@@ -121,5 +74,6 @@
   "happily skip?"
  ],
  "music": "europa",
+ "camera": "auto",
  "reveal": "all"
 }

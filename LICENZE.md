@@ -47,6 +47,7 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 030 | 22/12/2026 15:13 | Kauṭalīyam Arthaśāstram, ed. T. Gaṇapati Śāstrī, vol. I, Trivandrum 1924, p. 165 – archive.org `kautaliyamarthaa0000kaut` n206 | University of Toronto | Nessuna licenza indicata – eccezione del 30/11/2026 (curatore morto nel 1926) |
 | 031 | 23/12/2026 15:56 | Machiavelli, Libro dell'arte della guerra, Venezia (figli di Aldo Manuzio) 1540, f. 104r – archive.org `librodellartedel00mach` n219 | John Carter Brown Library | Nessuna licenza indicata – eccezione del 30/11/2026 |
 | 032 | 24/12/2026 15:10 | Olaus Magnus, Historia de gentibus septentrionalibus, Roma 1555, p. 642 – archive.org `bub_gb_O9lEAAAAcAAJ` n731 | Ghent University Library | Public Domain Mark 1.0 |
+| 033 | 25/12/2026 15:42 | Robert May, The Accomplisht Cook, 4ª ed., Londra (O. Blagrave) 1678, "Bills of Fare" – archive.org `b30333581` n36 | Wellcome Collection | Public Domain Mark 1.0 (campo rights IA) |
 
 ## Fonti scartate per licenza
 - Duke University, Regimen sanitatis 1500 (`regimensanitatis00arna`): licenza non indicata e politica del sito "uso non commerciale" → scartata.
