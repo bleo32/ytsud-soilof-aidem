@@ -197,6 +197,8 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 
 - **Invito a giorni alterni (test dal 20/12/2026):** un giorno l'invito mirato "Send this to…", il giorno dopo **"Follow @dusty.folios for more forgotten pages."** (corpo 50 px, oro). Motivo: gli invii portano nuove persone, ma con pochi follower serve anche convertirle. Primo giro: Follow il 20, 22 e 24/12; Send il 21 e 23/12. Si confrontano follower guadagnati e invii per persona raggiunta dopo 2 settimane.
 
+- **Test della comparsa (dal 25/12/2026, spunto del parere esterno):** nella scheda `"reveal": "all"` la frase compare tutta insieme invece che parola per parola (l'evidenziatore scorre come sempre). Primo Reel di prova: Robert May (033, 25/12). Si confronta il tempo medio di visione con i Reel parola per parola; un Reel porta una sola variante di test alla volta. Con `reveal` le righe evidenziate devono essere vicine sulla pagina (la telecamera larga non inquadra righe distanti).
+
 - **Variante media** (19,2 s, due frasi): solo se la storia ha bisogno di due momenti (prova di Ippocrate, 06/12).
 - **Righe:** ogni riga ≤ 920 px di larghezza; testo solo nella zona centrale (liberi i 250 px in alto e i 400 px in basso).
 - **Evidenziatore:** copre tutte e sole le parole della frase che compare, fino all'ultima; con l'inquadratura stretta (~510–535 px di scansione visibili) la telecamera scorre fino alla fine della riga. Nel verso di lettura della lingua (da destra a sinistra per persiano, arabo, ebraico).

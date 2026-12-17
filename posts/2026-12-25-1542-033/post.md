@@ -44,7 +44,7 @@ Il menu di Robert May si apre con le ostriche, e solo la prima portata comprende
 ## Slide
 1. Copertina `slide-01-cover.jpg` · 2. Originale · 3. Traduzione · 4. Contesto · 5. today we know (`slide-05-v2.jpg`)
 6. "Be honest: which Christmas dish would you happily skip?"
-- Buffer carosello: (da creare dopo l'approvazione) (bozza datata)
+- Buffer carosello: 6b244b902b10a5b8cec23f63 (bozza datata)
 
 ## Reel (v2 breve)
 
@@ -53,7 +53,7 @@ Il menu di Robert May si apre con le ostriche, e solo la prima portata comprende
 - Frase: A menu for Christmas Day, and how to set out the dishes in order.
 - Colpo di scena: Course one: 20 dishes, roast swan included. Then 19 more. (riassunto)
 - Domanda: Which Christmas dish would you happily skip? / Invito: Send this to whoever cooks Christmas dinner.
-- Buffer Reel: (da creare dopo l'approvazione)
+- Buffer Reel: 6b244b91b4fc6995a7cbe026 · storia: 6b244b91ff6fe2967a5b835a · Idea commento: 6b244b91e28545002bc41ca8
 
 Didascalia Reel:
 

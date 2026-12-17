@@ -158,6 +158,7 @@ Aggiornato il 10/12/2026 (**orari casuali**: carosello 15:00–16:00, Reel 20:30
 | 030 | 22/12 15:13 | Arthashastra, il miele sulla lingua dei funzionari · India | 6b20169f8bd4105bbb37d965 | **bozza da approvare** (14/12) |
 | 031 | 23/12 15:56 | Machiavelli, Arte della guerra: uomini e ferro, non denaro · Italia (tema guerra) | 6b2016c53cf0e436772f3258 | **bozza da approvare** (14/12) |
 | 032 | 24/12 15:10 | Olaus Magnus, i lupi mannari della notte di Natale · Svezia/Baltico | 6b2016db3cf0e436772f34ca | **bozza da approvare** (14/12) |
+| 033 | 25/12 15:42 | Robert May, il menu di Natale del 1660 · Inghilterra | 6b244b902b10a5b8cec23f63 | **bozza da approvare** (17/12; storia 6b244b91ff6fe2967a5b835a alle 17:13) |
 
 ### Reel (uno al giorno, alle 21:00 fino al 09/12 e a orario casuale tra le 20:30 e le 21:00 dal 10/12; dal 05/12 sempre sul post del giorno)
 | Giorno | Reel | Durata | Buffer ID | Stato |
@@ -190,6 +191,7 @@ Reel 09–21/12 (il 09/12 alle 21:00, poi all'orario indicato; **formato v2 brev
 | 22/12 20:47 | Arthashastra (`reel-v2-breve2.mp4`, 16,8 s, musica mito) | 6b2016a89a0d4f4cee29fc3c | **bozza da approvare** |
 | 23/12 20:30 | Machiavelli (`reel-v2-breve2.mp4`, 16,8 s, musica europa) | 6b2016c60a7a3b3299f4a787 | **bozza da approvare** |
 | 24/12 20:56 | Olaus Magnus (`reel-v2-breve2.mp4`, 14,4 s, musica sumer) | 6b2016db3cf0e436772f34cb | **bozza da approvare** |
+| 25/12 20:31 | Robert May (`reel-v2-breve.mp4`, 14,4 s, musica europa, **primo test frase intera subito**, invito Send) | 6b244b91b4fc6995a7cbe026 | **bozza da approvare** |
 
 - **05/12: Reel v2 adottato** (approvato dall'utente dopo le due prove): tutti i Reel in coda dal 07/12 al 18/12 convertiti alla versione breve (gancio, una frase evidenziata, colpo di scena, domanda + invito mirato). In Buffer cambiati solo video (`reel-v2-breve.mp4`, nome nuovo) e riga dell'invito della didascalia; stato (bozza), data, ora e hashtag invariati. I Reel lunghi originali di Cicerone e Ippocrate erano già stati cancellati dall'utente insieme ai post in errore. Dettagli: `claude/strategia-reel-historygram.md`, sezione 10.
 - 04/12 sera: **Reel v2 di prova** (richiesta dell'utente, copie, non sostituzioni): Cicerone 6b133d8f7dfe7571aa04aa9c (05/12 21:00) e Ippocrate 6b133d8feaa13026b61610e8 (06/12 21:00), in **bozza** con l'etichetta "prova Reel v2". I Reel attuali degli stessi giorni restano programmati: **non approvare la prova senza aver prima spostato in bozza il Reel attuale**, altrimenti escono entrambi. Dettagli in `claude/strategia-reel-historygram.md`, sezione 9.
