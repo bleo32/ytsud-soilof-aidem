@@ -8,6 +8,7 @@ Campi della scheda (oltre a scan, label, wide, mid, groups come nelle schede nor
   blocks: [{text:[righe], group: indice in groups oppure null}]   1 blocco = versione corta, 2 = media
   twist: [righe]           colpo di scena (max 10 parole)
   question: [righe], cta: "Send this to ..."
+  reveal: "all"            facoltativo: frase intera subito invece che parola per parola (test dal 25/12/2026)
 """
 import sys, json, subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFilter
@@ -186,8 +187,10 @@ def render(cfg, T, dur, out):
     qi = stack(cfg['question'], 1060, Q_SZ, 500); yq = 1060 + len(cfg['question']) * int(Q_SZ * 1.2) + 36
     L_q, _ = text_layer(qi + [(cfg['cta'], yq, CTA_SZ, 500, GOLD)])
     # comparsa parola per parola: legata alla passata dell'evidenziatore (o, senza riga sulla pagina, a 3 parole al secondo)
+    # scheda "reveal": "all" (test dal 25/12/2026) = la frase compare tutta insieme, l'evidenziatore scorre come sempre
     def reveal_k(i, t):
         s = trs[i]; n = len(L_blocks[i][1]); sw = sweeps[i]
+        if cfg.get('reveal') == 'all': return n
         a, b = (sw[0][0], sw[-1][1]) if sw else (s['t0'] + 0.15, s['t0'] + 0.15 + n / 2.2)
         return n * lin(a - 0.1, b, t)
     cache = {}

@@ -1,0 +1,125 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-25-1542-033/source-page.jpg",
+ "label": "ROBERT MAY · ENGLAND · 1660",
+ "wide": [
+  1000,
+  2500,
+  1900
+ ],
+ "mid": [
+  900,
+  2700,
+  1500
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     850,
+     1995,
+     1090,
+     2055
+    ],
+    [
+     585,
+     2075,
+     1225,
+     2135
+    ],
+    [
+     575,
+     2850,
+     1025,
+     2905
+    ],
+    [
+     560,
+     3250,
+     1090,
+     3305
+    ]
+   ],
+   "travel": 0.6,
+   "line_cams": [
+    [
+     [
+      970,
+      2160,
+      1000
+     ],
+     [
+      970,
+      2160,
+      1000
+     ]
+    ],
+    [
+     [
+      860,
+      2240,
+      1000
+     ],
+     [
+      960,
+      2240,
+      1000
+     ]
+    ],
+    [
+     [
+      800,
+      3010,
+      1000
+     ],
+     [
+      820,
+      3010,
+      1000
+     ]
+    ],
+    [
+     [
+      820,
+      3410,
+      1000
+     ],
+     [
+      850,
+      3410,
+      1000
+     ]
+    ]
+   ]
+  }
+ ],
+ "hook": [
+  "A Christmas menu",
+  "from 1660.",
+  "Course one:"
+ ],
+ "hook_size": 100,
+ "blocks": [
+  {
+   "text": [
+    "Oysters.",
+    "A collar of brawn. […]",
+    "Mince pies. […]",
+    "A roast swan."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "A second course",
+  "followed:",
+  "19 more dishes."
+ ],
+ "cta": "Send this to whoever cooks Christmas dinner.",
+ "question": [
+  "Which Christmas dish",
+  "would you",
+  "happily skip?"
+ ],
+ "music": "europa",
+ "reveal": "all"
+}
