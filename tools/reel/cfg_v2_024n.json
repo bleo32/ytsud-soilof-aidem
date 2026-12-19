@@ -1,0 +1,221 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-16-1600-024/source-page.jpg",
+ "label": "ARI THE WISE · ICELAND · c. 1130",
+ "wide": [
+  1650,
+  700,
+  1560
+ ],
+ "mid": [
+  1150,
+  700,
+  1100
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1745,
+     425,
+     2000,
+     507
+    ],
+    [
+     148,
+     530,
+     2000,
+     618
+    ]
+   ],
+   "travel": 1.0,
+   "line_cams": [
+    [
+     [
+      1850,
+      615,
+      1100
+     ],
+     [
+      1900,
+      615,
+      1100
+     ]
+    ],
+    [
+     [
+      450,
+      720,
+      1100
+     ],
+     [
+      1700,
+      720,
+      1100
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     148,
+     638,
+     2000,
+     724
+    ],
+    [
+     147,
+     745,
+     590,
+     830
+    ]
+   ],
+   "travel": 1.0,
+   "line_cams": [
+    [
+     [
+      450,
+      830,
+      1100
+     ],
+     [
+      1700,
+      830,
+      1100
+     ]
+    ],
+    [
+     [
+      450,
+      935,
+      1100
+     ],
+     [
+      500,
+      935,
+      1100
+     ]
+    ]
+   ]
+  }
+ ],
+ "hook": [
+  "Iceland was once",
+  "covered in trees."
+ ],
+ "blocks": [
+  {
+   "text": [
+    "Around 1130,",
+    "Ari the Wise wrote",
+    "the Book of the Icelanders."
+   ],
+   "group": null,
+   "bars": 3
+  },
+  {
+   "text": [
+    "It tells the story",
+    "of the island from",
+    "the first settlers,",
+    "around 870."
+   ],
+   "group": null,
+   "bars": 3
+  },
+  {
+   "text": [
+    "The page you see",
+    "is from an 1891 printing",
+    "of his Old Norse text."
+   ],
+   "group": null,
+   "bars": 3
+  },
+  {
+   "text": [
+    "And he describes",
+    "what the settlers found:"
+   ],
+   "group": null,
+   "bars": 2
+  },
+  {
+   "text": [
+    "“At that time Iceland",
+    "was covered with trees",
+    "between mountain",
+    "and shore.”"
+   ],
+   "group": 0,
+   "bars": 3
+  },
+  {
+   "text": [
+    "“There were Christian",
+    "men here then,",
+    "whom the Norsemen",
+    "call papar.”"
+   ],
+   "group": 1,
+   "bars": 3
+  },
+  {
+   "text": [
+    "They were Irish monks.",
+    "They later left,",
+    "not wanting to live",
+    "among heathens."
+   ],
+   "group": null,
+   "bars": 3
+  },
+  {
+   "text": [
+    "Back then, forests",
+    "may have covered",
+    "up to 40% of the island."
+   ],
+   "group": null,
+   "bars": 3
+  },
+  {
+   "text": [
+    "The settlers cut them",
+    "for timber, fuel",
+    "and charcoal, and their",
+    "sheep kept them",
+    "from growing back."
+   ],
+   "group": null,
+   "bars": 4
+  },
+  {
+   "text": [
+    "Today forests cover",
+    "about 2% of Iceland."
+   ],
+   "group": null,
+   "bars": 2
+  }
+ ],
+ "twist": [
+  "In 2026, Iceland expects",
+  "to plant more than",
+  "a million birch seedlings",
+  "to bring woodland back."
+ ],
+ "cta": "Follow @dusty.folios for more forgotten pages.",
+ "question": [
+  "Would you plant a tree",
+  "only your grandchildren",
+  "will see fully grown?"
+ ],
+ "hook_size": 100,
+ "pad_top": 770,
+ "music": "sumer",
+ "hook_bars": 1,
+ "twist_bars": 3,
+ "q_bars": 4,
+ "reveal": "all"
+}

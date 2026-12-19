@@ -9,6 +9,7 @@ Campi della scheda (oltre a scan, label, wide, mid, groups come nelle schede nor
   twist: [righe]           colpo di scena (max 10 parole)
   question: [righe], cta: "Send this to ..."
   reveal: "all"            facoltativo: frase intera subito invece che parola per parola (test dal 25/12/2026)
+  hook_bars: n, blocks[].bars: n   facoltativi: battute del gancio e di ogni frase (Reel narrativo, prova del 19/12/2026)
   q_bars: 1                facoltativo: domanda + invito in 1 battuta invece di 2 (Reel da 12 s, test dal 20/12/2026)
 """
 import sys, json, subprocess, numpy as np
@@ -25,8 +26,9 @@ def plan(cfg):
     T = []; t = 0
     def seg(kind, nb, **k):
         nonlocal t; T.append(dict(kind=kind, t0=t, t1=t + nb * BAR, bars=nb, **k)); t += nb * BAR
-    seg('title', 1)
-    for i, b in enumerate(cfg['blocks']): seg('tr', 2, i=i)
+    seg('title', cfg.get('hook_bars', 1))
+    # 'bars' nel blocco (Reel narrativo, prova del 19/12/2026): battute della frase, di solito calcolate dalle parole
+    for i, b in enumerate(cfg['blocks']): seg('tr', b.get('bars', 2), i=i)
     seg('ctx', cfg.get('twist_bars', 1))
     seg('q', cfg.get('q_bars', 2))  # 'q_bars': 1 = Reel da 12 s (test dal 20/12/2026)
     return T, t

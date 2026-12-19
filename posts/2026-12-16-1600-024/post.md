@@ -85,3 +85,8 @@ Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per
 - Regola di rotazione delle musiche approvata dall'utente il 12/12 (guida di stile, sezione 12): mai la stessa musica in due Reel di seguito.
 - File: `reel-v2-breve4.mp4`: video identico al precedente, cambia solo la musica (`"music": "sumer"`).
 - Didascalia del Reel: "🎵 Music: Sumer is icumen in (13th c.), played by Dusty Folios", anche in Buffer.
+
+## Reel narrativo di prova (19/12/2026)
+- Richiesta di Leonardo: Reel senza limite di durata, testo leggibile con calma, tutti i concetti del carosello collegati in un filo discorsivo. Bozza Buffer senza data.
+- File: `reel-narrativo-prova.mp4` (88,8 s), scheda `tools/reel/cfg_v2_024n.json` (campi nuovi `hook_bars` e `bars` per frase in `reel_v2.py`). Tempo di ogni schermata = caratteri / 15 + 1 s, arrotondato a battute intere da 2,4 s.
+- Frase nuova rispetto al carosello (cause della perdita dei boschi: legname, combustibile, carbone, pecore che impediscono la ricrescita). Fonti: skogur.is (History of forests in Iceland), tom.woodlands.co.uk. Affidabilità 4/5.
