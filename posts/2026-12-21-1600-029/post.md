@@ -78,3 +78,6 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 ## Spunti del 17/12/2026
 - Copertina `slide-01-cover2.jpg`: gancio corto (max 7 parole, 104 px), già in Buffer.
 - Storia `story-01.jpg` in bozza su Buffer (17:00–18:30).
+
+## Frase intera subito (19/12/2026)
+- `reel-v2-breve3.mp4` (scheda `tools/reel/cfg_v2_029r.json`): frase intera subito (`"reveal": "all"`), stesso invito, musica e durata; sostituito in Buffer il 19/12 (stato, data e ora invariati).

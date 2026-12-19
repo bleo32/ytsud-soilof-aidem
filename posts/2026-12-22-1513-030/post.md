@@ -80,3 +80,6 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 - Copertina `slide-01-cover2.jpg`: gancio corto (max 7 parole, 104 px), già in Buffer.
 - Storia `story-01.jpg` in bozza su Buffer (17:00–18:30).
 - Reel `reel-v2-breve3.mp4`: invito "Follow @dusty.folios for more forgotten pages." (test a giorni alterni), audio invariato.
+
+## Frase intera subito (19/12/2026)
+- `reel-v2-breve4.mp4` (scheda `tools/reel/cfg_v2_030r.json`): frase intera subito (`"reveal": "all"`), stesso invito, musica e durata; sostituito in Buffer il 19/12 (stato, data e ora invariati).
