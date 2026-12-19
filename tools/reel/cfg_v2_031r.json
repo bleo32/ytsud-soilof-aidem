@@ -1,0 +1,133 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-23-1556-031/source-page.jpg",
+ "label": "MACHIAVELLI · FLORENCE · 1521",
+ "wide": [
+  860,
+  2100,
+  2000
+ ],
+ "mid": [
+  860,
+  2150,
+  1500
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     675,
+     1948,
+     1600,
+     2038
+    ],
+    [
+     116,
+     2038,
+     756,
+     2124
+    ]
+   ],
+   "travel": 1.2,
+   "line_cams": [
+    [
+     [
+      1000,
+      2193,
+      1500
+     ],
+     [
+      1180,
+      2193,
+      1500
+     ]
+    ],
+    [
+     [
+      540,
+      2281,
+      1500
+     ],
+     [
+      540,
+      2281,
+      1500
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     752,
+     2038,
+     1604,
+     2124
+    ],
+    [
+     116,
+     2124,
+     564,
+     2210
+    ]
+   ],
+   "travel": 1.2,
+   "line_cams": [
+    [
+     [
+      1180,
+      2281,
+      1500
+     ],
+     [
+      1180,
+      2281,
+      1500
+     ]
+    ],
+    [
+     [
+      540,
+      2367,
+      1500
+     ],
+     [
+      540,
+      2367,
+      1500
+     ]
+    ]
+   ]
+  }
+ ],
+ "hook": [
+  "Money wins wars?",
+  "Machiavelli",
+  "disagreed."
+ ],
+ "hook_size": 100,
+ "blocks": [
+  {
+   "text": [
+    "[…] bread and money",
+    "do not find",
+    "men and iron."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "The unarmed rich man",
+  "is the poor",
+  "soldier's prize."
+ ],
+ "cta": "Send this to a strategy gamer.",
+ "question": [
+  "Would you rather",
+  "have money, or people",
+  "who'd fight for you?"
+ ],
+ "music": "europa",
+ "twist_group": 1,
+ "twist_bars": 2,
+ "reveal": "all"
+}

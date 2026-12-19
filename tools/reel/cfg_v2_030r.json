@@ -1,0 +1,134 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-22-1513-030/source-page.jpg",
+ "label": "ARTHASHASTRA · INDIA · C. 1ST–3RD C. AD",
+ "wide": [
+  1080,
+  880,
+  1500
+ ],
+ "mid": [
+  1060,
+  900,
+  1200
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     698,
+     565,
+     1235,
+     641
+    ],
+    [
+     776,
+     660,
+     1505,
+     736
+    ]
+   ],
+   "travel": 0.7,
+   "line_cams": [
+    [
+     [
+      966,
+      750,
+      1100
+     ],
+     [
+      966,
+      750,
+      1100
+     ]
+    ],
+    [
+     [
+      1090,
+      845,
+      1100
+     ],
+     [
+      1190,
+      845,
+      1100
+     ]
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     698,
+     928,
+     1330,
+     1005
+    ],
+    [
+     776,
+     1019,
+     1435,
+     1093
+    ]
+   ],
+   "travel": 0.7,
+   "line_cams": [
+    [
+     [
+      1000,
+      1113,
+      1100
+     ],
+     [
+      1030,
+      1113,
+      1100
+     ]
+    ],
+    [
+     [
+      1090,
+      1203,
+      1100
+     ],
+     [
+      1120,
+      1203,
+      1100
+     ]
+    ]
+   ]
+  }
+ ],
+ "hook": [
+  "Ancient India's rule",
+  "about honey",
+  "and public money."
+ ],
+ "hook_size": 100,
+ "blocks": [
+  {
+   "text": [
+    "[…] one who handles the",
+    "king's money cannot help",
+    "tasting at least a little."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "[…] officials appointed to tasks",
+  "cannot be caught",
+  "taking money."
+ ],
+ "cta": "Follow @dusty.folios for more forgotten pages.",
+ "question": [
+  "Be honest: what's the",
+  "smallest thing you've",
+  "ever \"borrowed\"",
+  "from work?"
+ ],
+ "music": "mito",
+ "twist_group": 1,
+ "twist_bars": 2,
+ "reveal": "all"
+}

@@ -9,6 +9,7 @@ Campi della scheda (oltre a scan, label, wide, mid, groups come nelle schede nor
   twist: [righe]           colpo di scena (max 10 parole)
   question: [righe], cta: "Send this to ..."
   reveal: "all"            facoltativo: frase intera subito invece che parola per parola (test dal 25/12/2026)
+  q_bars: 1                facoltativo: domanda + invito in 1 battuta invece di 2 (Reel da 12 s, test dal 20/12/2026)
 """
 import sys, json, subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFilter
@@ -27,7 +28,7 @@ def plan(cfg):
     seg('title', 1)
     for i, b in enumerate(cfg['blocks']): seg('tr', 2, i=i)
     seg('ctx', cfg.get('twist_bars', 1))
-    seg('q', 2)
+    seg('q', cfg.get('q_bars', 2))  # 'q_bars': 1 = Reel da 12 s (test dal 20/12/2026)
     return T, t
 
 
