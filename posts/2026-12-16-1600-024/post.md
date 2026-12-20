@@ -96,3 +96,4 @@ Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per
 - File: `reel-narrativo-voce.mp4` (67,2 s), scheda `tools/reel/cfg_v2_024v.json`, script in `tools/reel/voce/` (voce.py genera la voce, mkcfg2.py calcola i tempi, mixvo.py la mette in fila).
 - Voce: Kokoro v1.0 (licenza Apache 2.0), voce `am_michael`, velocità 1,08, abbassata del 10% (rubberband, formanti conservate) e scaldata con equalizzatore. Modello da GitHub thewh1teagle/kokoro-onnx (release model-files-v1.0).
 - Tempo di ogni schermata = il maggiore tra voce + 0,6 s e 70% del tempo di lettura precedente, a passi di 0,6 s. Musica al 55% e abbassata sotto la voce (sidechain).
+- 20/12 sera, `reel-narrativo-voce2.mp4`: musica abbassata su richiesta di Leonardo (volume 0,22 invece di 0,55, -5 dB a 1,8 kHz, sidechain soglia 0,03 rapporto 4). Musica circa 19 dB sotto la voce durante il parlato (prima circa 0 dB prima del ducking). Comando in tools/reel/voce/mix.sh.
