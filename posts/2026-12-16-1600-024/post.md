@@ -90,3 +90,9 @@ Regola nuova (guida di stile, sezione 3b): niente hashtag fissi, set diverso per
 - Richiesta di Leonardo: Reel senza limite di durata, testo leggibile con calma, tutti i concetti del carosello collegati in un filo discorsivo. Bozza Buffer senza data.
 - File: `reel-narrativo-prova.mp4` (88,8 s), scheda `tools/reel/cfg_v2_024n.json` (campi nuovi `hook_bars` e `bars` per frase in `reel_v2.py`). Tempo di ogni schermata = caratteri / 15 + 1 s, arrotondato a battute intere da 2,4 s.
 - Frase nuova rispetto al carosello (cause della perdita dei boschi: legname, combustibile, carbone, pecore che impediscono la ricrescita). Fonti: skogur.is (History of forests in Iceland), tom.woodlands.co.uk. Affidabilità 4/5.
+
+## Reel narrativo con voce (20/12/2026)
+- Leonardo: tempi troppo lenti (circa 30% di troppo); chiesta una voce profonda, calda, ritmata.
+- File: `reel-narrativo-voce.mp4` (67,2 s), scheda `tools/reel/cfg_v2_024v.json`, script in `tools/reel/voce/` (voce.py genera la voce, mkcfg2.py calcola i tempi, mixvo.py la mette in fila).
+- Voce: Kokoro v1.0 (licenza Apache 2.0), voce `am_michael`, velocità 1,08, abbassata del 10% (rubberband, formanti conservate) e scaldata con equalizzatore. Modello da GitHub thewh1teagle/kokoro-onnx (release model-files-v1.0).
+- Tempo di ogni schermata = il maggiore tra voce + 0,6 s e 70% del tempo di lettura precedente, a passi di 0,6 s. Musica al 55% e abbassata sotto la voce (sidechain).
