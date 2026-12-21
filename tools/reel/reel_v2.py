@@ -181,7 +181,11 @@ def render(cfg, T, dur, out):
     glow = np.clip(1 - np.sqrt((xx - 200) ** 2 + (yy - 300) ** 2) / 1400, 0, 1)[..., None] * np.array([40, 22, 0], np.float32)
     DARK = np.array([30, 14, 10], np.float32)
     pill = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(pill); lf = font(34, 600); lab = cfg['label']
-    tw = d.textlength(lab, font=lf); d.rounded_rectangle([80, 270, 80 + tw + 52, 334], radius=32, fill=(122, 31, 26, 235)); d.text((106, 279), lab, font=lf, fill=CREAM)
+    ser = (cfg['series'].upper() + '  ·  ') if cfg.get('series') else ''  # serie in oro prima dell'etichetta (dal 21/12/2026)
+    sw = d.textlength(ser, font=lf); tw = d.textlength(lab, font=lf) + sw
+    d.rounded_rectangle([80, 270, 80 + tw + 52, 334], radius=32, fill=(122, 31, 26, 235))
+    if ser: d.text((106, 279), ser, font=lf, fill=GOLD)
+    d.text((106 + sw, 279), lab, font=lf, fill=CREAM)
     PILL = np.asarray(pill, dtype=np.float32) / 255
     hs = cfg.get('hook_size', 100)
     L_title, _ = text_layer(stack(cfg['hook'], 1100, hs, 500))

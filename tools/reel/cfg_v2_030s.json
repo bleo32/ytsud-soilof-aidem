@@ -1,6 +1,6 @@
 {
  "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-22-1513-030/source-page.jpg",
- "label": "ARTHASHASTRA · INDIA · C. 1ST–3RD C. AD",
+ "label": "KAUTILYA · INDIA · C. 1ST–3RD C. AD",
  "wide": [
   1080,
   880,
@@ -130,5 +130,6 @@
  "music": "mito",
  "twist_group": 1,
  "twist_bars": 2,
- "reveal": "all"
+ "reveal": "all",
+ "series": "Then & now"
 }
