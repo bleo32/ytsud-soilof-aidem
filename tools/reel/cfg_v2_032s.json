@@ -1,0 +1,69 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-24-1510-032/source-page.jpg",
+ "label": "OLAUS MAGNUS · SWEDEN · 1555",
+ "wide": [
+  1550,
+  2200,
+  1500
+ ],
+ "mid": [
+  1550,
+  2230,
+  1100
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1192,
+     2083,
+     1906,
+     2144
+    ]
+   ],
+   "travel": 0.7,
+   "line_cams": [
+    [
+     [
+      1470,
+      2246,
+      1000
+     ],
+     [
+      1630,
+      2246,
+      1000
+     ]
+    ]
+   ]
+  }
+ ],
+ "hook": [
+  "Christmas, 1555.",
+  "Lock your",
+  "beer cellar."
+ ],
+ "hook_size": 100,
+ "blocks": [
+  {
+   "text": [
+    "They break into",
+    "the beer cellars."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "They drink the beer.",
+  "Then they stack",
+  "the empty barrels."
+ ],
+ "cta": "Follow @dusty.folios for more forgotten pages.",
+ "question": [
+  "Who in your family",
+  "turns into a wolf",
+  "at Christmas?"
+ ],
+ "music": "sumer",
+ "reveal": "all"
+}

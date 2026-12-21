@@ -1,0 +1,79 @@
+{
+ "scan": "/home/claude/ytsud-soilof-aidem/posts/2026-12-25-1542-033/source-page.jpg",
+ "label": "ROBERT MAY · ENGLAND · 1660",
+ "wide": [
+  1000,
+  2300,
+  1900
+ ],
+ "mid": [
+  1000,
+  2200,
+  1500
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     595,
+     1755,
+     1380,
+     1825
+    ],
+    [
+     660,
+     1830,
+     1375,
+     1900
+    ],
+    [
+     660,
+     1905,
+     1075,
+     1970
+    ]
+   ],
+   "travel": 0.6,
+   "cam0": [
+    990,
+    2070,
+    1535
+   ],
+   "cam1": [
+    990,
+    2070,
+    1500
+   ]
+  }
+ ],
+ "hook": [
+  "A cook in 1660",
+  "planned Christmas",
+  "dinner like this:"
+ ],
+ "hook_size": 100,
+ "blocks": [
+  {
+   "text": [
+    "A menu for Christmas Day",
+    "and the order",
+    "of the dishes."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "Course one: 20 dishes,",
+  "roast swan included.",
+  "Then 19 more."
+ ],
+ "cta": "Send this to whoever cooks Christmas dinner.",
+ "question": [
+  "Which Christmas dish",
+  "would you",
+  "happily skip?"
+ ],
+ "music": "europa",
+ "camera": "auto",
+ "reveal": "all"
+}
