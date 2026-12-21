@@ -8,7 +8,7 @@
 ## Fonti
 - Immagine: https://archive.org/details/MS.PERS.102 (immagine 101) – **Public Domain Mark 1.0 (metadati IA dell'item BULAC)**
 - 📜 Saadi, Gulistan (1258), chapter 3, story 19
-- 🏛 Gulistan, Persian manuscript, 1622, MS.PERS.102 – BULAC, Paris (via Internet Archive)
+- 🏛 Gulistan, Persian manuscript, 1622, MS.PERS.102 – BULAC, Paris @b_u_la_c (via Internet Archive)
 - ⚖️ Public Domain Mark
 - Testo e racconto: letti sul manoscritto; traduzione Eastwick 1880, cap. 3, storia 19 (https://archive.org/details/gulistanorrosega00sadiuoft). Affidabilità 5/5.
 - Gulistan finito nel 1258: Eastwick; Encyclopaedia Iranica; Wikipedia. Affidabilità 5/5.
@@ -44,7 +44,7 @@ Il poeta persiano Saadi lo racconta nel Gulistan, il «Roseto», scritto nel 125
 Che cosa hai oggi, di cui ti dimentichi di essere grato?
 
 📜 Saadi, Gulistan (1258), chapter 3, story 19 · Ancient wisdom
-🏛 Gulistan, Persian manuscript, 1622, MS.PERS.102 – BULAC, Paris (via Internet Archive)
+🏛 Gulistan, Persian manuscript, 1622, MS.PERS.102 – BULAC, Paris @b_u_la_c (via Internet Archive)
 ⚖️ Public Domain Mark
 ✍️ Modern English: Dusty Folios · 🎵 Music: Dusty Folios
 

@@ -9,7 +9,7 @@
 ## Fonti
 - Immagine: https://www.loc.gov/item/2012402158/ (Volume 1, immagine 16, metà sinistra: foglio 16 della seconda parte) – **"The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection… free to use and reuse"**
 - 📜 Laozi, Daodejing (Tao Te Ching, oldest copies c. 300 BC), chapter 64
-- 🏛 San zi yin yi, printed in black and red by Min Qiji, Ming dynasty – Library of Congress, World Digital Library
+- 🏛 San zi yin yi, printed in black and red by Min Qiji, Ming dynasty – Library of Congress @librarycongress, World Digital Library
 - ⚖️ No known restrictions
 - Testo cinese: letto sulla stampa (colonne da destra a sinistra); frase famosa anche in https://en.wikipedia.org/wiki/A_journey_of_a_thousand_miles_begins_with_a_single_step . Affidabilità 5/5 sulla prima frase, 3/5 sulla seconda (letta solo sulla stampa).
 - Data: copie più antiche note, listarelle di bambù di Guodian, tomba trovata nel 1993, c. 300 a.C.; Laozi autore solo secondo la tradizione: https://en.wikipedia.org/wiki/Guodian_Chu_Slips ; https://en.wikipedia.org/wiki/Daodejing . Affidabilità 5/5.
@@ -47,7 +47,7 @@ Viene dal capitolo 64 del Daodejing, il Tao Te Ching. Poco prima del viaggio ci 
 Che cosa hai quasi finito quest'anno?
 
 📜 Laozi, Daodejing (Tao Te Ching, oldest copies c. 300 BC), chapter 64 · Ancient wisdom
-🏛 San zi yin yi, printed in black and red by Min Qiji, Ming dynasty – Library of Congress, World Digital Library
+🏛 San zi yin yi, printed in black and red by Min Qiji, Ming dynasty – Library of Congress @librarycongress, World Digital Library
 ⚖️ No known restrictions
 ✍️ Modern English: Dusty Folios
 
@@ -82,7 +82,7 @@ Conosci questa frase di Laozi. Forse non sai come continua.
 Che cosa hai quasi finito quest'anno?
 
 📜 Laozi, Daodejing (Tao Te Ching, oldest copies c. 300 BC), chapter 64 · Ancient wisdom
-🏛 San zi yin yi, printed in black and red by Min Qiji, Ming dynasty – Library of Congress, World Digital Library
+🏛 San zi yin yi, printed in black and red by Min Qiji, Ming dynasty – Library of Congress @librarycongress, World Digital Library
 ⚖️ No known restrictions
 ✍️ Modern English: Dusty Folios · 🎵 Music: Dusty Folios
 

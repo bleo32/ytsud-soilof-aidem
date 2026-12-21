@@ -30,7 +30,7 @@ def comment(p):
     if 't_post' in p:
         return (f"📜 Full translation, context and sources: see the {p['theme_en']} carousel on @dusty.folios\n—\n"
                 f"📜 Traduzione completa, contesto e fonti nel carosello su {p['theme_it']} in @dusty.folios")
-    return f"📜 The full passage: “{p['full_en']}”\n—\n📜 Il passo completo: «{p['full_it']}»\n—\n" + '\n'.join(p['src_lines'])
+    return f"📜 The full passage: “{p['full_en']}”\n—\n📜 Il passo completo: «{p['full_it']}»\n—\n" + re.sub(r' @[\w.]+', '', '\n'.join(p['src_lines']))  # nel commento niente menzioni (come nelle Idee Buffer)
 
 
 def md(p, b):
