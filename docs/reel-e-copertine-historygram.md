@@ -25,6 +25,7 @@ Aggiornato il 21/12/2026: campo **`series`** della scheda v2 (sezione 2bis). Il 
 
 ## 2bis. Reel v2 (formato in uso dal 05/12/2026)
 - **Campo `series` (dal 21/12/2026):** nome della serie ("Ancient wisdom", "Then & now", "Strange but true"); il generatore lo scrive in maiuscolo e in oro dentro la pillola bordeaux, prima dell'etichetta, separato da "  ·  ". Controllare che serie + etichetta stiano entro la larghezza (accorciare l'etichetta se serve, come per l'Arthashastra).
+- **Campo `vertical` (dal 21/12/2026):** `true` per le scritture in colonna (cinese, giapponese): l'evidenziatura scende dall'alto in basso. Primo uso: 038 Laozi. Un'etichetta troppo lunga ora si rimpicciolisce da sola fino a 930 px.
 - Script: `tools/reel/reel_v2.py` (usa `reel_engine.py` per font, musica e funzioni di base, che resta invariato per i Reel vecchi).
   `cd /home/claude/ytsud-soilof-aidem/tools/reel && python3 reel_v2.py cfg_v2_<nome>.json /home/claude/out/<nome>` → `<nome>.mp4` (finale), `<nome>.wav`, `<nome>-video.mp4`. Circa 5–6 minuti per una coppia di Reel in parallelo (al massimo 2, in primo piano).
 - **Scaletta** (100 BPM, 1 battuta = 2,4 s): gancio 1 battuta → un blocco di 2 battute per ogni frase (`blocks`) → colpo di scena 1 battuta (`twist_bars` per cambiarla) → domanda + invito 2 battute. Breve = 1 frase, **14,4 s**; media = 2 frasi, 19,2 s.
@@ -138,7 +139,7 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
 - **Escluse**: libreria musicale di Instagram (licenza solo per uso personale non commerciale; non vale fuori da Instagram; lo strumento Buffer di Claude non la allega), librerie gratuite tipo Pixabay (rischio di reclami automatici), librerie a pagamento tipo Epidemic Sound (costo mensile, piano base solo non commerciale).
 
 ### 3.1 Strumenti e tracce approvate
-- **Scelta della musica**: campo `"music"` della scheda. `"persia"` → `music_persia.py`; `"europa"` → `music_europa.py`; `"seikilos"` → `music_seikilos.py`; `"sumer"` → `music_sumer.py`; assente o qualsiasi altro valore → "mito" (Giappone e Cina non sono ancora nel generatore, vedi 3.2). Il selettore è all'inizio di `music()` in `reel_engine.py`; la "mito" è invariata.
+- **Scelta della musica**: campo `"music"` della scheda. `"persia"` → `music_persia.py`; `"europa"` → `music_europa.py`; `"seikilos"` → `music_seikilos.py`; `"sumer"` → `music_sumer.py`; `"cina"` → `music_cina.py` (dal 21/12/2026, primo uso 038 Laozi; versione nel generatore ancora da ascoltare e confermare dall'utente); assente o qualsiasi altro valore → "mito" (il Giappone non è ancora nel generatore, vedi 3.2). Il selettore è all'inizio di `music()` in `reel_engine.py`; la "mito" è invariata.
 - Strumenti di sintesi in `tools/reel/mhelp.py`: corde pizzicate (Karplus-Strong: lira, koto, guzheng, clavicembalo), fiati (flauto, shakuhachi, dizi, con soffio e vibrato), percussioni (doum/tek del tamburo a cornice, taiko, blocchi di legno, gong), eco.
 - **"mito"**, la base approvata, usata dal generatore:
   - re minore, accordi Re m – Do – Si♭ – La a ciclo, una battuta ciascuno (cadenza "andalusa"; il do diesis sul La dà il colore orientale); **l'ultima battuta è sempre La**, così il Reel si ripete senza stacco;
@@ -183,7 +184,7 @@ Provato su Leone Africano (`leo_newlook.mp4`) e usato per i Reel 017–026. Per 
 
 
 ### 3.2 Da fare (piano dell'11/12/2026, tracce da far approvare all'utente)
-- **Giappone e Cina nel generatore**: esistono solo come tracce fisse da 19,2 s (vecchia scaletta). Vanno portate nel generatore come `music_persia.py` (modulo a parte + voce nel selettore di `music()`).
+- **Giappone nel generatore** (Cina fatta il 21/12/2026): esiste solo come traccia fissa da 19,2 s (vecchia scaletta). Va portata nel generatore come `music_persia.py` (modulo a parte + voce nel selettore di `music()`).
 - **Nuove tracce generate, per area** (Persia ed Europa fatte):
   1. **India**: corda pizzicata tipo sitar, bordone di tanpura, bansuri, tabla. Oggi l'Hitopadesha usa la "mito".
 - **Varianti d'atmosfera** (su qualsiasi area): "cupa" (lenta, bordone grave, quasi senza percussioni: peste, morte, maledizioni) e "curiosa" (pizzicati brevi: rimedi bizzarri, credenze strane).
