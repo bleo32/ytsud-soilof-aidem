@@ -1,0 +1,102 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2026-12-29-2053-037/source-page.jpg",
+ "label": "HERODOTUS · EGYPT · 5TH C. BC",
+ "series": "Strange but true",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "mito",
+ "hook": [
+  "Their cat died.",
+  "They shaved",
+  "their eyebrows."
+ ],
+ "camera": "auto",
+ "pad_top": 640,
+ "twist_group": 1,
+ "twist_bars": 2,
+ "wide": [
+  1240,
+  1200,
+  3700
+ ],
+ "mid": [
+  1240,
+  1200,
+  3560
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     752,
+     592,
+     2142,
+     655
+    ],
+    [
+     346,
+     656,
+     1128,
+     712
+    ]
+   ],
+   "cam0": [
+    1244,
+    1160,
+    3540
+   ],
+   "cam1": [
+    1244,
+    1160,
+    3500
+   ]
+  },
+  {
+   "lines": [
+    [
+     1134,
+     656,
+     2142,
+     712
+    ],
+    [
+     346,
+     720,
+     590,
+     769
+    ]
+   ],
+   "cam0": [
+    1244,
+    1160,
+    3540
+   ],
+   "cam1": [
+    1244,
+    1160,
+    3500
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "If a cat dies naturally,",
+    "everyone in the house",
+    "shaves their eyebrows."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "And if a dog dies?",
+  "They shave their whole",
+  "body and their head."
+ ],
+ "question": [
+  "What would you do",
+  "for the pet you",
+  "loved most?"
+ ],
+ "cta": "Send this to a cat person."
+}

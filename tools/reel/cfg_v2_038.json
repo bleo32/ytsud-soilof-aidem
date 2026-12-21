@@ -1,0 +1,91 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2026-12-30-1517-038/source-page.jpg",
+ "label": "LAOZI · CHINA · C. 300 BC",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "cina",
+ "hook": [
+  "You know",
+  "this quote.",
+  "Not its ending."
+ ],
+ "camera": "auto",
+ "vertical": true,
+ "radius": 30,
+ "twist_group": 1,
+ "twist_bars": 2,
+ "wide": [
+  880,
+  1980,
+  3100
+ ],
+ "mid": [
+  880,
+  1980,
+  2850
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     862,
+     1138,
+     998,
+     2134
+    ]
+   ],
+   "cam0": [
+    930,
+    2040,
+    3000
+   ],
+   "cam1": [
+    930,
+    2040,
+    2950
+   ]
+  },
+  {
+   "lines": [
+    [
+     500,
+     1256,
+     642,
+     2258
+    ]
+   ],
+   "cam0": [
+    760,
+    2160,
+    3000
+   ],
+   "cam1": [
+    760,
+    2160,
+    2950
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "A journey",
+    "of a thousand miles",
+    "begins under your feet."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "Be as careful at the end",
+  "as at the start, and",
+  "nothing will fail."
+ ],
+ "question": [
+  "What did you",
+  "almost finish",
+  "this year?"
+ ],
+ "cta": "Follow @dusty.folios for more forgotten pages."
+}

@@ -1,16 +1,18 @@
 """Storia Instagram Dusty Folios (1080x1920, dal 17/12/2026): la pagina del post del giorno, riga evidenziata, gancio grande e rimando al post.
 Uso: from storia import story; story(scan, box, hook, label, out, highlights=[...], hl_color=...)
 - box: lo stesso ritaglio 4:5 della copertina; qui viene allargato in altezza fino al 9:16 (stesso centro e stessa larghezza)
+- foot: nei giorni senza carosello (dal 26/12/2026) "Full story in tonight's Reel"
 - testo solo nella fascia centrale: liberi i 250 px in alto e i 340 px in basso (zone coperte dall'interfaccia delle storie)"""
 from PIL import Image, ImageDraw, ImageFilter
 from copertina import font, DARK
 CREAM=(247,240,230); GOLD=(214,178,110); RED=(122,31,26)
-def story(scan,box,hook,label,out,highlights=(),hl_color=(232,180,60),hook_size=96,kicker="FROM TODAY'S PAGE",foot="Full story in today's post"):
+def story(scan,box,hook,label,out,highlights=(),hl_color=(232,180,60),hook_size=96,kicker="FROM TODAY'S PAGE",foot="Full story in today's post",below=False):
     src=Image.open(scan).convert('RGB')
     w=box[2]-box[0]; h=round(w*16/9); cy=(box[1]+box[3])/2
     y0=round(cy-h*0.42)
     if highlights: y0=min(y0,round(min(r[1] for r in highlights)-380*w/1080))  # la riga evidenziata resta sotto l'etichetta
-    y0=min(y0,max(0,src.height-h))  # sopra la pagina, se serve, resta il marrone scuro
+    if below: y0=round(min(r[1] for r in highlights)-below*w/1080)  # passo in fondo alla pagina: sotto resta il marrone scuro; below = altezza (px) della riga sullo schermo
+    else: y0=min(y0,max(0,src.height-h))  # sopra la pagina, se serve, resta il marrone scuro
     b=(box[0],y0,box[2],y0+h)
     big=Image.new('RGB',(max(src.width,b[2])+abs(min(0,b[0])),max(src.height,b[3])-min(0,b[1])),DARK)
     oy=-min(0,b[1]); big.paste(src,(0,oy)); b=(b[0],b[1]+oy,b[2],b[3]+oy)

@@ -28,6 +28,8 @@ def lin(a,b,t): return min(1,max(0,(t-a)/(b-a)))
 def music(T,dur,out,style='mito'):
     if style=='persia':
         import music_persia; return music_persia.music(T,dur,out)
+    if style=='cina':
+        import music_cina; return music_cina.music(T,dur,out)
     if style=='europa':
         import music_europa; return music_europa.music(T,dur,out)
     if style=='sumer':

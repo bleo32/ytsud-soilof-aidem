@@ -9,6 +9,7 @@ Campi della scheda (oltre a scan, label, wide, mid, groups come nelle schede nor
   twist: [righe]           colpo di scena (max 10 parole)
   question: [righe], cta: "Send this to ..."
   reveal: "all"            facoltativo: frase intera subito invece che parola per parola (test dal 25/12/2026)
+  vertical: true           facoltativo: scrittura in colonne (cinese, giapponese): l'evidenziatore scende dall'alto in basso
   hook_bars: n, blocks[].bars: n   facoltativi: battute del gancio e di ogni frase (Reel narrativo, prova del 19/12/2026)
   q_bars: 1                facoltativo: domanda + invito in 1 battuta invece di 2 (Reel da 12 s, test dal 20/12/2026)
 """
@@ -70,7 +71,8 @@ def movement(cfg, src, scan, groups, items, c, q, tg, dur):
         sweeps, shots = [], []
         for gi, s in items:
             if gi is None: sweeps.append(None); shots.append(None); continue
-            g = groups[gi]; L = [r[2] - r[0] for r in g['lines']]; tot = sum(L)
+            g = groups[gi]; vert = cfg.get('vertical', False)
+            L = [(r[3] - r[1]) if vert else (r[2] - r[0]) for r in g['lines']]; tot = sum(L)
             gap = 0.06 if auto else (g.get('travel', 0.7) if 'line_cams' in g else 0.0)
             span = min((s['t1'] - s['t0']) * 0.7 - gap * (len(L) - 1), max(2.2, tot / 450))
             acc = s['t0'] + 0.15; sw = []
@@ -180,12 +182,15 @@ def render(cfg, T, dur, out):
     yy, xx = np.mgrid[0:H, 0:W]; vig = (1 - 0.35 * np.clip(((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H * 0.45) / (H * 0.7)) ** 2, 0, 1))[..., None]
     glow = np.clip(1 - np.sqrt((xx - 200) ** 2 + (yy - 300) ** 2) / 1400, 0, 1)[..., None] * np.array([40, 22, 0], np.float32)
     DARK = np.array([30, 14, 10], np.float32)
-    pill = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(pill); lf = font(34, 600); lab = cfg['label']
+    pill = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(pill); lab = cfg['label']
     ser = (cfg['series'].upper() + '  ·  ') if cfg.get('series') else ''  # serie in oro prima dell'etichetta (dal 21/12/2026)
+    lsz = 34
+    while lsz > 28 and font(lsz, 600).getlength(ser + lab) + 52 > 930: lsz -= 1  # etichetta lunga (serie + testo): un po' più piccola
+    lf = font(lsz, 600); ly = 279 + (34 - lsz) * 0.65
     sw = d.textlength(ser, font=lf); tw = d.textlength(lab, font=lf) + sw
     d.rounded_rectangle([80, 270, 80 + tw + 52, 334], radius=32, fill=(122, 31, 26, 235))
-    if ser: d.text((106, 279), ser, font=lf, fill=GOLD)
-    d.text((106 + sw, 279), lab, font=lf, fill=CREAM)
+    if ser: d.text((106, ly), ser, font=lf, fill=GOLD)
+    d.text((106 + sw, ly), lab, font=lf, fill=CREAM)
     PILL = np.asarray(pill, dtype=np.float32) / 255
     hs = cfg.get('hook_size', 100)
     L_title, _ = text_layer(stack(cfg['hook'], 1100, hs, 500))
@@ -214,7 +219,7 @@ def render(cfg, T, dur, out):
     for nf in range(int(round(dur * FPS))):
         t = nf / FPS; cx, cy, h = cam(t); w = h * W / H
         x0 = min(max(cx - w / 2, 0), SW - w); y0 = min(max(cy - h / 2, 0), SH - h); box = (x0, y0, x0 + w, y0 + h)
-        fr = scan.resize((W, H), Image.BICUBIC, box=box); xs = x0 + (np.arange(W) + 0.5) * w / W
+        fr = scan.resize((W, H), Image.BICUBIC, box=box); xs = x0 + (np.arange(W) + 0.5) * w / W; ys = y0 + (np.arange(H) + 0.5) * h / H
         hl = np.zeros((H, W), np.float32); fo = 1 - ss(dur - 0.9, dur - 0.2, t)
         for bi, ((gi, _s), sw) in enumerate(zip(items, sweeps)):
             if sw is None: continue
@@ -226,7 +231,8 @@ def render(cfg, T, dur, out):
                 pr = lin(a, bb, t)
                 if pr <= 0: continue
                 mc = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).resize((W, H), Image.BILINEAR, box=box), dtype=np.float32) / 255
-                if rtl: hl = np.maximum(hl, off * mc * (xs > r[2] - (r[2] - r[0]) * pr)[None, :])
+                if cfg.get('vertical'): hl = np.maximum(hl, off * mc * (ys < r[1] + (r[3] - r[1]) * pr)[:, None])
+                elif rtl: hl = np.maximum(hl, off * mc * (xs > r[2] - (r[2] - r[0]) * pr)[None, :])
                 else: hl = np.maximum(hl, off * mc * (xs < r[0] + (r[2] - r[0]) * pr)[None, :])
         tz = ss(0.1, 0.45, t) * (1 - ss(tt['t1'] - 0.5, tt['t1'], t))  # lampo d'oro sulla riga già durante il gancio
         if tz > 0:

@@ -1,0 +1,79 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2026-12-28-1519-036/source-page.jpg",
+ "label": "MARCUS AURELIUS · ROME · C. 175 AD",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "seikilos",
+ "hook": [
+  "Even Rome's",
+  "emperor struggled",
+  "to get up."
+ ],
+ "camera": "auto",
+ "wide": [
+  1283,
+  2350,
+  3000
+ ],
+ "mid": [
+  1050,
+  2700,
+  2300
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     864,
+     2424,
+     1374,
+     2486
+    ],
+    [
+     586,
+     2494,
+     1376,
+     2550
+    ],
+    [
+     586,
+     2562,
+     976,
+     2618
+    ]
+   ],
+   "cam0": [
+    980,
+    2776,
+    1900
+   ],
+   "cam1": [
+    980,
+    2776,
+    1850
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“Was I made to lie",
+    "under the blankets",
+    "and keep warm?”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "He wrote this",
+  "only to himself,",
+  "in a private notebook."
+ ],
+ "question": [
+  "What gets you",
+  "out of bed on",
+  "a cold Monday?"
+ ],
+ "cta": "Follow @dusty.folios for more forgotten pages."
+}

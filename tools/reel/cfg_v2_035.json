@@ -1,0 +1,96 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2026-12-27-2047-035/reel-page.jpg",
+ "label": "SALIC LAW · FRANKS · C. 510 AD",
+ "series": "Then & now",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "sumer",
+ "hook": [
+  "Call him a hare?",
+  "Pay six gold coins."
+ ],
+ "camera": "auto",
+ "pad_top": 330,
+ "wide": [
+  1400,
+  1500,
+  3900
+ ],
+ "mid": [
+  1400,
+  1500,
+  3700
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     545,
+     655,
+     1860,
+     724
+    ],
+    [
+     1860,
+     665,
+     2345,
+     754
+    ],
+    [
+     505,
+     728,
+     1028,
+     784
+    ],
+    [
+     545,
+     794,
+     1880,
+     862
+    ],
+    [
+     1880,
+     803,
+     2342,
+     890
+    ],
+    [
+     502,
+     868,
+     1012,
+     922
+    ]
+   ],
+   "cam0": [
+    1420,
+    1270,
+    3600
+   ],
+   "cam1": [
+    1420,
+    1270,
+    3550
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "Call another man a fox:",
+    "pay 3 gold coins.",
+    "Call him a hare: pay 6."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "Call him an informer",
+  "without proof: pay 15.",
+  "Same as cutting off his ear."
+ ],
+ "question": [
+  "Which insult should",
+  "cost the most today?"
+ ],
+ "cta": "Send this to someone who loves a good insult."
+}

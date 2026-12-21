@@ -48,6 +48,12 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 031 | 23/12/2026 15:56 | Machiavelli, Libro dell'arte della guerra, Venezia (figli di Aldo Manuzio) 1540, f. 104r – archive.org `librodellartedel00mach` n219 | John Carter Brown Library | Nessuna licenza indicata – eccezione del 30/11/2026 |
 | 032 | 24/12/2026 15:10 | Olaus Magnus, Historia de gentibus septentrionalibus, Roma 1555, p. 642 – archive.org `bub_gb_O9lEAAAAcAAJ` n731 | Ghent University Library | Public Domain Mark 1.0 |
 | 033 | 25/12/2026 15:42 | Robert May, The Accomplisht Cook, 4ª ed., Londra (O. Blagrave) 1678, "Bills of Fare" – archive.org `b30333581` n36 | Wellcome Collection | Public Domain Mark 1.0 (campo rights IA) |
+| 034 | 26/12/2026 (Reel 20:33) | Gulistan, manoscritto 1622 – archive.org `MS.PERS.102`, immagine 101 | BULAC, Parigi | Public Domain Mark 1.0 |
+| 035 | 27/12/2026 (Reel 20:47) | Codex legum antiquarum, Francoforte 1613, p. 328 – archive.org `A282141`, immagine 357 | Universidad de Sevilla | Public Domain Mark 1.0 |
+| 036 | 28/12/2026 15:19 | Marco Aurelio, ed. Gataker, Cambridge 1652, p. 34 – archive.org `A144044`, immagine 73 | Universidad de Sevilla | Public Domain Mark 1.0 |
+| 037 | 29/12/2026 (Reel 20:53) | Erodoto, trad. latina di Valla, Venezia c. 1498–1500 – archive.org `A336163`, immagine 75 | Universidad de Sevilla | Public Domain Mark 1.0 |
+| 038 | 30/12/2026 15:17 | San zi yin yi, stampa Ming a due colori di Min Qiji – loc.gov/item/2012402158, Volume 1, immagine 16 | Library of Congress (World Digital Library) | "Unaware of any copyright or other restrictions… free to use and reuse" |
+| 039 | 31/12/2026 (Reel 20:51) | Gerard, The Herball, Londra 1597, p. 249 – archive.org `b30330944_0002`, immagine 279 | Wellcome Collection | Public Domain Mark 1.0 |
 
 ## Fonti scartate per licenza
 - Duke University, Regimen sanitatis 1500 (`regimensanitatis00arna`): licenza non indicata e politica del sito "uso non commerciale" → scartata.

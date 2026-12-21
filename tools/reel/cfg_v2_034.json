@@ -1,0 +1,75 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2026-12-26-2033-034/source-page.jpg",
+ "label": "SAADI · PERSIA · 1258",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "persia",
+ "hook": [
+  "I had no shoes.",
+  "Then I saw him."
+ ],
+ "rtl": true,
+ "radius": 26,
+ "camera": "auto",
+ "wide": [
+  1180,
+  2200,
+  3400
+ ],
+ "mid": [
+  1250,
+  2200,
+  2900
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     603,
+     1640,
+     746,
+     1797
+    ],
+    [
+     616,
+     1855,
+     1982,
+     2003
+    ]
+   ],
+   "cam0": [
+    1300,
+    2200,
+    2760
+   ],
+   "cam1": [
+    1300,
+    2200,
+    2700
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "I saw a man",
+    "who had no feet.",
+    "I thanked God",
+    "for what I had."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "Often called",
+  "an “Indian proverb”.",
+  "It is Persian, from 1258."
+ ],
+ "question": [
+  "What do you have",
+  "today that you forget",
+  "to be thankful for?"
+ ],
+ "cta": "Follow @dusty.folios for more forgotten pages."
+}

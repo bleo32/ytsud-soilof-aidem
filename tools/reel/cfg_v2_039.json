@@ -1,0 +1,72 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2026-12-31-2051-039/source-page.jpg",
+ "label": "JOHN GERARD · ENGLAND · 1597",
+ "series": "Strange but true",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "europa",
+ "hook": [
+  "Party tonight?",
+  "Eat raw cabbage",
+  "first."
+ ],
+ "camera": "auto",
+ "wide": [
+  1330,
+  4100,
+  4700
+ ],
+ "mid": [
+  1330,
+  4300,
+  4400
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     260,
+     3820,
+     2388,
+     3888
+    ],
+    [
+     170,
+     3889,
+     494,
+     3954
+    ]
+   ],
+   "cam0": [
+    1280,
+    4450,
+    4170
+   ],
+   "cam1": [
+    1280,
+    4450,
+    4120
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "They say raw cabbage,",
+    "eaten before a meal, keeps",
+    "you from getting drunk."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "Cato, a Roman, gave",
+  "the same advice",
+  "1,700 years earlier."
+ ],
+ "question": [
+  "What's your secret",
+  "hangover cure?"
+ ],
+ "cta": "Send this to someone going out tonight."
+}
