@@ -78,3 +78,10 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 
 ## Correzioni dopo la verifica indipendente
 - Slide 5: elenco dei ripieni completato ("even fish or eggs"; tolta l'uvetta, non presente nella ricetta della lingua) e "by the 1900s" → "by the 20th century" → `slide-05-v2.jpg`; aggiornato il testo alternativo.
+
+## Testi semplici e serie (21/12/2026)
+Regole decise dall'utente dopo il parere di Muse, l'agente IA di Instagram (guida di stile 2.7, sezione 12).
+- Reel finale: `reel-v2-serie.mp4` (scheda `tools/reel/cfg_v2_033s.json`), serie **Then & now** in oro nell'etichetta. Sostituisce i video precedenti in Buffer, stessa data e ora.
+- Didascalia del Reel aggiornata in Buffer: prima riga "A cook in 1660 planned Christmas dinner like this.", domanda per i commenti in inglese e in italiano, "· Then & now" in fondo alla riga 📜, firma "✍️ Modern English: Dusty Folios". Il testo valido è quello in Buffer.
+- Stato al 21/12 sera: carosello programmato il 25/12 alle 15:42, Reel alle 20:31.
+

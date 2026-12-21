@@ -1,6 +1,6 @@
 # Historygram – guida di stile
 
-Versione 2.6 · approvata dall'utente il 21/12/2026 · manuale tecnico di copertine, Reel e musiche: `claude/reel-e-copertine-historygram.md`
+Versione 2.7 · approvata dall'utente il 21/12/2026 · manuale tecnico di copertine, Reel e musiche: `claude/reel-e-copertine-historygram.md`
 Questa guida viene letta dal redattore a ogni esecuzione e dal revisore delle regole (voce "Stile" della checklist). Si modifica solo con l'approvazione dell'utente (vedi "Registro delle modifiche" in fondo).
 
 ---
@@ -38,9 +38,12 @@ Ordine (deciso il 29/11/2026): **prima inglese, poi italiano**, perché il pubbl
 
 1. Prima riga: il gancio riformulato, entro 125 caratteri (è la parte visibile prima di "altro").
 2. 2-3 frasi che aggiungono un dettaglio non presente nelle slide.
+2b. **La domanda per i commenti** (dal 21/12/2026), la stessa del video o della slide 6, prima della parte italiana e tradotta dopo di essa.
 3. Separatore `—` e la versione italiana degli stessi contenuti.
 4. Blocco fonti (formato al punto 6).
 5. 5 hashtag mirati, scelti con le regole della sezione 3b.
+
+**Dal 21/12/2026 (decisioni dell'utente dopo il parere di Muse, l'agente IA di Instagram):** la riga 📜 finisce con "· <serie>" (sezione 9); le parole chiave del tema (autore, opera, argomento) stanno nelle prime righe in chiaro, perché la ricerca di Instagram legge il testo; quando il tema è legato a un luogo si aggiunge la posizione (da Buffer se trova il luogo, altrimenti a mano dall'app).
 
 Emoji: nessuna nelle slide. Nella didascalia al massimo 2, **oltre ai simboli fissi del blocco fonti** (📜 🏛 ⚖️ ✍️ e, nei Reel, 🎵), che non contano.
 
@@ -138,6 +141,9 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 
 ## 9. Varietà e rotazione
 
+- **Serie (dal 21/12/2026):** ogni post appartiene a una di tre serie, scelte larghe apposta per non limitare gli argomenti: **"Ancient wisdom"** (consigli, massime, riflessioni che valgono ancora), **"Then & now"** (abitudini, lavoro, cibo, leggi a confronto con oggi), **"Strange but true"** (credenze, usanze e fatti curiosi). La serie va in oro nell'etichetta del Reel (campo `series` della scheda, prima dell'etichetta) e in fondo alla riga 📜 della didascalia. Le tre serie si alternano nella settimana.
+- **Frequenza (dal 26/12/2026):** un Reel al giorno e **3 caroselli a settimana** (proposta lunedì, mercoledì, venerdì). Nei giorni senza carosello il Reel non ha il primo commento che rimanda al carosello.
+
 - Due post consecutivi non trattano la stessa cultura né lo stesso tema.
 - In una settimana: almeno 4 culture diverse e almeno 4 dei temi del progetto (erboristeria, religione, storia, vita quotidiana, agricoltura, allevamento, credenze popolari).
 - Alternanza tra stralci "divertenti" e stralci "che fanno pensare".
@@ -199,7 +205,7 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 
 - **Frase intera subito (anticipata al 20/12/2026, richiesta dell'utente del 19/12):** nella scheda `"reveal": "all"` la frase compare tutta insieme invece che parola per parola (l'evidenziatore scorre come sempre). Motivo: con la comparsa parola per parola, a 2,4–3,5 s lo schermo mostrava quasi solo "[…]", proprio dove la gente esce (tempo medio 3–4 s). Applicata a **tutti** i Reel dal 20/12 (028–033), non a uno solo: con ~100 persone per Reel un singolo Reel non dà numeri leggibili; si confronta la tenuta (tempo medio / durata) dei Reel 20/12+ con quella dei Reel 05–19/12. La regola "un test per Reel" è superata: i test che agiscono su parti diverse del Reel si possono combinare. Opzione pronta nel generatore: `"q_bars": 1` (domanda + invito in 1 battuta, Reel da 12 s): non in uso, l'utente il 19/12 ha scelto di provare solo la frase intera subito. Con `reveal` e `camera: "auto"` le righe evidenziate devono essere vicine sulla pagina.
 
-- **Testi semplici (dal 21/12/2026, richiesta dell'utente):** inglese più semplice ma non banale ("non becero"), pensato per chi non è madrelingua: parole comuni, frasi brevi, una sola idea per schermata, niente "[…]" all'inizio di una frase a schermo. **Apertura con una persona o un'emozione**, in seconda persona quando si può ("Put honey on your tongue. Try not to taste it."), mai un'etichetta astratta ("Ancient India's rule about…"). Il senso del testo originale resta intatto (niente aggiunte né tagli che ne cambino il significato); quando la resa è libera la firma è "✍️ Modern English: Dusty Folios". Motivo: dati Instagram 01–20/12, visione mediana 4 s e solo il 31,5% supera i 3 s; i Reel con una scena concreta (febbre puerperale, Giovenale, fuchi) tengono di più. Niente voce per ora (resta un esperimento). Schede `cfg_v2_029s`–`033s`, video `reel-v2-semplice.mp4`.
+- **Testi semplici (dal 21/12/2026, richiesta dell'utente):** inglese più semplice ma non banale ("non becero"), pensato per chi non è madrelingua: parole comuni, frasi brevi, una sola idea per schermata, niente "[…]" all'inizio di una frase a schermo. **Apertura con una persona o un'emozione** che dica subito il messaggio o l'emozione del testo, non l'usanza o il contesto (Hafez: "Nobody on the shore understands the storm.", non "Tonight, Iranian families open this book at random."), in seconda persona quando si può ("Put honey on your tongue. Try not to taste it."), mai un'etichetta astratta ("Ancient India's rule about…"). Il senso del testo originale resta intatto (niente aggiunte né tagli che ne cambino il significato); quando la resa è libera la firma è "✍️ Modern English: Dusty Folios". Motivo: dati Instagram 01–20/12, visione mediana 4 s e solo il 31,5% supera i 3 s; i Reel con una scena concreta (febbre puerperale, Giovenale, fuchi) tengono di più. Niente voce per ora (resta un esperimento). Schede `cfg_v2_029s2`, `030s`–`033s`, video finali `reel-v2-serie.mp4` (Hafez `reel-v2-semplice3.mp4`), con la serie nell'etichetta.
 - **Variante media** (19,2 s, due frasi): solo se la storia ha bisogno di due momenti (prova di Ippocrate, 06/12).
 - **Righe:** ogni riga ≤ 920 px di larghezza; testo solo nella zona centrale (liberi i 250 px in alto e i 400 px in basso).
 - **Evidenziatore:** copre tutte e sole le parole della frase che compare, fino all'ultima; con l'inquadratura stretta (~510–535 px di scansione visibili) la telecamera scorre fino alla fine della riga. Nel verso di lettura della lingua (da destra a sinistra per persiano, arabo, ebraico).
@@ -244,3 +250,4 @@ Le date incerte si scrivono sempre con "circa" (c.). Le date a.C. si scrivono BC
 | 2.4 | 12/12/2026 | Sezione 12, musica: **regola di rotazione** (gruppi per area, mai la stessa musica in due Reel di seguito, la meno usata di recente, scelte dell'utente prioritarie); applicata alla coda: Sumer per Levett e Íslendingabók, mito per Giovenale | sì, 12/12/2026 ("sì applica la regola") |
 | 2.5 | 17/12/2026 | Spunti da un parere esterno (ChatGPT) valutati con Claude: sezione 11, gancio di copertina max 7 parole su 2 righe a 104 px; sezione 12, invito "Follow" a giorni alterni con "Send this to…"; nuova sezione 13, una storia automatica al giorno | sì, 17/12/2026 ("Iniziamo come suggerisci tu dai punti 1, 3 e 5") |
 | 2.6 | 21/12/2026 | Sezione 12: testi semplici (inglese per non madrelingua, apertura con una persona o un'emozione, meno parole per schermata, niente "[…]" iniziali, firma "Modern English"); applicati ai Reel 029–033 | sì, 21/12/2026 ("suggerisco come rimedio inglese più semplice (non becero però) apertura con una persona o un'emozione, meno parole per schermata"; prova dell'Arthashastra "Mi piace, confermata") |
+| 2.7 | 21/12/2026 | Sezione 3: domanda per i commenti in didascalia, serie nella riga 📜, parole chiave e posizione; sezione 9: tre serie (Ancient wisdom, Then & now, Strange but true) e 3 caroselli a settimana dal 26/12; sezione 12: l'apertura dice l'emozione o il messaggio, non l'usanza. Anticipato sui Reel 21–25/12 | sì, 21/12/2026 ("Confermo i titoli delle serie", "Confermato 3 caroselli a settimana", "Ti confermo di seguire il tuo consiglio", "Confermo hafez aggiorna il reel", "Possiamo aggiornare anche i contenuti pre 26 dicembre?") |

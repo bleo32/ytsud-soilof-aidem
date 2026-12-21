@@ -1,8 +1,38 @@
 # Historygram – impostazione della pubblicazione automatica
 
-Aggiornato il 10/12/2026 (**orari casuali**: carosello 15:00–16:00, Reel 20:30–21:00; vedi "Frequenza, orari e anticipo"). Il resto è al 05/12/2026 (punto della situazione chiesto dall'utente, sezione qui sotto; Reel v2 breve adottato). Consolidato il 04/12: calendario (un post alle 16:00 + il suo Reel alle 21:00), bozze 017–026 per il 09–18/12, flusso con agente dell'attualità e verificatore, riepilogo dei problemi risolti (sezione in fondo). Documenti collegati: `claude/guida-di-stile-historygram.md` (regole editoriali, copertina e Reel), `claude/reel-e-copertine-historygram.md` (manuale tecnico di copertine, Reel e musiche), `claude/fonti-historygram.md` (fonti e licenze).
+Aggiornato il **21/12/2026** (nuovo punto della situazione qui sotto: consigli di Muse, l'agente IA di Instagram, applicati ai Reel 21–25/12; dal 26/12 tre caroselli a settimana e tre serie). Prima: 10/12/2026 (**orari casuali**: carosello 15:00–16:00, Reel 20:30–21:00; vedi "Frequenza, orari e anticipo"). Il resto è al 05/12/2026 (punto della situazione chiesto dall'utente, sezione qui sotto; Reel v2 breve adottato). Consolidato il 04/12: calendario (un post alle 16:00 + il suo Reel alle 21:00), bozze 017–026 per il 09–18/12, flusso con agente dell'attualità e verificatore, riepilogo dei problemi risolti (sezione in fondo). Documenti collegati: `claude/guida-di-stile-historygram.md` (regole editoriali, copertina e Reel), `claude/reel-e-copertine-historygram.md` (manuale tecnico di copertine, Reel e musiche), `claude/fonti-historygram.md` (fonti e licenze).
 
-## Punto della situazione (05/12/2026)
+## Punto della situazione (21/12/2026)
+
+**Dove siamo**
+- Pagina @dusty.folios attiva dal 30/11/2026. Insights 21/11–20/12 (letti da Muse, l'agente IA integrato in Instagram): 2.555 visualizzazioni, 6 follower, il 95 % delle views da non follower e dai Reel. Il Reel di Saadi (751) resta il più visto; mediana degli ultimi 10 Reel circa 106.
+- **Coda Buffer controllata il 21/12 sera, tutto corretto:**
+
+| Giorno | Carosello | Storia | Reel |
+|---|---|---|---|
+| 21/12 | 029 Hafez, uscito | – | Hafez `reel-v2-semplice3.mp4`, **uscito alle 20:35** |
+| 22/12 | 030 Arthashastra, **bozza, non approvare** | 17:37 programmata | 20:47 programmato (`reel-v2-serie.mp4`) |
+| 23/12 | 031 Machiavelli 15:56 programmato | 18:14 programmata | 20:30 programmato (`reel-v2-serie.mp4`) |
+| 24/12 | 032 Olaus Magnus, **bozza, non approvare** | 17:46 programmata | 20:56 programmato (`reel-v2-serie.mp4`) |
+| 25/12 | 033 Robert May 15:42 programmato | 17:13 programmata | 20:31 programmato (`reel-v2-serie.mp4`) |
+
+- I caroselli 030 e 032 restano in bozza per anticipare la regola dei 3 caroselli a settimana. Il 22 e il 24/12 l'utente **non pubblica il primo commento** che rimanda al carosello.
+- **La coda finisce il 25/12.** Dal 26/12 non c'è niente di pronto.
+
+**Cosa abbiamo deciso il 21/12** (dettagli: `analisi/valutazione-piano-agente-instagram.md` e `analisi/piano-adozione-dal-26-dicembre.md`)
+- Reel con **inglese più semplice** ma non banale, **apertura che dice l'emozione o il messaggio** (una persona o un'emozione, non l'usanza o il contesto), meno parole per schermata, niente "[…]" iniziali, firma "Modern English: Dusty Folios". Niente voce per ora. Guida di stile 2.7, sez. 12.
+- **Tre serie:** "Ancient wisdom", "Then & now", "Strange but true", in oro nell'etichetta del Reel (campo `series` della scheda) e nella riga 📜 della didascalia.
+- **Domanda in didascalia** (EN/IT), parole chiave e posizione.
+- **Caroselli 3 a settimana** dal 26/12 (proposta lun/mer/ven), Reel ogni giorno. Bio invariata (versione A).
+- Post fissati ed evidenze (a mano, copertine in `profilo/evidenze/`), risposte ai commenti, lista di pagine affini per collaborazioni (attende l'elenco dell'utente).
+- Non adottati o rimandati: formato lungo, chiusura fissa, test della lingua. Trial reel non disponibili (servono almeno 200 follower).
+
+**Cosa c'è da fare**
+1. **Dal 26/12, Claude con l'utente:** nuovo lotto con le regole sopra (serie, 3 caroselli a settimana, didascalie con domanda).
+2. **Dopo il 25/12, utente:** chiedere a Muse i dati dei Reel 21–25/12 (quota oltre i 3 s, tempo medio, views, follow, salvataggi). Claude li confronta con la mediana 01–20/12: oltre 3 s 31,5 %, visione 4 s, circa 106 views.
+3. Lettura del test Follow/Send (Reel 20–24/12) verso il 03/01.
+
+## Punto della situazione (05/12/2026, superato)
 
 **Dove siamo**
 - Pagina @dusty.folios attiva dal 30/11/2026: **16 post pubblicati** in 6 giorni (12 caroselli 001–012 e 4 Reel: Hávamál, Saadi, Lindisfarne, Hitopadesha; dal 05/12 un carosello alle 16:00 e il suo Reel alle 21:00).
@@ -154,11 +184,11 @@ Aggiornato il 10/12/2026 (**orari casuali**: carosello 15:00–16:00, Reel 20:30
 | 026 | 18/12 15:37 | Tusser, Natale una volta l'anno · Inghilterra | 6b1271edbfab66921bd42f92 | **bozza da approvare** |
 | 027 | 19/12 15:44 | Giovenale, vasi dalle finestre · Roma | 6b147f8bb4760ec00e18d6d6 | **bozza da approvare** (da spunto dell'utente, 05/12) |
 | 028 | 20/12 15:14 | Gerald of Wales, coda di castoro nei digiuni · Galles | 6b147f8c8f3fff7d728d5ab9 | **bozza da approvare** (da spunto dell'utente, 05/12) |
-| 029 | 21/12 15:52 | Hafez, ghazal 1 nella notte di Yalda · Persia | 6b170b71b26bdf8b62ec7f41 | **bozza da approvare** (test del pubblico iraniano, 07/12) |
-| 030 | 22/12 15:13 | Arthashastra, il miele sulla lingua dei funzionari · India | 6b20169f8bd4105bbb37d965 | **bozza da approvare** (14/12) |
-| 031 | 23/12 15:56 | Machiavelli, Arte della guerra: uomini e ferro, non denaro · Italia (tema guerra) | 6b2016c53cf0e436772f3258 | **bozza da approvare** (14/12) |
-| 032 | 24/12 15:10 | Olaus Magnus, i lupi mannari della notte di Natale · Svezia/Baltico | 6b2016db3cf0e436772f34ca | **bozza da approvare** (14/12) |
-| 033 | 25/12 15:42 | Robert May, il menu di Natale del 1660 · Inghilterra | 6b244b902b10a5b8cec23f63 | **bozza da approvare** (17/12; storia 6b244b91ff6fe2967a5b835a alle 17:13) |
+| 029 | 21/12 15:52 | Hafez, ghazal 1 nella notte di Yalda · Persia | 6b170b71b26bdf8b62ec7f41 | pubblicato (test del pubblico iraniano, 07/12) |
+| 030 | 22/12 15:13 | Arthashastra, il miele sulla lingua dei funzionari · India | 6b20169f8bd4105bbb37d965 | **bozza, da non approvare** (21/12: anticipo dei 3 caroselli a settimana; il Reel esce lo stesso) |
+| 031 | 23/12 15:56 | Machiavelli, Arte della guerra: uomini e ferro, non denaro · Italia (tema guerra) | 6b2016c53cf0e436772f3258 | programmato (al 21/12) |
+| 032 | 24/12 15:10 | Olaus Magnus, i lupi mannari della notte di Natale · Svezia/Baltico | 6b2016db3cf0e436772f34ca | **bozza, da non approvare** (21/12: anticipo dei 3 caroselli a settimana; il Reel esce lo stesso) |
+| 033 | 25/12 15:42 | Robert May, il menu di Natale del 1660 · Inghilterra | 6b244b902b10a5b8cec23f63 | programmato (al 21/12; storia 6b244b91ff6fe2967a5b835a alle 17:13) |
 
 ### Reel (uno al giorno, alle 21:00 fino al 09/12 e a orario casuale tra le 20:30 e le 21:00 dal 10/12; dal 05/12 sempre sul post del giorno)
 | Giorno | Reel | Durata | Buffer ID | Stato |
@@ -187,18 +217,19 @@ Reel 09–21/12 (il 09/12 alle 21:00, poi all'orario indicato; **formato v2 brev
 | 18/12 20:36 | Tusser (`reel-v2-breve.mp4`) | 6b1271eecdf2d3a0413c12e9 | **bozza da approvare** |
 | 19/12 20:53 | Giovenale (`reel-v2-breve.mp4`, 16,8 s: colpo di scena dal libro) | 6b147f8c1835e1e9e9e949eb | **bozza da approvare** |
 | 20/12 20:50 | Gerald of Wales (`reel-v2-breve.mp4`, 14,4 s) | 6b147f8d1835e1e9e9e94a2c | **bozza da approvare** |
-| 21/12 20:35 | Hafez (`reel-v2-breve.mp4`, 16,8 s; esce la sera di Yalda) | 6b170b71bfc51c0582ee9d04 | **bozza da approvare** |
-| 22/12 20:47 | Arthashastra (`reel-v2-breve2.mp4`, 16,8 s, musica mito) | 6b2016a89a0d4f4cee29fc3c | **bozza da approvare** |
-| 23/12 20:30 | Machiavelli (`reel-v2-breve2.mp4`, 16,8 s, musica europa) | 6b2016c60a7a3b3299f4a787 | **bozza da approvare** |
-| 24/12 20:56 | Olaus Magnus (`reel-v2-breve2.mp4`, 14,4 s, musica sumer) | 6b2016db3cf0e436772f34cb | **bozza da approvare** |
-| 25/12 20:31 | Robert May (`reel-v2-breve.mp4`, 14,4 s, musica europa, **primo test frase intera subito**, invito Send) | 6b244b91b4fc6995a7cbe026 | **bozza da approvare** |
+| 21/12 20:35 | Hafez (`reel-v2-semplice3.mp4`, 16,8 s, testi semplici, serie Ancient wisdom, apertura "Nobody on the shore understands the storm.") | 6b170b71bfc51c0582ee9d04 | pubblicato alle 20:35 |
+| 22/12 20:47 | Arthashastra (`reel-v2-serie.mp4`, 16,8 s, musica mito, testi semplici, serie Then & now) | 6b2016a89a0d4f4cee29fc3c | programmato (al 21/12) |
+| 23/12 20:30 | Machiavelli (`reel-v2-serie.mp4`, 16,8 s, musica europa, testi semplici, serie Ancient wisdom) | 6b2016c60a7a3b3299f4a787 | programmato (al 21/12) |
+| 24/12 20:56 | Olaus Magnus (`reel-v2-serie.mp4`, 14,4 s, musica sumer, testi semplici, serie Strange but true) | 6b2016db3cf0e436772f34cb | programmato (al 21/12) |
+| 25/12 20:31 | Robert May (`reel-v2-serie.mp4`, 14,4 s, musica europa, frase intera subito, invito Send, testi semplici, serie Then & now) | 6b244b91b4fc6995a7cbe026 | programmato (al 21/12) |
 
 - **05/12: Reel v2 adottato** (approvato dall'utente dopo le due prove): tutti i Reel in coda dal 07/12 al 18/12 convertiti alla versione breve (gancio, una frase evidenziata, colpo di scena, domanda + invito mirato). In Buffer cambiati solo video (`reel-v2-breve.mp4`, nome nuovo) e riga dell'invito della didascalia; stato (bozza), data, ora e hashtag invariati. I Reel lunghi originali di Cicerone e Ippocrate erano già stati cancellati dall'utente insieme ai post in errore. Dettagli: `claude/strategia-reel-historygram.md`, sezione 10.
 - 04/12 sera: **Reel v2 di prova** (richiesta dell'utente, copie, non sostituzioni): Cicerone 6b133d8f7dfe7571aa04aa9c (05/12 21:00) e Ippocrate 6b133d8feaa13026b61610e8 (06/12 21:00), in **bozza** con l'etichetta "prova Reel v2". I Reel attuali degli stessi giorni restano programmati: **non approvare la prova senza aver prima spostato in bozza il Reel attuale**, altrimenti escono entrambi. Dettagli in `claude/strategia-reel-historygram.md`, sezione 9.
 - 04/12: Reel di Esiodo (6b0fd26af9cba2d54a8a11f5) cancellato da Buffer su richiesta dell'utente; il video `reel-v2.mp4` resta nella cartella 010 (riutilizzabile).
 - 01/12 sera: il Reel di Saadi v2 (6b0edff492546ad156a1723b) è uscito per errore alle 22:44; l'utente lo ha cancellato da Instagram e ha duplicato il post. Le due bozze duplicate senza data (6b0f483e9e0adb4dceb98bea, 6b0f46c1b6fe6d9f77ccf47a) erano da cancellare (le cancella l'utente; da verificare se fatto).
 - **17/12/2026, spunti dal parere esterno di ChatGPT (approvati dall'utente: ganci corti, storie, invito Follow):** nuove copertine `slide-01-cover2.jpg` (ganci di max 7 parole, 104 px) per 028–032 nelle bozze Buffer; Reel con invito "Follow @dusty.folios for more forgotten pages." per 028 (`reel-v2-breve5.mp4`), 030 e 032 (`reel-v2-breve3.mp4`), stesso audio; storie del 20–24/12 in bozza (6b23a47155f1532d2309f6a7, 6b23a47c965f1ed12f216e20, 6b23a47d55f1532d2309f761, 6b23a47d965f1ed12f216e21, 6b23a47d965f1ed12f216e22).
-- **Scorta:** caroselli e Reel pronti fino al **24/12 sera** (017–026 in bozza dal 04/12, 027–028 dal 05/12, 029 dal 07/12, 030–032 dal 14/12); dal 25/12 non c'è niente.
+- **Scorta (al 21/12):** Reel pronti e programmati fino al **25/12 sera**; caroselli 031 e 033 programmati, 030 e 032 in bozza da non approvare. Dal 26/12 non c'è niente.
+- **21/12/2026, Reel 029–033 rifatti con le regole decise dopo il parere di Muse** (testi semplici, apertura con emozione o messaggio, serie nell'etichetta, domanda in didascalia, firma "Modern English: Dusty Folios"): schede `cfg_v2_0XXs.json` (Hafez `cfg_v2_029s2.json`), video caricati in Buffer al posto dei precedenti senza cambiare data e ora; copie in `bozze/reel-semplice/`.
 - **Da ricontrollare il giorno prima dell'uscita:** 018 (proposta di dazi USA), 019 (certificazione NOAA attesa a metà dicembre: se arriva, aggiornare slide 5 e didascalia), 020 (nessun nuovo rinvio dell'EUDR).
 - Rotazione rispettata: nessuna cultura consecutiva nei caroselli (per questo il 05/12 esce Cicerone e il 06/12 Ippocrate, dopo Esiodo del 04/12).
 
@@ -229,6 +260,7 @@ Reel 09–21/12 (il 09/12 alle 21:00, poi all'orario indicato; **formato v2 brev
 | 029 Hafez | 21/12 | Yalda la sera di lunedì 21/12/2026 (30 Azar 1405) | data confermata (verifica del 07/12); nessun controllo ulteriore necessario |
 
 ## Frequenza, orari e anticipo
+- **Dal 26/12/2026 (decisione dell'utente del 21/12): 3 caroselli a settimana** (proposta lunedì, mercoledì, venerdì) **e un Reel ogni giorno**, stessi intervalli di orario casuale. Nei giorni senza carosello il Reel non ha il primo commento che rimanda al carosello. Anticipato il 22 e il 24/12 (caroselli 030 e 032 lasciati in bozza).
 - **Dal 10/12/2026 (decisione dell'utente): 1 carosello al giorno a un orario casuale tra le 15:00 e le 16:00 + il Reel dello stesso post a un orario casuale tra le 20:30 e le 21:00** (Roma), perché l'attività sembri più umana.
   - Per ogni post si estrae un orario nuovo, con minuti e secondi casuali (per esempio con `random.SystemRandom()` di Python), diverso ogni giorno; mai orari tondi. Vale anche per i lotti futuri.
   - Buffer pubblica con qualche minuto di ritardo (4–11 finora): un Reel può uscire poco dopo le 21:00.
@@ -312,7 +344,13 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 - 10/12, richiesta dell'utente: **orari casuali** al posto di 16:00 e 21:00 (regola in "Frequenza, orari e anticipo"). Applicati in Buffer a tutti i 24 post in coda dal 10 al 21/12 senza cambiarne lo stato (10 programmati, 14 bozze).
 - 14/12, richiesta dell'utente "prepara altre 3 idee (3 caroselli e 3 reels) scegli tu i temi. uno vorrei parlasse della guerra": **030 Arthashastra (22/12), 031 Machiavelli, Arte della guerra (23/12, tema guerra), 032 Olaus Magnus, lupi mannari di Natale (24/12)**. Strumenti: `tools/lotto/posts_data3.py`, `gen_v3.py` (cartelle con orario reale, campo `music`), `gen_md3.py`, `buffer_ids3.json`. Verifica indipendente: nessun bloccante; corretti etichetta 030 ("C. 1ST–3RD C. AD"), didascalia del Reel 030, evidenziatore 031 senza "ma", tipografo 031 ("figli di Aldo", `slide-02-v2.jpg`), gancio del Reel 032, "beer or mead", tolto "lonely houses". Reel finali `reel-v2-breve2.mp4`. L'utente ha approvato tutto e il `bub_gb_` di Gand con PDM (regola precisata in fonti-historygram.md). 6 bozze datate e 3 Idee "Commento – …" create il 14/12 (Buffer aveva dato errori 500/503 per ~20 minuti). Nuovo host consentito: export-download.canva.com (download degli export Canva).
 
+- 17/12, spunti di ChatGPT come parere esterno: ganci di copertina corti, una storia al giorno, invito Follow/Send a giorni alterni (guida di stile 2.5; memoria `crescita-pagina`). 19/12: "frase intera subito" su tutti i Reel dal 20/12.
+- 21/12, analisi della pagina fatta da **Muse** (agente IA integrato in Instagram) e valutata da Claude (`analisi/valutazione-piano-agente-instagram.md`, dati per Reel in `analisi/reel-insights-2026-12-01_20.csv`). Decisioni dell'utente: inglese più semplice ma non banale, apertura con una persona o un'emozione (deve dire il messaggio, non l'usanza), meno parole per schermata, niente voce; tre serie "Ancient wisdom", "Then & now", "Strange but true"; domanda, posizione e parole chiave in didascalia; 3 caroselli a settimana; bio invariata; post fissati, evidenze, risposte ai commenti, lista collaborazioni. No o rimandati: formato lungo, chiusura fissa, test della lingua. Regole anticipate ai Reel 21–25/12 per avere un riscontro presto (campo `series` aggiunto a `reel_v2.py`). Guida di stile 2.6 e 2.7.
+
 ## Decisioni aperte
+- **Lotto dal 26/12** da preparare con le regole del 21/12 (`analisi/piano-adozione-dal-26-dicembre.md`).
+- **Confronto dei Reel 21–25/12** con la mediana 01–20/12 (dati da chiedere a Muse dopo il 25/12).
+- Lista di pagine affini per collaborazioni: attende l'elenco dell'utente; nessun messaggio senza il suo ok.
 - Test di visibilità **chiuso il 04/12**: si continua con Buffer (vedi "Strumento di pubblicazione"). Tempo di visione dei Reel (5–6 s su ~31 s): in prova il Reel v2 breve dal 05/12.
 - Proposte della verifica del 04/12: (1) contrasto e (2) sfarfallio del gancio **risolti** dal 04/12 con il nuovo look (Reel 017–026; i Reel già fatti restano come sono); (3) invito "Send this to…" ora mirato per ogni Reel (Reel v2, 05/12); ancora da decidere: (4) "Rome" nell'etichetta di Cicerone indica la civiltà, non il luogo di scrittura.
 - Punti minori della verifica del 02/12 non ancora corretti: tagli segnati con "…" invece di […] (005, 007, 015, 016); etichetta di 007 senza luogo; credito della slide 2 di 014 senza licenza; gancio di 009 che dà già la risposta; affermazione su Obama nel 006 con una sola fonte.
@@ -321,7 +359,6 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 - Durata dei Reel: dal 05/12 si confronta la tenuta dei Reel v2 (14,4 s) con quella dei Reel vecchi (17–23 %), leggendo le statistiche da Buffer il giorno dopo ogni uscita.
 - Musica per l'India: per ora "mito" (il generatore usa sempre la "mito"); una variante indiana non è mai stata chiesta.
 - **Catena di Reel** con "Link a reel" (a mano dall'app): da valutare quando ci saranno almeno una decina di Reel.
-- Preparare post e Reel dal 25/12 in poi (22–24/12 pronti: 030, 031, 032).
 - **Test del pubblico iraniano (richiesta dell'utente, 07/12):** nel Reel di Saadi (il più visto) molti like da nomi che sembrano iraniani; 029 Hafez (21/12, sera di Yalda) serve a vedere se si ripete. Dopo l'uscita: confrontare copertura, like e invii di 029 con Saadi (dati da Buffer) e chiedere all'utente di guardare i nomi dei like su Instagram (Buffer non li mostra).
 
 ## Problemi risolti (riepilogo, 29/11–04/12/2026)

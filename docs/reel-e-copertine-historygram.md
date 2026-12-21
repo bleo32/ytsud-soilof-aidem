@@ -1,6 +1,6 @@
 # Historygram – manuale tecnico di copertine, Reel e musiche
 
-Aggiornato il 12/12/2026: **regola di rotazione delle musiche**, **melodie antiche vere "Sumer" e "Seicilo"** e **nuova musica "Europa"** (sezione 3.1). L'11/12: regole di licenza delle musiche, musica "Persia" e piano delle nuove tracce (sezione 3). Il 05/12: **generatore dei Reel v2** (`reel_v2.py`, formato breve da 14,4 s, sezione 2bis), in uso per tutti i Reel dal 05/12. Prima (04/12): inquadrature per riga `line_cams`, coordinate dal profilo d'inchiostro, scansioni allungate, nuovo look. Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
+Aggiornato il 21/12/2026: campo **`series`** della scheda v2 (sezione 2bis). Il 12/12/2026: **regola di rotazione delle musiche**, **melodie antiche vere "Sumer" e "Seicilo"** e **nuova musica "Europa"** (sezione 3.1). L'11/12: regole di licenza delle musiche, musica "Persia" e piano delle nuove tracce (sezione 3). Il 05/12: **generatore dei Reel v2** (`reel_v2.py`, formato breve da 14,4 s, sezione 2bis), in uso per tutti i Reel dal 05/12. Prima (04/12): inquadrature per riga `line_cams`, coordinate dal profilo d'inchiostro, scansioni allungate, nuovo look. Le regole editoriali (cosa scrivere, lunghezze, tono) sono nella guida di stile, sezioni 11 e 12. Qui c'è il **come si fa**, per ripartire da una sessione nuova senza rifare prove.
 
 ## 0. Preparazione in una sessione nuova
 1. Aggiungere il repository: `add_repo` bleo32/ytsud-soilof-aidem (accesso "push"), poi `git clone --depth 1 https://github.com/bleo32/ytsud-soilof-aidem /home/claude/ytsud-soilof-aidem` (timeout lungo: il repository pesa).
@@ -24,6 +24,7 @@ Aggiornato il 12/12/2026: **regola di rotazione delle musiche**, **melodie antic
 - **Come trovare le coordinate**: vedi sezione 2.4 (profilo d'inchiostro). La lettura a occhio su un'immagine con griglia sbaglia anche di 70 px.
 
 ## 2bis. Reel v2 (formato in uso dal 05/12/2026)
+- **Campo `series` (dal 21/12/2026):** nome della serie ("Ancient wisdom", "Then & now", "Strange but true"); il generatore lo scrive in maiuscolo e in oro dentro la pillola bordeaux, prima dell'etichetta, separato da "  ·  ". Controllare che serie + etichetta stiano entro la larghezza (accorciare l'etichetta se serve, come per l'Arthashastra).
 - Script: `tools/reel/reel_v2.py` (usa `reel_engine.py` per font, musica e funzioni di base, che resta invariato per i Reel vecchi).
   `cd /home/claude/ytsud-soilof-aidem/tools/reel && python3 reel_v2.py cfg_v2_<nome>.json /home/claude/out/<nome>` → `<nome>.mp4` (finale), `<nome>.wav`, `<nome>-video.mp4`. Circa 5–6 minuti per una coppia di Reel in parallelo (al massimo 2, in primo piano).
 - **Scaletta** (100 BPM, 1 battuta = 2,4 s): gancio 1 battuta → un blocco di 2 battute per ogni frase (`blocks`) → colpo di scena 1 battuta (`twist_bars` per cambiarla) → domanda + invito 2 battute. Breve = 1 frase, **14,4 s**; media = 2 frasi, 19,2 s.

@@ -83,3 +83,10 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 
 ## Frase intera subito (19/12/2026)
 - `reel-v2-breve3.mp4` (scheda `tools/reel/cfg_v2_031r.json`): frase intera subito (`"reveal": "all"`), stesso invito, musica e durata; sostituito in Buffer il 19/12 (stato, data e ora invariati).
+
+## Testi semplici e serie (21/12/2026)
+Regole decise dall'utente dopo il parere di Muse, l'agente IA di Instagram (guida di stile 2.7, sezione 12).
+- Reel finale: `reel-v2-serie.mp4` (scheda `tools/reel/cfg_v2_031s.json`), serie **Ancient wisdom** in oro nell'etichetta. Sostituisce i video precedenti in Buffer, stessa data e ora.
+- Didascalia del Reel aggiornata in Buffer: prima riga "Rich, but unarmed? Machiavelli had bad news for you.", domanda per i commenti in inglese e in italiano, "· Ancient wisdom" in fondo alla riga 📜, firma "✍️ Modern English: Dusty Folios". Il testo valido è quello in Buffer.
+- Stato al 21/12 sera: carosello programmato il 23/12 alle 15:56, Reel alle 20:30.
+

@@ -160,3 +160,8 @@ Tempi: il Reel di Cicerone esce domani (05/12) alle 21:00. Se la proposta è app
 - Buffer: cambiati solo video (anteprima a 1 s) e riga dell'invito, con data, ora e hashtag invariati. Stato letto il 05/12: l'utente ha approvato i Reel del 07, 08 e 09/12 (programmati); quelli dal 10 al 18/12 sono bozze.
 - Da fare: dopo ogni uscita, leggere da Buffer il tempo medio di visione e confrontare la tenuta (tempo medio / durata) con i Reel vecchi (17–23 %).
 
+
+## 11. Dati di Muse e Reel semplici (21/12/2026)
+- Dati per Reel 01–20/12 letti da **Muse**, l'agente IA integrato in Instagram (vede metriche che Buffer non mostra): visione mediana **4 s**, quota mediana di spettatori oltre i 3 s **31,5 %**; senza Saadi la quota oltre i 3 s ha correlazione 0,59 con le views, quindi è l'indicatore da seguire. Follow solo da Saadi, fuchi/avvocati e Giovenale. File: `analisi/reel-insights-2026-12-01_20.csv`; valutazione: `analisi/valutazione-piano-agente-instagram.md`.
+- Rimedio deciso dall'utente: testi semplici, apertura con l'emozione o il messaggio, meno parole per schermata, serie nell'etichetta, domanda in didascalia, niente voce (guida di stile 2.7, sezioni 3, 9 e 12).
+- **Test:** applicato ai Reel 21–25/12 (Hafez, Arthashastra, Machiavelli, Olaus Magnus, Robert May). Dopo il 25/12 chiedere a Muse gli stessi dati e confrontarli con la mediana 01–20/12 (oltre 3 s 31,5 %, visione 4 s, circa 106 views). Cinque Reel sono pochi: il confronto indica una direzione, non una prova.

@@ -83,3 +83,10 @@ Primo commento (da pubblicare a mano subito dopo l'uscita del Reel):
 
 ## Frase intera subito (19/12/2026)
 - `reel-v2-breve4.mp4` (scheda `tools/reel/cfg_v2_030r.json`): frase intera subito (`"reveal": "all"`), stesso invito, musica e durata; sostituito in Buffer il 19/12 (stato, data e ora invariati).
+
+## Testi semplici e serie (21/12/2026)
+Regole decise dall'utente dopo il parere di Muse, l'agente IA di Instagram (guida di stile 2.7, sezione 12).
+- Reel finale: `reel-v2-serie.mp4` (scheda `tools/reel/cfg_v2_030s.json`), serie **Then & now** in oro nell'etichetta. Sostituisce i video precedenti in Buffer, stessa data e ora.
+- Didascalia del Reel aggiornata in Buffer: prima riga "Put honey on your tongue. Try not to taste it.", domanda per i commenti in inglese e in italiano, "· Then & now" in fondo alla riga 📜, firma "✍️ Modern English: Dusty Folios". Il testo valido è quello in Buffer.
+- Stato al 21/12 sera: Reel programmato il 22/12 alle 20:47; **carosello in bozza, da non approvare** (anticipo dei 3 caroselli a settimana): niente primo commento che rimanda al carosello.
+
