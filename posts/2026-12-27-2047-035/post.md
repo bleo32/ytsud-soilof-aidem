@@ -32,7 +32,7 @@
 - Frase: Call another man a fox: pay 3 gold coins. Call him a hare: pay 6.
 - Colpo di scena: Call him an informer without proof: pay 15. Same as cutting off his ear. (fatto verificato)
 - Domanda: Which insult should cost the most today? / Invito: Send this to someone who loves a good insult.
-- Buffer: (da creare)
+- Buffer: 6b29a226365ff2272542ac8b
 
 Didascalia:
 
@@ -52,7 +52,7 @@ Quale insulto dovrebbe costare di più oggi?
 
 #lexsalica #saliclaw #franks #insults #medievalhistory
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b29a229576766746cb41469):
 
 > 📜 The full passage: “Call another man a fox: pay 3 gold coins. Call him a hare: pay 6.”
 > —
@@ -64,4 +64,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b29a226de49ca2bc5fb3633

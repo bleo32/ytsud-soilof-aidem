@@ -30,7 +30,7 @@
 - Frase: If a cat dies naturally, everyone in the house shaves their eyebrows.
 - Colpo di scena: And if a dog dies? They shave their whole body and their head. (frase del libro, evidenziata)
 - Domanda: What would you do for the pet you loved most? / Invito: Send this to a cat person.
-- Buffer: (da creare)
+- Buffer: 6b29a228ea0c81de375a8913
 
 Didascalia:
 
@@ -50,7 +50,7 @@ Che cosa faresti per l'animale che hai amato di più?
 
 #herodotus #egyptiancats #ancientegypt #catlovers #historyfacts
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b29a229576766746cb4146b):
 
 > 📜 The full passage: “When a cat dies a natural death in a house, everyone who lives there shaves off their eyebrows, and only those. When a dog dies, they shave their whole body and head.”
 > —
@@ -62,4 +62,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b29a227365ff2272542ac8f

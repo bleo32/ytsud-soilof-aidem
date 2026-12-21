@@ -30,7 +30,7 @@
 - Frase: I saw a man who had no feet. I thanked God for what I had.
 - Colpo di scena: Often called an “Indian proverb”. It is Persian, from 1258. (fatto verificato)
 - Domanda: What do you have today that you forget to be thankful for? / Invito: Follow @dusty.folios for more forgotten pages.
-- Buffer: (da creare)
+- Buffer: 6b29a1e9bbee64b456509d89
 
 Didascalia:
 
@@ -50,7 +50,7 @@ Che cosa hai oggi, di cui ti dimentichi di essere grato?
 
 #saadi #gulistan #persianliterature #gratitude #ancientwisdom
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b29a229f91e27f2f3c3ead5):
 
 > 📜 The full passage: “I never complained about my fate […], except once: my feet were bare, and I could not afford shoes. I walked into the mosque of Kufa with a heavy heart. There I saw a man who had no feet. I thanked God for what I had, and was patient about my missing shoes.”
 > —
@@ -62,4 +62,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b29a1e8bbee64b456509d88

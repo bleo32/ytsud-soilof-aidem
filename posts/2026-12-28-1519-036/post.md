@@ -33,7 +33,7 @@
 4. Contesto: Marcus Aurelius ruled Rome from 161 to 180 AD. He wrote these notes in Greek, partly in army camps near the Danube, and probably never meant to publish them. They were first printed almost 1,400 years later.
 5. then & now: A 2025 study looked at 3 million nights of sleep, recorded by an app. More than half ended with the snooze button. Marcus had no snooze button. He had the same argument with himself.
 6. What gets you out of bed on a cold Monday?
-- Buffer: (da creare)
+- Buffer: 6b29a226de49ca2bc5fb3635
 
 Didascalia:
 
@@ -67,7 +67,7 @@ Testi alternativi:
 - Frase: “Was I made to lie under the blankets and keep warm?”
 - Colpo di scena: He wrote this only to himself, in a private notebook. (fatto verificato)
 - Domanda: What gets you out of bed on a cold Monday? / Invito: Follow @dusty.folios for more forgotten pages.
-- Buffer: (da creare)
+- Buffer: 6b29a227715798936f7f2dd1
 
 Didascalia:
 
@@ -87,7 +87,7 @@ Che cosa ti fa alzare dal letto in un lunedì freddo?
 
 #marcusaurelius #meditations #romanempire #mondaymotivation #oldbooks
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b29a229f91e27f2f3c3ead7):
 
 > 📜 Full translation, context and sources: see the Marcus Aurelius carousel on @dusty.folios
 > —
@@ -95,4 +95,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b29a227715798936f7f2dce

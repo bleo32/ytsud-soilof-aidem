@@ -31,7 +31,7 @@
 - Frase: They say raw cabbage, eaten before a meal, keeps you from getting drunk.
 - Colpo di scena: Cato, a Roman, gave the same advice 1,700 years earlier. (fatto verificato)
 - Domanda: What's your secret hangover cure? / Invito: Send this to someone going out tonight.
-- Buffer: (da creare)
+- Buffer: 6b29a23f715798936f7f3cbc
 
 Didascalia:
 
@@ -51,7 +51,7 @@ Qual è il tuo rimedio segreto contro i postumi?
 
 #johngerard #herball #tudorengland #newyearseve #weirdhistory
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b29a22aa1f1ad1fbbeadf2a):
 
 > 📜 The full passage: “They say that raw cabbage, eaten before a meal, keeps a man from getting drunk. The reason? Cabbage and the grapevine are natural enemies.”
 > —
@@ -63,4 +63,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b29a229365ff2272542ac92

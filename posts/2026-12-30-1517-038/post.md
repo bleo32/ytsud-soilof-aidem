@@ -34,7 +34,7 @@
 4. Contesto: In between, the same chapter says: people often ruin things when they are about to succeed. Tradition names Laozi as the author. The oldest known copies, on bamboo strips found in a tomb, date from around 300 BC.
 5. then & now: In a Swedish study, about 1,000 people made New Year's resolutions. A year later, 55% of those who answered said they had kept them. “Start doing this” worked better than “stop doing that”: 59% against 47%.
 6. What did you almost finish this year?
-- Buffer: (da creare)
+- Buffer: 6b29a228715798936f7f2dd2
 
 Didascalia:
 
@@ -68,7 +68,7 @@ Testi alternativi:
 - Frase: A journey of a thousand miles begins under your feet.
 - Colpo di scena: Be as careful at the end as at the start, and nothing will fail. (frase del libro, evidenziata)
 - Domanda: What did you almost finish this year? / Invito: Follow @dusty.folios for more forgotten pages.
-- Buffer: (da creare)
+- Buffer: 6b29a23edf84f6ddc5e6d865
 
 Didascalia:
 
@@ -88,7 +88,7 @@ Che cosa hai quasi finito quest'anno?
 
 #laozi #taoteching #chinesephilosophy #newyear #ancientwisdom
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b29a22ab6da03bac2dafb5a):
 
 > 📜 Full translation, context and sources: see the Laozi carousel on @dusty.folios
 > —
@@ -96,4 +96,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b29a228df84f6ddc5e6c6cc
