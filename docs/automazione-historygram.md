@@ -28,7 +28,7 @@ Aggiornato il **21/12/2026** (nuovo punto della situazione qui sotto: consigli d
 | 30/12 | 038 Laozi 64 | Ancient wisdom | 15:17 | 17:09 | 20:39 (cina) |
 | 31/12 | 039 Gerard, cavolo | Strange but true | – | 17:39 | 20:51 (europa) |
 
-- Buffer è pieno (10 programmati su 10 al 21/12 sera): approvare i giorni man mano che si liberano i posti. Primi commenti nelle Idee di Buffer ("Commento – …").
+- Buffer è pieno (10 programmati su 10 al 21/12 sera): approvare un giorno alla volta, dopo il Reel della sera: 22→26, 23→27, 24→28, 25→29, 26→30, 27→31. Primi commenti nelle Idee di Buffer ("Commento – …").
 - **La scorta finisce il 31/12.** Dal 01/01 non c'è niente di pronto.
 
 **Cosa abbiamo deciso il 21/12** (dettagli: `analisi/valutazione-piano-agente-instagram.md` e `analisi/piano-adozione-dal-26-dicembre.md`)
