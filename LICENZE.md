@@ -54,6 +54,7 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 037 | 29/12/2026 (Reel 20:53) | Erodoto, trad. latina di Valla, Venezia c. 1498–1500 – archive.org `A336163`, immagine 75 | Universidad de Sevilla | Public Domain Mark 1.0 |
 | 038 | 30/12/2026 15:17 | San zi yin yi, stampa Ming a due colori di Min Qiji – loc.gov/item/2012402158, Volume 1, immagine 16 | Library of Congress (World Digital Library) | "Unaware of any copyright or other restrictions… free to use and reuse" |
 | 039 | 31/12/2026 (Reel 20:51) | Gerard, The Herball, Londra 1597, p. 249 – archive.org `b30330944_0002`, immagine 279 | Wellcome Collection | Public Domain Mark 1.0 |
+| 040 | 22/12/2026 (Reel 20:47) | Rumi, Masnavi, manoscritto persiano 1498 – loc.gov/item/2016397707, immagine 404 | Library of Congress (Persian Language Manuscript Project) | "Public domain or no known copyright restrictions… free to use and reuse" |
 
 ## Fonti scartate per licenza
 - Duke University, Regimen sanitatis 1500 (`regimensanitatis00arna`): licenza non indicata e politica del sito "uso non commerciale" → scartata.

@@ -1,0 +1,88 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2026-12-22-2047-040/source-page.jpg",
+ "label": "RUMI · 13TH CENTURY",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "persia",
+ "hook": [
+  "They all touched",
+  "the truth.",
+  "Nobody saw it."
+ ],
+ "rtl": true,
+ "radius": 26,
+ "camera": "auto",
+ "wide": [
+  1150,
+  1950,
+  3300
+ ],
+ "mid": [
+  1000,
+  1800,
+  2700
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1000,
+     1342,
+     1570,
+     1500
+    ],
+    [
+     305,
+     1346,
+     885,
+     1500
+    ]
+   ],
+   "cam0": [
+    938,
+    1770,
+    2500
+   ],
+   "cam1": [
+    938,
+    1770,
+    2450
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "An elephant stands",
+    "in a dark house.",
+    "Everyone touches",
+    "one part."
+   ],
+   "group": null,
+   "bars": 2
+  },
+  {
+   "text": [
+    "“A water pipe!”",
+    "“No, a fan!”",
+    "“No, a pillar!”"
+   ],
+   "group": null,
+   "bars": 1
+  }
+ ],
+ "twist": [
+  "If each of them had",
+  "held a candle, their words",
+  "would no longer disagree."
+ ],
+ "twist_group": 0,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "question": [
+  "Who do you",
+  "always argue with?"
+ ],
+ "cta": "Send this to the person you always argue with."
+}

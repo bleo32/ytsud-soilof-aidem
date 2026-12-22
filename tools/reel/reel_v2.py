@@ -11,6 +11,7 @@ Campi della scheda (oltre a scan, label, wide, mid, groups come nelle schede nor
   reveal: "all"            facoltativo: frase intera subito invece che parola per parola (test dal 25/12/2026)
   vertical: true           facoltativo: scrittura in colonne (cinese, giapponese): l'evidenziatore scende dall'alto in basso
   hook_bars: n, blocks[].bars: n   facoltativi: battute del gancio e di ogni frase (Reel narrativo, prova del 19/12/2026)
+  mid_cta: "Follow ..."    facoltativo: invito a seguire a metà Reel, in crema sotto il colpo di scena (dal 22/12/2026, 040 Rumi)
   q_bars: 1                facoltativo: domanda + invito in 1 battuta invece di 2 (Reel da 12 s, test dal 20/12/2026)
 """
 import sys, json, subprocess, numpy as np
@@ -195,7 +196,9 @@ def render(cfg, T, dur, out):
     hs = cfg.get('hook_size', 100)
     L_title, _ = text_layer(stack(cfg['hook'], 1100, hs, 500))
     L_blocks = [text_layer(stack(b['text'], 1080, LINE_SZ, 500)) for b in cfg['blocks']]
-    L_twist, _ = text_layer(stack(cfg['twist'], 1100, TWIST_SZ, 500, GOLD))
+    tl = stack(cfg['twist'], 1100, TWIST_SZ, 500, GOLD)
+    if cfg.get('mid_cta'): tl = tl + [(cfg['mid_cta'], 1100 + len(cfg['twist']) * int(TWIST_SZ * 1.2) + 36, CTA_SZ, 500, CREAM)]
+    L_twist, _ = text_layer(tl)
     qi = stack(cfg['question'], 1060, Q_SZ, 500); yq = 1060 + len(cfg['question']) * int(Q_SZ * 1.2) + 36
     L_q, _ = text_layer(qi + [(cfg['cta'], yq, CTA_SZ, 500, GOLD)])
     # comparsa parola per parola: legata alla passata dell'evidenziatore (o, senza riga sulla pagina, a 3 parole al secondo)
