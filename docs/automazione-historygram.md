@@ -29,7 +29,18 @@ Aggiornato il **21/12/2026** (nuovo punto della situazione qui sotto: consigli d
 | 31/12 | 039 Gerard, cavolo | Strange but true | – | 17:39 | 20:51 (europa) |
 
 - Buffer è pieno (10 programmati su 10 al 21/12 sera): approvare un giorno alla volta, dopo il Reel della sera: 22→26, 23→27, 24→28, 25→29, 26→30, 27→31. Primi commenti nelle Idee di Buffer ("Commento – …").
-- **La scorta finisce il 31/12.** Dal 01/01 non c'è niente di pronto.
+- **Lotto 02–05/01/2027 (041–044) prodotto il 22/12 sera, 9 bozze datate in Buffer (4 Reel, 4 storie, 1 carosello), da leggere e approvare dall'utente** (testi non ancora letti da lui):
+
+| Giorno | Post | Serie | Carosello | Storia | Reel |
+|---|---|---|---|---|---|
+| 01/01 | 030 Arthashastra (spostato dal 22/12, sostituito da Rumi 040) | Then & now | – | – | 20:41 (già in bozza) |
+| 02/01 | 041 Natale di venerdì, Book of Knowledge 1668 | Strange but true | – | 17:41 | 20:43 (sumer) |
+| 03/01 | 042 Su Shi, stessa luna | Ancient wisdom | – | 18:09 | 20:37 (cina) |
+| 04/01 | 043 Gerard, borragine | Strange but true | 15:27 | 17:53 | 20:49 (europa) |
+| 05/01 | 044 Khayyam, «Vieni, amico» | Ancient wisdom | – | 17:21 | 20:35 (persia) |
+
+- Id Buffer: `tools/lotto/buffer_ids6.json`; testi e fonti: `tools/lotto/posts_data6.py`. Approvazione dopo il Reel della sera: 28→01/01, 29→02, 30→03, 31→04, 01/01→05.
+- **La scorta finisce il 05/01.** Dal 06/01 non c'è niente di pronto.
 
 **Cosa abbiamo deciso il 21/12** (dettagli: `analisi/valutazione-piano-agente-instagram.md` e `analisi/piano-adozione-dal-26-dicembre.md`)
 - Reel con **inglese più semplice** ma non banale, **apertura che dice l'emozione o il messaggio** (una persona o un'emozione, non l'usanza o il contesto), meno parole per schermata, niente "[…]" iniziali, firma "Modern English: Dusty Folios". Niente voce per ora. Guida di stile 2.7, sez. 12.
@@ -40,7 +51,7 @@ Aggiornato il **21/12/2026** (nuovo punto della situazione qui sotto: consigli d
 - Non adottati o rimandati: formato lungo, chiusura fissa, test della lingua. Trial reel non disponibili (servono almeno 200 follower).
 
 **Cosa c'è da fare**
-1. **Utente:** guardare e approvare le bozze 26–31/12 in Buffer. Poi, con Claude, il lotto dal 01/01 (stesso metodo: prima i testi, poi la produzione dopo il via).
+1. **Utente:** guardare e approvare le bozze 26–31/12 e 01–05/01 in Buffer. Poi, con Claude, il lotto dal 06/01 (stesso metodo: prima i testi, poi la produzione dopo il via).
 2. **Dopo il 25/12, utente:** chiedere a Muse i dati dei Reel 21–25/12 (quota oltre i 3 s, tempo medio, views, follow, salvataggi). Claude li confronta con la mediana 01–20/12: oltre 3 s 31,5 %, visione 4 s, circa 106 views.
 3. Lettura del test Follow/Send (Reel 20–24/12) verso il 03/01.
 
@@ -248,7 +259,7 @@ Reel 09–21/12 (il 09/12 alle 21:00, poi all'orario indicato; **formato v2 brev
 - 04/12: Reel di Esiodo (6b0fd26af9cba2d54a8a11f5) cancellato da Buffer su richiesta dell'utente; il video `reel-v2.mp4` resta nella cartella 010 (riutilizzabile).
 - 01/12 sera: il Reel di Saadi v2 (6b0edff492546ad156a1723b) è uscito per errore alle 22:44; l'utente lo ha cancellato da Instagram e ha duplicato il post. Le due bozze duplicate senza data (6b0f483e9e0adb4dceb98bea, 6b0f46c1b6fe6d9f77ccf47a) erano da cancellare (le cancella l'utente; da verificare se fatto).
 - **17/12/2026, spunti dal parere esterno di ChatGPT (approvati dall'utente: ganci corti, storie, invito Follow):** nuove copertine `slide-01-cover2.jpg` (ganci di max 7 parole, 104 px) per 028–032 nelle bozze Buffer; Reel con invito "Follow @dusty.folios for more forgotten pages." per 028 (`reel-v2-breve5.mp4`), 030 e 032 (`reel-v2-breve3.mp4`), stesso audio; storie del 20–24/12 in bozza (6b23a47155f1532d2309f6a7, 6b23a47c965f1ed12f216e20, 6b23a47d55f1532d2309f761, 6b23a47d965f1ed12f216e21, 6b23a47d965f1ed12f216e22).
-- **Scorta (al 21/12):** Reel pronti e programmati fino al **25/12 sera**; caroselli 031 e 033 programmati, 030 e 032 in bozza da non approvare. 26–31/12: 6 Reel, 6 storie e 2 caroselli in bozza da approvare. Dal 01/01 non c'è niente.
+- **Scorta (al 21/12):** Reel pronti e programmati fino al **25/12 sera**; caroselli 031 e 033 programmati, 030 e 032 in bozza da non approvare. 26–31/12: 6 Reel, 6 storie e 2 caroselli in bozza da approvare. 01–05/01: 5 Reel, 4 storie e 1 carosello in bozza (22/12). Dal 06/01 non c'è niente.
 - **21/12/2026, Reel 029–033 rifatti con le regole decise dopo il parere di Muse** (testi semplici, apertura con emozione o messaggio, serie nell'etichetta, domanda in didascalia, firma "Modern English: Dusty Folios"): schede `cfg_v2_0XXs.json` (Hafez `cfg_v2_029s2.json`), video caricati in Buffer al posto dei precedenti senza cambiare data e ora; copie in `bozze/reel-semplice/`.
 - **Da ricontrollare il giorno prima dell'uscita:** 018 (proposta di dazi USA), 019 (certificazione NOAA attesa a metà dicembre: se arriva, aggiornare slide 5 e didascalia), 020 (nessun nuovo rinvio dell'EUDR).
 - Rotazione rispettata: nessuna cultura consecutiva nei caroselli (per questo il 05/12 esce Cicerone e il 06/12 Ippocrate, dopo Esiodo del 04/12).
@@ -368,6 +379,7 @@ Nessun apprendimento automatico: ogni esecuzione legge solo i documenti del prog
 - 21/12, analisi della pagina fatta da **Muse** (agente IA integrato in Instagram) e valutata da Claude (`analisi/valutazione-piano-agente-instagram.md`, dati per Reel in `analisi/reel-insights-2026-12-01_20.csv`). Decisioni dell'utente: inglese più semplice ma non banale, apertura con una persona o un'emozione (deve dire il messaggio, non l'usanza), meno parole per schermata, niente voce; tre serie "Ancient wisdom", "Then & now", "Strange but true"; domanda, posizione e parole chiave in didascalia; 3 caroselli a settimana; bio invariata; post fissati, evidenze, risposte ai commenti, lista collaborazioni. No o rimandati: formato lungo, chiusura fissa, test della lingua. Regole anticipate ai Reel 21–25/12 per avere un riscontro presto (campo `series` aggiunto a `reel_v2.py`). Guida di stile 2.6 e 2.7.
 
 ## Decisioni aperte
+- **Lotto 02–05/01/2027** in bozza dal 22/12, attende lettura e approvazione dell'utente (anteprime in `lotto-02-05-gennaio/`).
 - **Lotto 26–31/12** in bozza, attende l'approvazione dell'utente (materiale in `lotto-26-31-dicembre/`).
 - **Confronto dei Reel 21–25/12** con la mediana 01–20/12 (dati da chiedere a Muse dopo il 25/12).
 - Lista di pagine affini per collaborazioni: attende l'elenco dell'utente; nessun messaggio senza il suo ok.

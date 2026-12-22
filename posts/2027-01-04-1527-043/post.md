@@ -32,7 +32,7 @@
 4. Contesto: John Gerard was a London barber-surgeon who loved his garden. His huge Herball came out in 1597. On this page he also quotes an old Latin verse about the plant: “I, Borage, always bring joy.” In his English version, joy becomes courage.
 5. today we know: Italian cooks still put borage in ravioli. But its leaves contain small amounts of alkaloids that can harm the liver, and we found no proof that it cures sadness. This is history, not medical advice.
 6. What cheers you up on a grey Monday?
-- Buffer: (da creare)
+- Buffer: 6b2ae7d2a30292cd83212173
 
 Didascalia:
 
@@ -66,7 +66,7 @@ Testi alternativi:
 - Frase: “Borage in wine makes men and women glad, and drives away all sadness.”
 - Colpo di scena: An old verse says: “I, Borage, always bring courage.” (frase del libro, evidenziata)
 - Domanda: What cheers you up on a grey Monday? / Invito: Send this to someone back at work today.
-- Buffer: (da creare)
+- Buffer: 6b2ae7c4a30292cd83211fc6
 
 Didascalia:
 
@@ -86,7 +86,7 @@ Che cosa ti tira su in un lunedì grigio?
 
 #johngerard #borage #elizabethanengland #mondayblues #historyfacts
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b2ae7c6244e7247945a8eb2):
 
 > 📜 Full translation, context and sources: see the borage carousel on @dusty.folios
 > —
@@ -94,4 +94,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b2ae7c5a30292cd83211fc8

@@ -31,7 +31,7 @@
 - Frase: People know sorrow and joy, parting and reunion.
 - Colpo di scena: I only wish us long life, to share this moon a thousand miles apart. (frase del libro, evidenziata)
 - Domanda: Who are you missing tonight? / Invito: Send this to someone far from home.
-- Buffer: (da creare)
+- Buffer: 6b2ae7c3a7f3c1758590c2b5
 
 Didascalia:
 
@@ -51,7 +51,7 @@ Chi ti manca stasera?
 
 #sudongpo #chinesepoetry #songdynasty #longdistance #oldbooks
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b2ae7c6e617acf9dd9968fe):
 
 > 📜 The full passage: “People know sorrow and joy, parting and reunion. The moon is dim or bright, full or broken. It has never been perfect. I only wish us long life, to share this moon a thousand miles apart.”
 > —
@@ -63,4 +63,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b2ae7c4a30292cd83211fc5

@@ -31,7 +31,7 @@
 - Frase: Let us not grieve over tomorrow. This one moment of life is a gift.
 - Colpo di scena: Khayyam, they say. He also helped fix Persia's calendar, in 1079. (fatto verificato)
 - Domanda: What are you worrying about tonight? / Invito: Send this to a friend who worries too much.
-- Buffer: (da creare)
+- Buffer: 6b2ae7c50e2d6912eca827f1
 
 Didascalia:
 
@@ -51,7 +51,7 @@ Che cosa ti preoccupa stasera?
 
 #omarkhayyam #rubaiyat #persianpoetry #overthinking #manuscripts
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b2ae7c6f46f4aab4995044c):
 
 > 📜 The full passage: “Come, friend, let us not grieve over tomorrow. Let us count this one moment of life as a gift. Tomorrow, when we leave this old house, we will be equal to those who left seven thousand years ago.”
 > —
@@ -63,4 +63,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b2ae7c5955a94e58bf2c8e7

@@ -32,7 +32,7 @@
 - Frase: “A marvelous winter, a good, windy spring, a dry summer.”
 - Colpo di scena: Start a piece of work on a Friday, and it will go well. (frase del libro, evidenziata)
 - Domanda: What will you start next Friday? / Invito: Send this to someone with big plans for 2027.
-- Buffer: (da creare)
+- Buffer: 6b2ae7c3a30292cd83211f5a
 
 Didascalia:
 
@@ -52,7 +52,7 @@ Che cosa comincerai venerdì prossimo?
 
 #almanac #bookofknowledge #17thcentury #newyear2027 #weirdhistory
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b2ae7c58de0f9bf0bdac779):
 
 > 📜 The full passage: “If Christmas falls on a Friday, the winter will be marvelous, the spring windy and good, the summer dry, the grape harvest rich. There will be trouble in the air. Sheep and bees will die, and oats will be expensive. Start a piece of work on any Friday, and it will go well.”
 > —
@@ -64,4 +64,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b2ae7c30e2d6912eca82717
