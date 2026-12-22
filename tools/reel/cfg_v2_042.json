@@ -1,0 +1,91 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-03-2037-042/source-page.jpg",
+ "label": "SU SHI · CHINA · 1076",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "cina",
+ "hook": [
+  "Far apart.",
+  "Under the",
+  "same moon."
+ ],
+ "camera": "auto",
+ "vertical": true,
+ "radius": 30,
+ "twist_group": 1,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  1000,
+  3350,
+  3700
+ ],
+ "mid": [
+  900,
+  3330,
+  3500
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     310,
+     2470,
+     480,
+     3345
+    ]
+   ],
+   "cam0": [
+    700,
+    3370,
+    3500
+   ],
+   "cam1": [
+    700,
+    3370,
+    3450
+   ]
+  },
+  {
+   "lines": [
+    [
+     108,
+     2185,
+     282,
+     3494
+    ]
+   ],
+   "cam0": [
+    700,
+    2900,
+    3500
+   ],
+   "cam1": [
+    700,
+    2900,
+    3450
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "People know sorrow",
+    "and joy, parting",
+    "and reunion."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "I only wish us long life,",
+  "to share this moon",
+  "a thousand miles apart."
+ ],
+ "question": [
+  "Who are you",
+  "missing tonight?"
+ ],
+ "cta": "Send this to someone far from home."
+}

@@ -1,0 +1,101 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-02-2043-041/source-page.jpg",
+ "label": "BOOK OF KNOWLEDGE · 1668",
+ "series": "Strange but true",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "sumer",
+ "hook": [
+  "Christmas fell",
+  "on a Friday.",
+  "Here is your 2027."
+ ],
+ "camera": "auto",
+ "twist_group": 1,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  930,
+  2050,
+  2900
+ ],
+ "mid": [
+  930,
+  2100,
+  2700
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     848,
+     1729,
+     1618,
+     1803
+    ],
+    [
+     238,
+     1809,
+     1440,
+     1888
+    ]
+   ],
+   "cam0": [
+    930,
+    2130,
+    2600
+   ],
+   "cam1": [
+    930,
+    2130,
+    2550
+   ]
+  },
+  {
+   "lines": [
+    [
+     1226,
+     1964,
+     1616,
+     2038
+    ],
+    [
+     168,
+     2043,
+     1264,
+     2118
+    ]
+   ],
+   "cam0": [
+    930,
+    2350,
+    2600
+   ],
+   "cam1": [
+    930,
+    2350,
+    2550
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“A marvelous winter,",
+    "a good, windy spring,",
+    "a dry summer.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "Start a piece of work",
+  "on a Friday,",
+  "and it will go well."
+ ],
+ "question": [
+  "What will you start",
+  "next Friday?"
+ ],
+ "cta": "Send this to someone with big plans for 2027."
+}

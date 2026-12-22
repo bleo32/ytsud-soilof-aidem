@@ -1,0 +1,75 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-05-2035-044/source-page.jpg",
+ "label": "OMAR KHAYYAM · PERSIA",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "persia",
+ "hook": [
+  "Come, friend.",
+  "Forget tomorrow."
+ ],
+ "rtl": true,
+ "radius": 26,
+ "camera": "auto",
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  1120,
+  2690,
+  2900
+ ],
+ "mid": [
+  1120,
+  2650,
+  2600
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1188,
+     2243,
+     1808,
+     2346
+    ],
+    [
+     438,
+     2236,
+     1044,
+     2342
+    ]
+   ],
+   "cam0": [
+    1123,
+    2640,
+    2600
+   ],
+   "cam1": [
+    1123,
+    2640,
+    2550
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "Let us not grieve",
+    "over tomorrow. This one",
+    "moment of life is a gift."
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "Khayyam, they say.",
+  "He also helped fix Persia's",
+  "calendar, in 1079."
+ ],
+ "question": [
+  "What are you worrying",
+  "about tonight?"
+ ],
+ "cta": "Send this to a friend who worries too much."
+}

@@ -1,0 +1,95 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-04-1527-043/source-page.jpg",
+ "label": "JOHN GERARD · ENGLAND · 1597",
+ "series": "Strange but true",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "europa",
+ "hook": [
+  "Holidays over?",
+  "Feeling sad?",
+  "Try this flower."
+ ],
+ "camera": "auto",
+ "twist_group": 1,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  1990,
+  2350,
+  4300
+ ],
+ "mid": [
+  1990,
+  2200,
+  4200
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     942,
+     1938,
+     3112,
+     2004
+    ],
+    [
+     886,
+     2006,
+     1452,
+     2068
+    ]
+   ],
+   "cam0": [
+    1990,
+    2560,
+    4200
+   ],
+   "cam1": [
+    1990,
+    2560,
+    4150
+   ]
+  },
+  {
+   "lines": [
+    [
+     1338,
+     1008,
+     2080,
+     1078
+    ]
+   ],
+   "cam0": [
+    1990,
+    1700,
+    4200
+   ],
+   "cam1": [
+    1990,
+    1700,
+    4150
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“Borage in wine makes",
+    "men and women glad, and",
+    "drives away all sadness.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "An old verse says:",
+  "“I, Borage, always",
+  "bring courage.”"
+ ],
+ "question": [
+  "What cheers you up",
+  "on a grey Monday?"
+ ],
+ "cta": "Send this to someone back at work today."
+}
