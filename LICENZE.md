@@ -55,6 +55,10 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 038 | 30/12/2026 15:17 | San zi yin yi, stampa Ming a due colori di Min Qiji – loc.gov/item/2012402158, Volume 1, immagine 16 | Library of Congress (World Digital Library) | "Unaware of any copyright or other restrictions… free to use and reuse" |
 | 039 | 31/12/2026 (Reel 20:51) | Gerard, The Herball, Londra 1597, p. 249 – archive.org `b30330944_0002`, immagine 279 | Wellcome Collection | Public Domain Mark 1.0 |
 | 040 | 22/12/2026 (Reel 20:47) | Rumi, Masnavi, manoscritto persiano 1498 – loc.gov/item/2016397707, immagine 404 | Library of Congress (Persian Language Manuscript Project) | "Public domain or no known copyright restrictions… free to use and reuse" |
+| 041 | 02/01/2027 (Reel 20:43) | The Knowledge of Things Unknown (The Book of Knowledge), Londra 1668, p. 3 – archive.org `b30336417`, immagine 15 | Wellcome Collection | Public Domain Mark 1.0 |
+| 042 | 03/01/2027 (Reel 20:37) | Su Shi, Dongpo quanji, stampa Ming, juan 74 – archive.org `m_008_dongpo_v40_0001`, immagine 12 | University of Toronto | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 043 | 04/01/2027 15:27 | Gerard, The Herball, Londra 1597, p. 654 – archive.org `b30330944_0002`, immagine 684 | Wellcome Collection | Public Domain Mark 1.0 |
+| 044 | 05/01/2027 (Reel 20:35) | Rubaiyat di Khayyam, ms. persiano MS Or 344, Isfahan 1688, p. 55 – archive.org `ldpd_14642741_000`, immagine 66 | Columbia University | Public Domain Mark 1.0 |
 
 ## Fonti scartate per licenza
 - Duke University, Regimen sanitatis 1500 (`regimensanitatis00arna`): licenza non indicata e politica del sito "uso non commerciale" → scartata.

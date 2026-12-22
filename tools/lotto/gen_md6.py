@@ -6,7 +6,7 @@ sys.path.insert(0, HERE)
 from posts_data6 import P
 from check_hashtags import COMUNITA, VIETATI
 
-CANVA = {'043': '(da creare)'}
+CANVA = {'043': 'DAHefbiVVws'}
 MUSIC = {'mito': 'Dusty Folios', 'europa': 'Dusty Folios', 'persia': 'Dusty Folios', 'cina': 'Dusty Folios',
          'sumer': 'Sumer is icumen in (13th c.), played by Dusty Folios',
          'seikilos': 'Seikilos epitaph (1st c. AD), played by Dusty Folios'}
@@ -28,8 +28,9 @@ def rcaption(p):
 
 def comment(p):
     if 't_post' in p:
-        return (f"📜 Full translation, context and sources: see the {p['theme_en']} carousel on @dusty.folios\n—\n"
-                f"📜 Traduzione completa, contesto e fonti nel carosello su {p['theme_it']} in @dusty.folios")
+        # testo fisso: nel lotto l'unico carosello è quello della borragine (043)
+        return ("📜 Full translation, context and sources: see the borage carousel on @dusty.folios\n—\n"
+                "📜 Traduzione completa, contesto e fonti nel carosello sulla borragine in @dusty.folios")
     return f"📜 The full passage: “{p['full_en']}”\n—\n📜 Il passo completo: «{p['full_it']}»\n—\n" + re.sub(r' @[\w.]+', '', '\n'.join(p['src_lines']))  # nel commento niente menzioni (come nelle Idee Buffer)
 
 

@@ -4,7 +4,7 @@
 - Stato: bozze da approvare
 - Serie: Strange but true
 - Origine: richiesta dell'utente del 22/12/2026 (contenuti in bozza); testi non ancora letti dall'utente
-- Design Canva: (da creare) (cartella dusty.folios)
+- Design Canva: DAHefbiVVws (cartella dusty.folios)
 
 ## Fonti
 - Immagine: https://archive.org/details/b30330944_0002 (immagine 684, p. 654) – **Public Domain Mark 1.0 (campo rights dei metadati IA)**
@@ -88,9 +88,9 @@ Che cosa ti tira su in un lunedì grigio?
 
 Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
-> 📜 Full translation, context and sources: see the borage, the happy flower carousel on @dusty.folios
+> 📜 Full translation, context and sources: see the borage carousel on @dusty.folios
 > —
-> 📜 Traduzione completa, contesto e fonti nel carosello su la borragine, il fiore della gioia in @dusty.folios
+> 📜 Traduzione completa, contesto e fonti nel carosello sulla borragine in @dusty.folios
 
 ## Storia
 
