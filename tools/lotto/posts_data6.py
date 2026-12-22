@@ -81,7 +81,7 @@ P.append(dict(
  hook=["Holidays over?", "Try this flower."],
  box=(800, 1330, 3240, 4380), gs=760, story_below=640,
  hl=[(942, 1938, 3112, 2004), (886, 2006, 1452, 2068)],
- s2crop=(790, 1470, 3230, 2560),
+ s2crop=(790, 1470, 3230, 3033),
  s2text="The leaues and flowers of Borage put into wine, maketh men and women glad and merrie, and driueth away all sadnesse, dulnesse, and melancholie, as Dioscorides and Plinie affirme.",
  s2credit="John Gerard, The Herball, London 1597, p. 654 · Wellcome Collection · Public Domain Mark",
  s2arrow='MODERN ENGLISH →', s3label='Modern English',
