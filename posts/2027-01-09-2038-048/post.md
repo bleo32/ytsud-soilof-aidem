@@ -32,7 +32,7 @@
 - Frase: “If you press me to say why I loved him, I can only answer:”
 - Colpo di scena: “Because it was him. Because it was me.” (frase del libro, evidenziata)
 - Domanda: Who is that friend for you? / Invito: Send this to that friend. No reason needed.
-- Buffer: (da creare)
+- Buffer: 6b3675df2d966fc1e3419c34
 
 Didascalia:
 
@@ -52,7 +52,7 @@ Chi è quell'amico per te?
 
 #montaigne #laboetie #frenchrenaissance #truefriendship #bookhistory
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b367621afcec134a4910d2c):
 
 > 📜 The full passage: “If you press me to say why I loved him, I feel that it can only be expressed by answering: Because it was him, because it was me.”
 > —
@@ -64,4 +64,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675debb0f54f22df03569

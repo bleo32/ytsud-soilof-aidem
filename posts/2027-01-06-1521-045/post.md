@@ -34,7 +34,7 @@
 4. Contesto: Around 1260 the friar Jacobus de Voragine collected saints' lives in the Golden Legend, a medieval bestseller. He gives several reasons for the three gifts. This one, he says, comes from Saint Bernard. Others are symbolic: gold for a king, myrrh for burial.
 5. today we know: Myrrh is a tree resin. In Egypt, a modern drug made from it was sold against parasitic worms. In a 2010 study it cured only 1 of 27 patients with schistosomiasis. This is history, not medical advice.
 6. What would you bring to a new baby?
-- Buffer: (da creare)
+- Buffer: 6b3675dc1ce30ac4b78a67d3
 
 Didascalia:
 
@@ -68,7 +68,7 @@ Testi alternativi:
 - Frase: “Gold, because Mary was poor. Incense, because the stable stank.”
 - Colpo di scena: And myrrh, “to strengthen the child, and drive out bad worms.” (frase del libro, evidenziata)
 - Domanda: What would you bring to a new baby? / Invito: Send this to someone who just had a baby.
-- Buffer: (da creare)
+- Buffer: 6b3675dc5871fb99d5ede58a
 
 Didascalia:
 
@@ -88,7 +88,7 @@ Che cosa porteresti a un neonato?
 
 #epiphany #myrrh #medievallife #threewisemen #weirdhistory
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b3676212cbef80db5fb98bc):
 
 > 📜 Full translation, context and sources: see the carousel about the gifts of the Magi on @dusty.folios
 > —
@@ -96,4 +96,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675dc1ce30ac4b78a67e3

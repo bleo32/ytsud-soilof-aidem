@@ -32,7 +32,7 @@
 4. Contesto: John Cassian had lived with the monks of the Egyptian desert. Around 420, in southern Gaul, he wrote about the things that attack a monk's mind. This one was called acedia. It came around midday, and old monks called it “the noonday demon”.
 5. today we know: Psychologists still describe boredom in a very similar way: time seems to pass slowly, and we want to be somewhere else. Some think that this feeling is useful, because it pushes us to look for something better to do.
 6. What do you do when time won't pass?
-- Buffer: (da creare)
+- Buffer: 6b3675df0ddb17bb3e7ea3f1
 
 Didascalia:
 
@@ -66,7 +66,7 @@ Testi alternativi:
 - Frase: “He looks around, and sighs that nobody is coming to see him…”
 - Colpo di scena: “…and keeps looking at the sun, as if it were too slow to set.” (frase del libro, evidenziata)
 - Domanda: What do you do when time won't pass? / Invito: Send this to a colleague on a slow Monday.
-- Buffer: (da creare)
+- Buffer: 6b3675e01ce30ac4b78a6805
 
 Didascalia:
 
@@ -86,7 +86,7 @@ Che cosa fai quando il tempo non passa?
 
 #johncassian #noondaydemon #lateantiquity #mondaymood #weirdhistory
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b3676212cbef80db5fb98c0):
 
 > 📜 Full translation, context and sources: see the carousel about the bored monk on @dusty.folios
 > —
@@ -94,4 +94,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675e06fcef7f14c9b2df2

@@ -34,7 +34,7 @@ Nescio: sed fieri sentio, & excrucior.
 4. Contesto: This is the whole poem: two lines, eight verbs, and not one adjective. Catullus lived in Rome in the time of Julius Caesar. In this edition the title is “In Lesbiam”, to Lesbia, the name he gave the woman he loved in his poems.
 5. today we know: In 2008, scientists in London scanned the brains of 17 people while they looked at someone they hated. Two areas, the putamen and the insula, were active. In earlier studies, the same two areas were active in people in love.
 6. Have you ever felt both at once?
-- Buffer: (da creare)
+- Buffer: 6b3675dd2d966fc1e3419c31
 
 Didascalia:
 
@@ -68,7 +68,7 @@ Testi alternativi:
 - Frase: “I hate and I love. Why do I do this, perhaps you ask.”
 - Colpo di scena: “I don't know. But I feel it happening, and it is torture.” (frase del libro, evidenziata)
 - Domanda: Have you ever felt both at once? / Invito: Send this to a friend who can't let go.
-- Buffer: (da creare)
+- Buffer: 6b3675de2d966fc1e3419c32
 
 Didascalia:
 
@@ -88,7 +88,7 @@ Hai mai provato le due cose insieme?
 
 #catullus #latinpoetry #romanpoetry #heartbreak #ancientwisdom
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b367621bb9fcfb07b5b535f):
 
 > 📜 Full translation, context and sources: see the carousel about Catullus on @dusty.folios
 > —
@@ -96,4 +96,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675de6fcef7f14c9b2dde

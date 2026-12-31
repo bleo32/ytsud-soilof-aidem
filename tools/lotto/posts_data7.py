@@ -202,7 +202,7 @@ P.append(dict(
  rcap_it="Il suo cane lo aspettò per vent'anni. Quando Ulisse tornò a casa, vestito da mendicante, Argo lo riconobbe.\nIl vecchio cane scodinzolò, ma non riusciva ad alzarsi. Neanche Ulisse poteva andare da lui: la casa era piena di nemici, e nessuno doveva sapere chi fosse. Così nascose una lacrima. Pochi versi dopo, nella stessa pagina, Argo muore. Aveva rivisto il suo padrone.",
  q_it="Qual è il cane che non hai mai dimenticato?",
  facts=['Testo: letto sulla stampa del 1606, in greco e in latino, compresa la morte di Argo («vigesimo in anno»). Affidabilità 5/5.',
-        'Racconto (travestimento, lacrima nascosta, morte dopo venti anni): https://en.wikipedia.org/wiki/Argos_(dog) ; https://atlas.perseus.tufts.edu/nodes/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:17.290 (letta: conferma il 7 gennaio). Affidabilità 5/5.',
+        'Racconto (travestimento, lacrima nascosta, morte dopo venti anni): https://en.wikipedia.org/wiki/Argos_(dog) ; https://atlas.perseus.tufts.edu/nodes/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:17.290 (seconda voce trovata, non aperta). Affidabilità 5/5.',
         'Luogo di stampa «Aureliae Allobrogum» = Ginevra: nome latino usato dagli stampatori ginevrini in quegli anni. Affidabilità 4/5.'],
  notes=['La pagina è molto gialla: evidenziatore giallo più vivo del solito, perché quello dorato non si vedrebbe.',
         'Posizione consigliata: Ithaca, Greece (a mano).']))

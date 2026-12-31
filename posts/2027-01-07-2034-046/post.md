@@ -12,7 +12,7 @@
 - ⚖️ No known restrictions
 - Testo: letto sulla stampa del 1680; https://jti.lib.virginia.edu/japanese/hyakunin/noJIS/hyaku15.html . Affidabilità 5/5.
 - Mandata con le erbe quando era ancora principe, destinatario ignoto; 830-887, regno 884-887, salito al trono a 55 anni: https://adblankestijn.blogspot.com/2016/04/hyakunin-isshu-one-hundred-poets-one_6.html (cita la nota del Kokinshū). Affidabilità 4/5.
-- Zuppa delle sette erbe il 7 gennaio, per la salute: https://en.wikipedia.org/wiki/Nanakusa-no-sekku ; https://www.nippon.com/en/japan-data/h01205/ (seconda voce trovata, non aperta). Affidabilità 5/5.
+- Zuppa delle sette erbe il 7 gennaio, per la salute: https://en.wikipedia.org/wiki/Nanakusa-no-sekku ; https://www.nippon.com/en/japan-data/h01205/ (letta: conferma il 7 gennaio). Affidabilità 5/5.
 
 ## Testo
 - Originale: 君がため春の野に出てわかな摘むわが衣手に雪はふりつゝ
@@ -32,7 +32,7 @@
 - Frase: “For you, I go out to the spring fields to pick young herbs…”
 - Colpo di scena: “…while on my sleeves the snow keeps falling.” (frase del libro, evidenziata)
 - Domanda: Who would you pick herbs in the snow for? / Invito: Send this to someone who cooks for you.
-- Buffer: (da creare)
+- Buffer: 6b36762d0ddb17bb3e7eca98
 
 Didascalia:
 
@@ -52,7 +52,7 @@ Per chi raccoglieresti erbe nella neve?
 
 #hyakuninisshu #nanakusa #heianperiod #japanesepoetry #oldbooks
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b36762151155a7af6631873):
 
 > 📜 The full passage: “For you, I go out to the spring fields to pick young herbs, while on my sleeves the snow keeps falling.”
 > —
@@ -64,4 +64,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675dd5871fb99d5ede58c

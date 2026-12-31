@@ -30,7 +30,7 @@
 - Frase: “He wagged his tail, but had no strength to come to his master.”
 - Colpo di scena: Odysseus “looked away and wiped off a tear.” (frase del libro, evidenziata)
 - Domanda: Who was the dog you never forgot? / Invito: Send this to someone who misses their dog.
-- Buffer: (da creare)
+- Buffer: 6b367657e2ea5b48365cc41c
 
 Didascalia:
 
@@ -50,7 +50,7 @@ Qual è il cane che non hai mai dimenticato?
 
 #odyssey #argos #ancientgreece #doglovers #historyfacts
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b3676210d39d923da973a62):
 
 > 📜 The full passage: “As soon as he saw that Odysseus was near, he wagged his tail and dropped both his ears, but he no longer had the strength to come closer to his master. Odysseus looked away and wiped off a tear. […] And the fate of black death took Argos, just after he had seen Odysseus again, in the twentieth year.”
 > —
@@ -62,4 +62,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675dfbb0f54f22df0356c
