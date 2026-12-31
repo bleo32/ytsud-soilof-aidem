@@ -83,7 +83,7 @@ P.append(dict(
  q_it="Per chi raccoglieresti erbe nella neve?",
  facts=['Testo: letto sulla stampa del 1680; https://jti.lib.virginia.edu/japanese/hyakunin/noJIS/hyaku15.html . Affidabilità 5/5.',
         'Mandata con le erbe quando era ancora principe, destinatario ignoto; 830-887, regno 884-887, salito al trono a 55 anni: https://adblankestijn.blogspot.com/2016/04/hyakunin-isshu-one-hundred-poets-one_6.html (cita la nota del Kokinshū). Affidabilità 4/5.',
-        'Zuppa delle sette erbe il 7 gennaio, per la salute: https://en.wikipedia.org/wiki/Nanakusa-no-sekku ; https://www.nippon.com/en/japan-data/h01205/ (seconda voce trovata, non aperta). Affidabilità 5/5.'],
+        'Zuppa delle sette erbe il 7 gennaio, per la salute: https://en.wikipedia.org/wiki/Nanakusa-no-sekku ; https://www.nippon.com/en/japan-data/h01205/ (letta: conferma il 7 gennaio). Affidabilità 5/5.'],
  notes=['«An emperor picked herbs»: quando scrisse era ancora principe, e la didascalia lo dice. Il gancio usa il titolo con cui è conosciuto.',
         'Alcuni studiosi pensano che non sia andato davvero nei campi: la poesia può essere una formula gentile. La didascalia segue la poesia.',
         'Prima volta della musica «giappone» nel generatore: stesse frasi e strumenti della traccia già approvata, da riascoltare nel Reel.',
@@ -202,7 +202,7 @@ P.append(dict(
  rcap_it="Il suo cane lo aspettò per vent'anni. Quando Ulisse tornò a casa, vestito da mendicante, Argo lo riconobbe.\nIl vecchio cane scodinzolò, ma non riusciva ad alzarsi. Neanche Ulisse poteva andare da lui: la casa era piena di nemici, e nessuno doveva sapere chi fosse. Così nascose una lacrima. Pochi versi dopo, nella stessa pagina, Argo muore. Aveva rivisto il suo padrone.",
  q_it="Qual è il cane che non hai mai dimenticato?",
  facts=['Testo: letto sulla stampa del 1606, in greco e in latino, compresa la morte di Argo («vigesimo in anno»). Affidabilità 5/5.',
-        'Racconto (travestimento, lacrima nascosta, morte dopo venti anni): https://en.wikipedia.org/wiki/Argos_(dog) ; https://atlas.perseus.tufts.edu/nodes/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:17.290 (seconda voce trovata, non aperta). Affidabilità 5/5.',
+        'Racconto (travestimento, lacrima nascosta, morte dopo venti anni): https://en.wikipedia.org/wiki/Argos_(dog) ; https://atlas.perseus.tufts.edu/nodes/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:17.290 (letta: conferma il 7 gennaio). Affidabilità 5/5.',
         'Luogo di stampa «Aureliae Allobrogum» = Ginevra: nome latino usato dagli stampatori ginevrini in quegli anni. Affidabilità 4/5.'],
  notes=['La pagina è molto gialla: evidenziatore giallo più vivo del solito, perché quello dorato non si vedrebbe.',
         'Posizione consigliata: Ithaca, Greece (a mano).']))
