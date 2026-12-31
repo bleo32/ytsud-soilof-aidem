@@ -14,10 +14,10 @@
  "pad_top": 760,
  "hl_color": [
   255,
-  240,
-  160
+  225,
+  60
  ],
- "hl_alpha": 0.62,
+ "hl_alpha": 0.42,
  "twist_group": 1,
  "twist_bars": 2,
  "mid_cta": "Follow for one forgotten page a day.",

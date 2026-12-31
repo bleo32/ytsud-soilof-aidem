@@ -4,7 +4,7 @@
 - Stato: bozze da approvare
 - Serie: Ancient wisdom
 - Origine: richiesta dell'utente del 31/12/2026 (coprire i giorni 6-11 gennaio); testi non ancora letti dall'utente
-- Design Canva:  (cartella dusty.folios)
+- Design Canva: DAHfT81QTcA (cartella dusty.folios)
 
 ## Fonti
 - Immagine: https://archive.org/details/bib_fict_9736935 (immagine 323, p. 311) – **nessuna licenza esplicita: opera in pubblico dominio, eccezione accettata dall'utente il 30/11/2026**

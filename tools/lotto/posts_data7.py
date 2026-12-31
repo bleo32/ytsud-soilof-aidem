@@ -181,7 +181,7 @@ P.append(dict(
  lic='Public Domain Mark 1.0 (campo rights dei metadati IA)',
  label='HOMER · ODYSSEY · GREECE',
  hook=["His dog waited", "twenty years."],
- box=(1650, 0, 3230, 1975), gs=700, hl_color=(255, 236, 150),
+ box=(1650, 0, 3230, 1975), gs=700, hl_color=(255, 222, 50),
  hl=[(1776, 334, 3040, 412), (1776, 416, 2992, 498), (1770, 500, 3052, 588)],
  original="οὐρῇ μέν ῥ' ὅγ' ἔσηνε, καὶ οὔατα κάββαλεν ἄμφω· ἆσσον δ' οὐκέτ' ἔπειτα δυνήσατο οἷο ἄνακτος ἐλθέμεν, αὐτὰρ ὁ νόσφιν ἰδὼν ἀπομόρξατο δάκρυ",
  full_en="As soon as he saw that Odysseus was near, he wagged his tail and dropped both his ears, but he no longer had the strength to come closer to his master. Odysseus looked away and wiped off a tear. […] And the fate of black death took Argos, just after he had seen Odysseus again, in the twentieth year.",
@@ -190,7 +190,7 @@ P.append(dict(
             '🏛 Greek and Latin edition, Geneva, 1606, p. 251 – Universidad de Sevilla (via Internet Archive)',
             '⚖️ Public Domain Mark'],
  reel_tags='#odyssey #argos #ancientgreece #doglovers #historyfacts',
- reel=dict(hook=["His dog", "waited for him", "twenty years."], camera='auto', pad_top=760, hl_color=[255, 240, 160], hl_alpha=0.62, twist_group=1, twist_bars=2, mid_cta=MID,
+ reel=dict(hook=["His dog", "waited for him", "twenty years."], camera='auto', pad_top=760, hl_color=[255, 225, 60], hl_alpha=0.42, twist_group=1, twist_bars=2, mid_cta=MID,
    wide=[2415, 900, 2900], mid=[2415, 850, 2700],
    groups=[{"lines": [[1776, 334, 3040, 412], [1776, 416, 2992, 498], [1770, 500, 2008, 582]], "cam0": [2415, 830, 2700], "cam1": [2415, 830, 2650]},
            {"lines": [[2012, 502, 3052, 590]], "cam0": [2415, 860, 2700], "cam1": [2415, 860, 2650]}],
@@ -204,7 +204,7 @@ P.append(dict(
  facts=['Testo: letto sulla stampa del 1606, in greco e in latino, compresa la morte di Argo («vigesimo in anno»). Affidabilità 5/5.',
         'Racconto (travestimento, lacrima nascosta, morte dopo venti anni): https://en.wikipedia.org/wiki/Argos_(dog) ; https://atlas.perseus.tufts.edu/nodes/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:17.290 (seconda voce trovata, non aperta). Affidabilità 5/5.',
         'Luogo di stampa «Aureliae Allobrogum» = Ginevra: nome latino usato dagli stampatori ginevrini in quegli anni. Affidabilità 4/5.'],
- notes=['La pagina è molto gialla: evidenziatore più chiaro del solito, come per Hafez (029).',
+ notes=['La pagina è molto gialla: evidenziatore giallo più vivo del solito, perché quello dorato non si vedrebbe.',
         'Posizione consigliata: Ithaca, Greece (a mano).']))
 
 P.append(dict(

@@ -20,7 +20,7 @@
 - Italiano: Appena vide che Ulisse era vicino, scodinzolò e abbassò tutt'e due le orecchie, ma non aveva più la forza di avvicinarsi al suo padrone. Ulisse guardò altrove e si asciugò una lacrima. […] E il destino della nera morte prese Argo, appena ebbe rivisto Ulisse, nel ventesimo anno.
 
 ## Note per il revisore
-- La pagina è molto gialla: evidenziatore più chiaro del solito, come per Hafez (029).
+- La pagina è molto gialla: evidenziatore giallo più vivo del solito, perché quello dorato non si vedrebbe.
 - Posizione consigliata: Ithaca, Greece (a mano).
 
 ## Reel

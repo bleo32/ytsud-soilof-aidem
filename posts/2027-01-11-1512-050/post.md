@@ -4,7 +4,7 @@
 - Stato: bozze da approvare
 - Serie: Then & now
 - Origine: richiesta dell'utente del 31/12/2026 (coprire i giorni 6-11 gennaio); testi non ancora letti dall'utente
-- Design Canva:  (cartella dusty.folios)
+- Design Canva: DAHfTy75GbE (cartella dusty.folios)
 
 ## Fonti
 - Immagine: https://archive.org/details/incipitprefatiob00cass (immagine 63) – **nessuna licenza esplicita: opera in pubblico dominio, eccezione accettata dall'utente il 30/11/2026**

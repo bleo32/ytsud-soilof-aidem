@@ -6,7 +6,7 @@ sys.path.insert(0, HERE)
 from posts_data7 import P
 from check_hashtags import COMUNITA, VIETATI
 
-CANVA = {'045': '', '047': '', '050': ''}
+CANVA = {'045': 'DAHfT6aBEVM', '047': 'DAHfT81QTcA', '050': 'DAHfTy75GbE'}
 MUSIC = {'mito': 'Dusty Folios', 'europa': 'Dusty Folios', 'persia': 'Dusty Folios', 'cina': 'Dusty Folios', 'giappone': 'Dusty Folios',
          'sumer': 'Sumer is icumen in (13th c.), played by Dusty Folios',
          'seikilos': 'Seikilos epitaph (1st c. AD), played by Dusty Folios'}

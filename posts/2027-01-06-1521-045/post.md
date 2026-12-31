@@ -4,7 +4,7 @@
 - Stato: bozze da approvare
 - Serie: Strange but true
 - Origine: richiesta dell'utente del 31/12/2026 (coprire i giorni 6-11 gennaio); testi non ancora letti dall'utente
-- Design Canva:  (cartella dusty.folios)
+- Design Canva: DAHfT6aBEVM (cartella dusty.folios)
 
 ## Fonti
 - Immagine: https://archive.org/details/legendaaureasanc00jaco (immagini 80 e 81, carte 41v e 42r) – **Public Domain Mark 1.0 (campo rights dei metadati IA)**
@@ -21,7 +21,7 @@
 - Inglese: They offered gold to relieve the poverty of the blessed Virgin, incense against the stench of the stable, and myrrh to strengthen the child's limbs and drive out bad worms.
 
 ## Note per il revisore
-- Il passo comincia in fondo a una pagina e finisce in cima alla successiva: l'immagine mostra le due pagine una sopra l'altra, senza altri ritocchi (margine esterno della prima tagliato).
+- Il passo comincia in fondo a una pagina e finisce in cima alla successiva: l'immagine mostra le due pagine una sopra l'altra, senza altri ritocchi (tagliati solo i margini bianchi).
 - Tema salute: "This is history, not medical advice." in didascalie e slide 5.
 - «Because Mary was poor / because the stable stank» nel Reel è una resa più corta di «per alleviare la povertà… contro la puzza della stalla»: la traduzione piena è nella slide 3 e nel primo commento.
 - Posizione consigliata: Köln (a mano): la stessa pagina dice che i corpi dei Magi riposano lì.
