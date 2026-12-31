@@ -30,7 +30,7 @@
 - Frase: “Lost Joseph will come home to Canaan. Don't grieve.”
 - Colpo di scena: “One day the house of sorrows will be a rose garden.” (frase del libro, evidenziata)
 - Domanda: Who needs to hear this tonight? / Invito: Send this to someone who is waiting.
-- Buffer: (da creare)
+- Buffer: 6b3674e4e2ea5b48365c080e
 
 Didascalia:
 
@@ -50,7 +50,7 @@ Chi ha bisogno di sentirlo stasera?
 
 #hafez #ghazal #persianliterature #griefandhope #manuscripts
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b367516bb9fcfb07b5b5139):
 
 > 📜 The full passage: “Lost Joseph will come home to Canaan. Don't grieve. One day the house of sorrows will be a rose garden. Don't grieve.”
 > —
@@ -62,4 +62,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675122d966fc1e34142b0

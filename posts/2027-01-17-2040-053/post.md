@@ -31,7 +31,7 @@
 - Frase: “People think nothing is worth more than power.”
 - Colpo di scena: “But no power is worth one breath of good health.” (frase del libro, evidenziata)
 - Domanda: What would you trade for one healthy day? / Invito: Follow @dusty.folios for more forgotten pages.
-- Buffer: (da creare)
+- Buffer: 6b3674e4897ea290662218f7
 
 Didascalia:
 
@@ -51,7 +51,7 @@ Che cosa daresti per un giorno in salute?
 
 #suleimanthemagnificent #ottomanempire #turkishpoetry #goodhealth #oldbooks
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b367515bb9fcfb07b5b5137):
 
 > 📜 The full passage: “People think nothing is worth more than power. But no power in the world is worth one breath of good health.”
 > —
@@ -63,4 +63,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675110ddb17bb3e7e3274

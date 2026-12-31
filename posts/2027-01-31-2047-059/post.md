@@ -29,7 +29,7 @@
 - Frase: “Foolish men, you accuse women without reason.”
 - Colpo di scena: “You don't see that you cause the very thing you blame.” (frase del libro, evidenziata)
 - Domanda: Has this changed since 1689? / Invito: Follow @dusty.folios for more forgotten pages.
-- Buffer: (da creare)
+- Buffer: 6b3674e66fcef7f14c9aa7ba
 
 Didascalia:
 
@@ -49,7 +49,7 @@ Sor Juana Inés de la Cruz aveva uno studio pieno di libri dentro il convento. Q
 
 #sorjuana #hombresnecios #mexicanliterature #womenshistory #rarebooks
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b3675172cbef80db5fb9649):
 
 > 📜 The full passage: “Foolish men, you accuse women without reason, and don't see that you cause the very thing you blame.”
 > —
@@ -61,4 +61,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675151ce30ac4b78a1b1d

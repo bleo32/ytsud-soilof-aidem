@@ -31,7 +31,7 @@
 - Frase: “Since they cut me from the reed bed, men and women have cried with me.”
 - Colpo di scena: “Anyone far from their roots looks for the way back.” (frase del libro, evidenziata)
 - Domanda: What place do you still miss? / Invito: Follow @dusty.folios for more forgotten pages.
-- Buffer: (da creare)
+- Buffer: 6b3674e35871fb99d5ed6567
 
 Didascalia:
 
@@ -51,7 +51,7 @@ Quale posto ti manca ancora?
 
 #rumi #masnavi #neyflute #homesick #persianpoetry
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b367515bb9fcfb07b5b5135):
 
 > 📜 The full passage: “Listen to the reed flute, how it tells its story and complains of being apart: “Ever since they cut me from the reed bed, men and women have cried with me. […] Anyone far from their roots looks for the way back.””
 > —
@@ -63,4 +63,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675105871fb99d5ed99c2

@@ -29,7 +29,7 @@
 - Frase: “Insults give birth to quarrels, pain and death.”
 - Colpo di scena: “Who walks away beaten is wise. Who fights to the death is a fool.” (frase del libro, evidenziata)
 - Domanda: Which argument was not worth it? / Invito: Send this to someone who hates to lose.
-- Buffer: (da creare)
+- Buffer: 6b3674e5bb0f54f22defbda1
 
 Didascalia:
 
@@ -49,7 +49,7 @@ Quale lite non valeva la pena?
 
 #kabir #dohe #indianpoetry #innerpeace #oldbooks
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b367516afcec134a4910bc8):
 
 > 📜 The full passage: “Insults give birth to quarrels, pain and death. The one who walks away beaten is wise. The one who fights to the death is a fool.”
 > —
@@ -61,4 +61,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675141ce30ac4b78a1b1c

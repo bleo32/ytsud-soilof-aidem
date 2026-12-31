@@ -29,7 +29,7 @@
 - Frase: “The wind does not blow the way ships want.”
 - Colpo di scena: He wrote this poem after hearing people say he was dead. (fatto verificato)
 - Domanda: What wind changed your plans? / Invito: Send this to someone with a broken plan.
-- Buffer: (da creare)
+- Buffer: 6b3674e5bb0f54f22defbcf2
 
 Didascalia:
 
@@ -49,7 +49,7 @@ Quale vento ha cambiato i tuoi piani?
 
 #almutanabbi #arabicpoetry #arabicliterature #lettinggo #medievalhistory
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b3675160d39d923da973824):
 
 > 📜 The full passage: “You don't get everything you wish for. The wind does not blow the way ships want.”
 > —
@@ -61,4 +61,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675132d966fc1e34142c5

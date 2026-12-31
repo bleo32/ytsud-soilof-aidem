@@ -29,7 +29,7 @@
 - Frase: “One saved money and never enjoyed it. One learned and never used it.”
 - Colpo di scena: The second, he adds, is just a donkey carrying books. (fatto verificato)
 - Domanda: Which one are you? / Invito: Follow @dusty.folios for more forgotten pages.
-- Buffer: (da creare)
+- Buffer: 6b3674e55871fb99d5ed6568
 
 Didascalia:
 
@@ -49,7 +49,7 @@ E tu, quale dei due sei?
 
 #saadi #gulistan #persianwisdom #lifelessons #bookhistory
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b36751651155a7af66316c3):
 
 > 📜 The full passage: “Two people suffered for nothing and worked in vain: one saved money and never enjoyed it, the other learned and never used it.”
 > —
@@ -61,4 +61,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675142d966fc1e34142c8

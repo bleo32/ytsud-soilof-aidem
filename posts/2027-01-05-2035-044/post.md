@@ -1,6 +1,6 @@
 # Post 044 – Khayyam's one moment
 
-- Uscita prevista: niente carosello (3 a settimana dal 26/12), storia 17:21, Reel 20:35 del 05/01/2027 (Europe/Rome)
+- Uscita prevista: niente carosello (3 a settimana dal 26/12), storia 17:21, Reel 18:33 (spostato il 30/12 per la prova degli orari) del 05/01/2027 (Europe/Rome)
 - Stato: bozze da approvare
 - Serie: Ancient wisdom
 - Origine: richiesta dell'utente del 22/12/2026 (contenuti in bozza); testi non ancora letti dall'utente

@@ -30,7 +30,7 @@
 - Frase: “We did not consume our pleasures. They consumed us.”
 - Colpo di scena: “Desire did not grow old. We did.” (frase del libro, evidenziata)
 - Domanda: Where did last year go? / Invito: Send this to someone who says time flies.
-- Buffer: (da creare)
+- Buffer: 6b3674e31ce30ac4b789f604
 
 Didascalia:
 
@@ -50,7 +50,7 @@ Dov'è finito l'anno scorso?
 
 #bhartrihari #sanskrit #indianphilosophy #passingtime #ancientwisdom
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b3675150d39d923da97381f):
 
 > 📜 The full passage: “We did not consume our pleasures. They consumed us. […] Time did not pass. We did. Desire did not grow old. We did.”
 > —
@@ -62,4 +62,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b3675110ddb17bb3e7e326f

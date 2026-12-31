@@ -30,7 +30,7 @@
 - Frase: “Work gets things done, not wishes.”
 - Colpo di scena: In the book, a king says it. His sons refuse to study. (fatto verificato)
 - Domanda: What do you wish for instead of doing? / Invito: Follow @dusty.folios for more forgotten pages.
-- Buffer: (da creare)
+- Buffer: 6b3674e4897ea290662218f9
 
 Didascalia:
 
@@ -50,7 +50,7 @@ Che cosa continui a desiderare invece di farlo?
 
 #hitopadesha #fables #ancientindia #procrastination #historyfacts
 
-Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
+Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer 6b36751651155a7af66316c1):
 
 > 📜 The full passage: “Work gets things done, not wishes. No deer walks into the mouth of a sleeping lion.”
 > —
@@ -62,4 +62,4 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 ## Storia
 
-- `story-01.jpg`, Buffer: (da creare)
+- `story-01.jpg`, Buffer: 6b367512bb0f54f22defe22f
