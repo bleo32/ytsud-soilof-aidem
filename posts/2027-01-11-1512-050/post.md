@@ -90,7 +90,7 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 > 📜 Full translation, context and sources: see the carousel about the bored monk on @dusty.folios
 > —
-> 📜 Traduzione completa, contesto e fonti nel carosello su il monaco annoiato in @dusty.folios
+> 📜 Traduzione completa, contesto e fonti nel carosello sul monaco annoiato in @dusty.folios
 
 ## Storia
 

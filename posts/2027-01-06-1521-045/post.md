@@ -92,7 +92,7 @@ Primo commento, da pubblicare a mano dopo il Reel (Idea Buffer (da creare)):
 
 > 📜 Full translation, context and sources: see the carousel about the gifts of the Magi on @dusty.folios
 > —
-> 📜 Traduzione completa, contesto e fonti nel carosello su i doni dei Re Magi in @dusty.folios
+> 📜 Traduzione completa, contesto e fonti nel carosello sui doni dei Re Magi in @dusty.folios
 
 ## Storia
 

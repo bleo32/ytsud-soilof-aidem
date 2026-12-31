@@ -10,7 +10,7 @@ CANVA = {'045': 'DAHfT6aBEVM', '047': 'DAHfT81QTcA', '050': 'DAHfTy75GbE'}
 MUSIC = {'mito': 'Dusty Folios', 'europa': 'Dusty Folios', 'persia': 'Dusty Folios', 'cina': 'Dusty Folios', 'giappone': 'Dusty Folios',
          'sumer': 'Sumer is icumen in (13th c.), played by Dusty Folios',
          'seikilos': 'Seikilos epitaph (1st c. AD), played by Dusty Folios'}
-COMMENTO = {'045': ('the gifts of the Magi', 'i doni dei Re Magi'), '047': ('Catullus', 'Catullo'), '050': ('the bored monk', 'il monaco annoiato')}
+COMMENTO = {'045': ('the gifts of the Magi', 'sui doni dei Re Magi'), '047': ('Catullus', 'su Catullo'), '050': ('the bored monk', 'sul monaco annoiato')}
 SIGN = '✍️ Modern English: Dusty Folios'
 
 
@@ -31,7 +31,7 @@ def comment(p):
     if 't_post' in p:
         en, it = COMMENTO[p['num']]
         return (f"📜 Full translation, context and sources: see the carousel about {en} on @dusty.folios\n—\n"
-                f"📜 Traduzione completa, contesto e fonti nel carosello su {it} in @dusty.folios")
+                f"📜 Traduzione completa, contesto e fonti nel carosello {it} in @dusty.folios")
     return f"📜 The full passage: “{p['full_en']}”\n—\n📜 Il passo completo: «{p['full_it']}»\n—\n" + re.sub(r' @[\w.]+', '', '\n'.join(p['src_lines']))  # nel commento niente menzioni (come nelle Idee Buffer)
 
 
