@@ -1,0 +1,107 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-10-2046-049/source-page.jpg",
+ "label": "HOMER · ODYSSEY · GREECE",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "mito",
+ "hook": [
+  "His dog",
+  "waited for him",
+  "twenty years."
+ ],
+ "camera": "auto",
+ "pad_top": 760,
+ "hl_color": [
+  255,
+  240,
+  160
+ ],
+ "hl_alpha": 0.62,
+ "twist_group": 1,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  2415,
+  900,
+  2900
+ ],
+ "mid": [
+  2415,
+  850,
+  2700
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1776,
+     334,
+     3040,
+     412
+    ],
+    [
+     1776,
+     416,
+     2992,
+     498
+    ],
+    [
+     1770,
+     500,
+     2008,
+     582
+    ]
+   ],
+   "cam0": [
+    2415,
+    830,
+    2700
+   ],
+   "cam1": [
+    2415,
+    830,
+    2650
+   ]
+  },
+  {
+   "lines": [
+    [
+     2012,
+     502,
+     3052,
+     590
+    ]
+   ],
+   "cam0": [
+    2415,
+    860,
+    2700
+   ],
+   "cam1": [
+    2415,
+    860,
+    2650
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“He wagged his tail,",
+    "but had no strength to",
+    "come to his master.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "Odysseus “looked away",
+  "and wiped off a tear.”"
+ ],
+ "question": [
+  "Who was the dog",
+  "you never forgot?"
+ ],
+ "cta": "Send this to someone who misses their dog."
+}

@@ -1,0 +1,99 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-09-2038-048/source-page.jpg",
+ "label": "MONTAIGNE · FRANCE · 1595",
+ "series": "Then & now",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "europa",
+ "hook": [
+  "Why is he",
+  "your best friend?"
+ ],
+ "camera": "auto",
+ "twist_group": 1,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  1400,
+  3700,
+  4300
+ ],
+ "mid": [
+  1400,
+  3700,
+  4100
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1992,
+     3126,
+     2474,
+     3192
+    ],
+    [
+     460,
+     3204,
+     2474,
+     3272
+    ],
+    [
+     460,
+     3284,
+     608,
+     3350
+    ]
+   ],
+   "cam0": [
+    1400,
+    3700,
+    4000
+   ],
+   "cam1": [
+    1400,
+    3700,
+    3950
+   ]
+  },
+  {
+   "lines": [
+    [
+     612,
+     3284,
+     1802,
+     3350
+    ]
+   ],
+   "cam0": [
+    1400,
+    3700,
+    4000
+   ],
+   "cam1": [
+    1400,
+    3700,
+    3950
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“If you press me to say",
+    "why I loved him, I can",
+    "only answer:”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "“Because it was him.",
+  "Because it was me.”"
+ ],
+ "question": [
+  "Who is that",
+  "friend for you?"
+ ],
+ "cta": "Send this to that friend. No reason needed."
+}

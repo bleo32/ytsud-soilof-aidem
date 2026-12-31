@@ -1,0 +1,89 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-08-1538-047/source-page.jpg",
+ "label": "CATULLUS · ROME · 1ST C. BC",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "seikilos",
+ "hook": [
+  "Hate them,",
+  "and love them",
+  "too?"
+ ],
+ "camera": "auto",
+ "twist_group": 1,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  1200,
+  1960,
+  3500
+ ],
+ "mid": [
+  1200,
+  1900,
+  3300
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     366,
+     1400,
+     2052,
+     1484
+    ]
+   ],
+   "cam0": [
+    1200,
+    1900,
+    3300
+   ],
+   "cam1": [
+    1200,
+    1900,
+    3250
+   ]
+  },
+  {
+   "lines": [
+    [
+     546,
+     1488,
+     1880,
+     1572
+    ]
+   ],
+   "cam0": [
+    1200,
+    1980,
+    3300
+   ],
+   "cam1": [
+    1200,
+    1980,
+    3250
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“I hate and I love.",
+    "Why do I do this,",
+    "perhaps you ask.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "“I don't know. But I feel",
+  "it happening,",
+  "and it is torture.”"
+ ],
+ "question": [
+  "Have you ever felt",
+  "both at once?"
+ ],
+ "cta": "Send this to a friend who can't let go."
+}

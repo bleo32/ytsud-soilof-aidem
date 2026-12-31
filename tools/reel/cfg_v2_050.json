@@ -1,0 +1,108 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-11-1512-050/source-page.jpg",
+ "label": "JOHN CASSIAN · GAUL · c. 420",
+ "series": "Then & now",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "sumer",
+ "hook": [
+  "Watching",
+  "the clock?",
+  "So did this monk."
+ ],
+ "camera": "auto",
+ "pad_top": 560,
+ "twist_group": 1,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  832,
+  860,
+  2700
+ ],
+ "mid": [
+  832,
+  860,
+  2500
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     690,
+     381,
+     1424,
+     444
+    ],
+    [
+     240,
+     444,
+     1424,
+     507
+    ],
+    [
+     240,
+     508,
+     404,
+     571
+    ]
+   ],
+   "cam0": [
+    832,
+    860,
+    2500
+   ],
+   "cam1": [
+    832,
+    860,
+    2450
+   ]
+  },
+  {
+   "lines": [
+    [
+     1162,
+     508,
+     1424,
+     571
+    ],
+    [
+     240,
+     571,
+     1332,
+     634
+    ]
+   ],
+   "cam0": [
+    832,
+    960,
+    2500
+   ],
+   "cam1": [
+    832,
+    960,
+    2450
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“He looks around, and",
+    "sighs that nobody",
+    "is coming to see him…”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "“…and keeps looking at",
+  "the sun, as if it were",
+  "too slow to set.”"
+ ],
+ "question": [
+  "What do you do when",
+  "time won't pass?"
+ ],
+ "cta": "Send this to a colleague on a slow Monday."
+}

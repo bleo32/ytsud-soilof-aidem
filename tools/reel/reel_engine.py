@@ -30,6 +30,8 @@ def music(T,dur,out,style='mito'):
         import music_persia; return music_persia.music(T,dur,out)
     if style=='cina':
         import music_cina; return music_cina.music(T,dur,out)
+    if style=='giappone':
+        import music_giappone; return music_giappone.music(T,dur,out)
     if style=='europa':
         import music_europa; return music_europa.music(T,dur,out)
     if style=='sumer':

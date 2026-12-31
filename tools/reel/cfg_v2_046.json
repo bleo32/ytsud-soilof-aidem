@@ -1,0 +1,115 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-07-2034-046/source-page.jpg",
+ "label": "EMPEROR KŌKŌ · JAPAN",
+ "series": "Then & now",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "giappone",
+ "hook": [
+  "An emperor",
+  "picked herbs",
+  "in the snow."
+ ],
+ "camera": "auto",
+ "vertical": true,
+ "radius": 40,
+ "pad_top": 320,
+ "twist_group": 1,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  3000,
+  1860,
+  4400
+ ],
+ "mid": [
+  3000,
+  1860,
+  4200
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     3476,
+     440,
+     3764,
+     1736
+    ],
+    [
+     3236,
+     636,
+     3476,
+     1712
+    ],
+    [
+     2990,
+     786,
+     3240,
+     1440
+    ]
+   ],
+   "cam0": [
+    3000,
+    1860,
+    4400
+   ],
+   "cam1": [
+    3000,
+    1860,
+    4300
+   ]
+  },
+  {
+   "lines": [
+    [
+     2676,
+     536,
+     2914,
+     1670
+    ],
+    [
+     2438,
+     1406,
+     2676,
+     1840
+    ],
+    [
+     2146,
+     966,
+     2396,
+     2094
+    ]
+   ],
+   "cam0": [
+    3000,
+    1860,
+    4400
+   ],
+   "cam1": [
+    3000,
+    1860,
+    4300
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“For you, I go out to",
+    "the spring fields",
+    "to pick young herbs…”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "“…while on my sleeves",
+  "the snow keeps falling.”"
+ ],
+ "question": [
+  "Who would you pick",
+  "herbs in the snow for?"
+ ],
+ "cta": "Send this to someone who cooks for you."
+}

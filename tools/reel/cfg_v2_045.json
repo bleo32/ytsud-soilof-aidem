@@ -1,0 +1,101 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-06-1521-045/source-page.jpg",
+ "label": "GOLDEN LEGEND · c. 1260",
+ "series": "Strange but true",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "sumer",
+ "hook": [
+  "Three kings.",
+  "Why bring a",
+  "baby myrrh?"
+ ],
+ "camera": "auto",
+ "twist_group": 1,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  878,
+  3420,
+  3120
+ ],
+ "mid": [
+  878,
+  3600,
+  3050
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     423,
+     2984,
+     1664,
+     3048
+    ],
+    [
+     70,
+     3050,
+     1283,
+     3114
+    ]
+   ],
+   "cam0": [
+    878,
+    3470,
+    3100
+   ],
+   "cam1": [
+    878,
+    3470,
+    3050
+   ]
+  },
+  {
+   "lines": [
+    [
+     66,
+     3647,
+     1660,
+     3709
+    ],
+    [
+     66,
+     3712,
+     388,
+     3773
+    ]
+   ],
+   "cam0": [
+    878,
+    4130,
+    3120
+   ],
+   "cam1": [
+    878,
+    4130,
+    3100
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“Gold, because Mary was",
+    "poor. Incense, because",
+    "the stable stank.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "And myrrh, “to strengthen",
+  "the child, and drive out",
+  "bad worms.”"
+ ],
+ "question": [
+  "What would you bring",
+  "to a new baby?"
+ ],
+ "cta": "Send this to someone who just had a baby."
+}
