@@ -1,0 +1,109 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-12-2043-051/source-page.jpg",
+ "label": "RUMI · 13TH CENTURY",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "persia",
+ "hook": [
+  "Listen to",
+  "the flute.",
+  "It misses home."
+ ],
+ "camera": "auto",
+ "radius": 26,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  1080,
+  2250,
+  3300
+ ],
+ "mid": [
+  1081,
+  2166,
+  2600
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1155,
+     1560,
+     1722,
+     1688
+    ],
+    [
+     440,
+     1522,
+     1030,
+     1700
+    ]
+   ],
+   "cam0": [
+    1081,
+    1962,
+    2600
+   ],
+   "cam1": [
+    1081,
+    1962,
+    2548
+   ]
+  },
+  {
+   "lines": [
+    [
+     1435,
+     1968,
+     1702,
+     2108
+    ],
+    [
+     1138,
+     1955,
+     1242,
+     2080
+    ],
+    [
+     443,
+     1963,
+     1018,
+     2087
+    ]
+   ],
+   "cam0": [
+    1072,
+    2382,
+    2600
+   ],
+   "cam1": [
+    1072,
+    2382,
+    2548
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“Since they cut me from",
+    "the reed bed, men and",
+    "women have cried with me.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "“Anyone far from",
+  "their roots looks for",
+  "the way back.”"
+ ],
+ "question": [
+  "What place",
+  "do you still miss?"
+ ],
+ "cta": "Follow @dusty.folios for more forgotten pages.",
+ "rtl": true,
+ "twist_group": 1
+}

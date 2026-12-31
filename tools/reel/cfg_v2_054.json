@@ -1,0 +1,91 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-19-1832-054/source-page.jpg",
+ "label": "HAFEZ · PERSIA · 14TH C.",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "persia",
+ "hook": [
+  "What you lost",
+  "will return.",
+  "Don't grieve."
+ ],
+ "camera": "auto",
+ "radius": 26,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  1080,
+  1330,
+  2300
+ ],
+ "mid": [
+  1173,
+  1222,
+  1717
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     1195,
+     925,
+     1612,
+     1050
+    ]
+   ],
+   "cam0": [
+    1404,
+    1217,
+    1700
+   ],
+   "cam1": [
+    1404,
+    1217,
+    1666
+   ]
+  },
+  {
+   "lines": [
+    [
+     734,
+     934,
+     1150,
+     1055
+    ]
+   ],
+   "cam0": [
+    942,
+    1224,
+    1700
+   ],
+   "cam1": [
+    942,
+    1224,
+    1666
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“Lost Joseph will",
+    "come home to Canaan.",
+    "Don't grieve.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "“One day the house",
+  "of sorrows will be",
+  "a rose garden.”"
+ ],
+ "question": [
+  "Who needs to",
+  "hear this tonight?"
+ ],
+ "cta": "Send this to someone who is waiting.",
+ "rtl": true,
+ "twist_group": 1
+}

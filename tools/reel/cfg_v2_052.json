@@ -1,0 +1,89 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-15-2048-052/source-page.jpg",
+ "label": "BHARTRIHARI · INDIA",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "mito",
+ "hook": [
+  "Time did not pass.",
+  "We did."
+ ],
+ "camera": "auto",
+ "radius": 22,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  640,
+  800,
+  1500
+ ],
+ "mid": [
+  536,
+  714,
+  1300
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     252,
+     394,
+     718,
+     462
+    ]
+   ],
+   "cam0": [
+    485,
+    604,
+    1300
+   ],
+   "cam1": [
+    485,
+    604,
+    1274
+   ]
+  },
+  {
+   "lines": [
+    [
+     322,
+     616,
+     820,
+     684
+    ]
+   ],
+   "cam0": [
+    571,
+    826,
+    1300
+   ],
+   "cam1": [
+    571,
+    826,
+    1274
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“We did not consume",
+    "our pleasures.",
+    "They consumed us.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "“Desire did not",
+  "grow old. We did.”"
+ ],
+ "question": [
+  "Where did",
+  "last year go?"
+ ],
+ "cta": "Send this to someone who says time flies.",
+ "twist_group": 1,
+ "pad_top": 300
+}

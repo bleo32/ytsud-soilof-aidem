@@ -59,6 +59,15 @@ Regola generale (guida di stile e `automazione-historygram.md`):
 | 042 | 03/01/2027 (Reel 20:37) | Su Shi, Dongpo quanji, stampa Ming, juan 74 – archive.org `m_008_dongpo_v40_0001`, immagine 12 | University of Toronto | Nessuna licenza indicata – eccezione del 30/11/2026 |
 | 043 | 04/01/2027 15:27 | Gerard, The Herball, Londra 1597, p. 654 – archive.org `b30330944_0002`, immagine 684 | Wellcome Collection | Public Domain Mark 1.0 |
 | 044 | 05/01/2027 (Reel 20:35) | Rubaiyat di Khayyam, ms. persiano MS Or 344, Isfahan 1688, p. 55 – archive.org `ldpd_14642741_000`, immagine 66 | Columbia University | Public Domain Mark 1.0 |
+| 051 | 12/01/2027 (Reel 20:43) | Rumi, Masnavi, Book 1, opening lines (13th century), Persian manuscript, 1498 – www.loc.gov/item/2016397707 (immagine 8) | Library of Congress | "Public domain or no known copyright restrictions" (Library of Congress) |
+| 052 | 15/01/2027 (Reel 20:48) | Bhartrihari, Vairagyashataka, “Hundred Verses on Letting Go”, verse 12 (c. 5th century), Sanskrit edition by K. T. Telang, 1874, p. 38 – archive.org/details/dli.granth.78136_202305 (immagine 87, p. 38) | Digital Library of India (via Internet Archive) | Public Domain Mark 1.0 |
+| 053 | 17/01/2027 (Reel 20:40) | Suleiman the Magnificent, Divan of Muhibbi (16th century), Ottoman Turkish printing, Istanbul, 1890, p. 212 – archive.org/details/divanimuhibbi00sley (immagine 215, p. 212) | University of Toronto | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 054 | 19/01/2027 (Reel 18:32) | Hafez, Divan, ghazal 255 (14th century), Persian manuscript, early 16th century, MS.PERS.26 – archive.org/details/MS.PERS.26 (immagine 113) | BULAC, Parigi | Public Domain Mark 1.0 |
+| 055 | 22/01/2027 (Reel 16:03) | Narayana, Hitopadesha, introduction, verse 36 (c. 800–950), The First Book of the Hitopadesa, ed. Max Müller, London 1864 – archive.org/details/firstbookofhitop00ml (immagine 28, p. 9) | Harold B. Lee Library, BYU | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 056 | 24/01/2027 (Reel 20:46) | Al-Mutanabbi, Diwan (10th century), Arabic manuscript, 1622, MS.ARA.1938 – archive.org/details/MS.ARA.1938 (immagine 239) | BULAC, Parigi | Public Domain Mark 1.0 |
+| 057 | 26/01/2027 (Reel 20:42) | Saadi, Gulistan, chapter 8 (1258), Gulistan, Persian manuscript, 1622, MS.PERS.102 – archive.org/details/MS.PERS.102 (immagine 160) | BULAC, Parigi | Public Domain Mark 1.0 |
+| 058 | 29/01/2027 (Reel 20:39) | Sakhi, couplet attributed to Kabir (15th century), Kabir Sakhi-Sangrah, Allahabad, 1912, p. 112 – archive.org/details/in.ernet.dli.2015.404584 (immagine 120, p. 112) | Digital Library of India (via Internet Archive) | Nessuna licenza indicata – eccezione del 30/11/2026 |
+| 059 | 31/01/2027 (Reel 20:47) | Sor Juana Inés de la Cruz, Inundación castálida, “Hombres necios” (1689), 1st edition, Madrid 1689, p. 85 – archive.org/details/A086A273 (immagine 106, p. 85) | Universidad de Sevilla | Public Domain Mark 1.0 |
 
 ## Fonti scartate per licenza
 - Duke University, Regimen sanitatis 1500 (`regimensanitatis00arna`): licenza non indicata e politica del sito "uso non commerciale" → scartata.

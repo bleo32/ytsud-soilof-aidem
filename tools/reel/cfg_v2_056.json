@@ -1,0 +1,70 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-24-2046-056/source-page.jpg",
+ "label": "AL-MUTANABBI · 10TH C.",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "seikilos",
+ "hook": [
+  "You don't get",
+  "everything",
+  "you wish for."
+ ],
+ "camera": "auto",
+ "radius": 26,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  1100,
+  1900,
+  2900
+ ],
+ "mid": [
+  956,
+  2442,
+  1900
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     700,
+     2122,
+     1212,
+     2248
+    ]
+   ],
+   "cam0": [
+    956,
+    2442,
+    1900
+   ],
+   "cam1": [
+    956,
+    2442,
+    1862
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“The wind does not",
+    "blow the way",
+    "ships want.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "He wrote this poem",
+  "after hearing people",
+  "say he was dead."
+ ],
+ "question": [
+  "What wind",
+  "changed your plans?"
+ ],
+ "cta": "Send this to someone with a broken plan.",
+ "rtl": true
+}

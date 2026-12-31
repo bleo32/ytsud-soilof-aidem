@@ -1,0 +1,89 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-22-1603-055/source-page.jpg",
+ "label": "HITOPADESHA · INDIA",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "mito",
+ "hook": [
+  "No deer walks",
+  "into a sleeping",
+  "lion's mouth."
+ ],
+ "camera": "auto",
+ "radius": 22,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  1250,
+  2350,
+  3700
+ ],
+ "mid": [
+  772,
+  2611,
+  2724
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     75,
+     1987,
+     1468,
+     2095
+    ]
+   ],
+   "cam0": [
+    772,
+    2409,
+    2724
+   ],
+   "cam1": [
+    772,
+    2409,
+    2670
+   ]
+  },
+  {
+   "lines": [
+    [
+     75,
+     2390,
+     1428,
+     2500
+    ]
+   ],
+   "cam0": [
+    752,
+    2802,
+    2646
+   ],
+   "cam1": [
+    752,
+    2802,
+    2593
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“Work gets",
+    "things done,",
+    "not wishes.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "In the book, a king",
+  "says it. His sons",
+  "refuse to study."
+ ],
+ "question": [
+  "What do you wish for",
+  "instead of doing?"
+ ],
+ "cta": "Follow @dusty.folios for more forgotten pages."
+}

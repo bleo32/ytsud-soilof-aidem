@@ -1,0 +1,70 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-26-2042-057/source-page.jpg",
+ "label": "SAADI · PERSIA · 1258",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "persia",
+ "hook": [
+  "Two people",
+  "wasted",
+  "their lives."
+ ],
+ "camera": "auto",
+ "radius": 26,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  1080,
+  3050,
+  3700
+ ],
+ "mid": [
+  988,
+  3552,
+  2663
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     307,
+     3092,
+     1669,
+     3292
+    ]
+   ],
+   "cam0": [
+    988,
+    3552,
+    2663
+   ],
+   "cam1": [
+    988,
+    3552,
+    2610
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“One saved money and",
+    "never enjoyed it. One",
+    "learned and never used it.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "The second, he adds,",
+  "is just a donkey",
+  "carrying books."
+ ],
+ "question": [
+  "Which one",
+  "are you?"
+ ],
+ "cta": "Follow @dusty.folios for more forgotten pages.",
+ "rtl": true
+}

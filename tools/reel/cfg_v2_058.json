@@ -1,0 +1,90 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-29-2039-058/source-page.jpg",
+ "label": "ATTRIBUTED TO KABIR · INDIA",
+ "series": "Ancient wisdom",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "mito",
+ "hook": [
+  "Walk away.",
+  "You didn't lose."
+ ],
+ "camera": "auto",
+ "radius": 22,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  1322,
+  1250,
+  3300
+ ],
+ "mid": [
+  1227,
+  1124,
+  3008
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     458,
+     610,
+     1996,
+     711
+    ]
+   ],
+   "cam0": [
+    1227,
+    1067,
+    3008
+   ],
+   "cam1": [
+    1227,
+    1067,
+    2948
+   ]
+  },
+  {
+   "lines": [
+    [
+     458,
+     719,
+     1984,
+     825
+    ]
+   ],
+   "cam0": [
+    1221,
+    1175,
+    2984
+   ],
+   "cam1": [
+    1221,
+    1175,
+    2924
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“Insults give birth",
+    "to quarrels, pain",
+    "and death.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "“Who walks away beaten",
+  "is wise. Who fights to",
+  "the death is a fool.”"
+ ],
+ "question": [
+  "Which argument",
+  "was not worth it?"
+ ],
+ "cta": "Send this to someone who hates to lose.",
+ "twist_group": 1,
+ "pad_top": 700
+}

@@ -1,0 +1,101 @@
+{
+ "scan": "/home/user/ytsud-soilof-aidem/posts/2027-01-31-2047-059/source-page.jpg",
+ "label": "SOR JUANA · MEXICO · 1689",
+ "series": "Then & now",
+ "hook_size": 100,
+ "reveal": "all",
+ "music": "europa",
+ "hook": [
+  "You blame women.",
+  "Look at yourselves."
+ ],
+ "camera": "auto",
+ "radius": 22,
+ "twist_bars": 2,
+ "mid_cta": "Follow for one forgotten page a day.",
+ "wide": [
+  1000,
+  1500,
+  2900
+ ],
+ "mid": [
+  658,
+  1350,
+  2150
+ ],
+ "groups": [
+  {
+   "lines": [
+    [
+     120,
+     880,
+     1195,
+     972
+    ],
+    [
+     120,
+     974,
+     995,
+     1062
+    ]
+   ],
+   "cam0": [
+    658,
+    1261,
+    2150
+   ],
+   "cam1": [
+    658,
+    1261,
+    2107
+   ]
+  },
+  {
+   "lines": [
+    [
+     208,
+     1063,
+     1062,
+     1150
+    ],
+    [
+     208,
+     1151,
+     1022,
+     1240
+    ]
+   ],
+   "cam0": [
+    635,
+    1442,
+    2150
+   ],
+   "cam1": [
+    635,
+    1442,
+    2107
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "text": [
+    "“Foolish men,",
+    "you accuse women",
+    "without reason.”"
+   ],
+   "group": 0
+  }
+ ],
+ "twist": [
+  "“You don't see that you",
+  "cause the very thing",
+  "you blame.”"
+ ],
+ "question": [
+  "Has this changed",
+  "since 1689?"
+ ],
+ "cta": "Follow @dusty.folios for more forgotten pages.",
+ "twist_group": 1
+}
